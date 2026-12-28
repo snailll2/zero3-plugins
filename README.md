@@ -59,8 +59,8 @@ tools/generate-catalog.py           从 packages/ 递归重新生成 catalog.jso
 
 ## 更新插件包
 
-1. 用 SDK 2.0 为目标平台构建并签名插件包（每个包含 `plugin.json` 的插件目录执行 `z3 package --target nx5 --sign-key <publisher.pem>`，产物在 `.z3/nx5/<id>.z3pkg`）。
-2. 把包放到 `packages/<id>-<version>.z3pkg`，同一 `id` 只保留当前一个版本（旧包移除或归档）。
+1. 用 SDK 2.0 为目标平台构建并签名插件包（每个包含 `plugin.json` 的插件目录执行 `z3 package --target zero3 --sign-key <publisher.pem>`——zero3/zero3s 用 `--target`，moore4c/z6 用 `--toolchain <文件>`，产物在 `.z3/<target>/<id>.z3pkg`）。源码仓的 GitHub Actions「Plugin store publish」workflow 会自动完成构建与本仓库提交：push 触发（`plugins/**`/`sdk/**` 变更，只构建受影响插件）或手动 dispatch 指定插件与平台。
+2. 手动发布时把包放到 `packages/<平台>/<id>-<version>.z3pkg`（单平台声明自动归平台子目录；多平台声明的包放根目录），同一平台同一 `id` 只保留版本最高的一份（旧包移除或归档）。
 3. 重新生成目录（保留原有按 id 记录的显示名与说明；也可用 `--names`/`--descriptions` 传入映射）。说明文案维护在 `descriptions.json`，图标放 `icons/<id>.svg`（与源码树 `plugins/<id>/icon.svg` 同源，打包进包内的图标由 `web/components.json` 的 `icon` 键声明）：
 
    ```sh
