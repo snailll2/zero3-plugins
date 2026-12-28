@@ -71,6 +71,12 @@ tools/generate-catalog.py           从 packages/ 递归重新生成 catalog.jso
 
 依赖：Python 3（脚本只用标准库）。重新生成时会校验包为 `Z3PKG003`、头长度/载荷/签名长度一致，并读取平台声明。
 
+## 插件开发 SDK
+
+插件开发 SDK 通过本仓库 Releases（`sdk-v<版本>`）发布，基础 SDK、各目标平台扩展 ZIP、
+校验和与版本索引见 [`sdk/README.md`](sdk/README.md) 与 [`sdk/latest.json`](sdk/latest.json)。
+SDK 包含公开头文件、运行库源码、`tools/z3` CLI、schema、示例以及完整插件开发文档。
+
 ## 安全
 
 - 只发布由受信发布者私钥签名的包；私钥不要提交到仓库。
