@@ -1,6 +1,6 @@
 {
   "repo": "Zero3 Plugins",
-  "generated": "2026-12-28T10:39:59Z",
+  "generated": "2026-12-28T10:59:52Z",
   "packages": [
     {
       "id": "aciga",
@@ -310,8 +310,7 @@
       "icon": "icons/xiaozhi.svg",
       "platforms": [
         "nx5",
-        "zero3",
-        "zero3s"
+        "zero3"
       ],
       "files": {
         "nx5": {
@@ -321,12 +320,6 @@
           "version": "0.1.4"
         },
         "zero3": {
-          "file": "packages/zero3/xiaozhi-0.1.6.z3pkg",
-          "size": 1657711,
-          "sha256": "0763b9c918b701f40731dcf29e569ba38e4a28cb53ed7baff1aa6a6c8b16ca9f",
-          "version": "0.1.6"
-        },
-        "zero3s": {
           "file": "packages/zero3/xiaozhi-0.1.6.z3pkg",
           "size": 1657711,
           "sha256": "0763b9c918b701f40731dcf29e569ba38e4a28cb53ed7baff1aa6a6c8b16ca9f",

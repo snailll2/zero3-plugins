@@ -120,6 +120,13 @@ def main():
     scanned = {}
     for path in sorted(args.packages.rglob('*.z3pkg')):
         item = parse_package(path, args.packages)
+        # 平台子目录就是平台真值：包内 Z3PLT001 可能声明过宽（构建时写的是
+        # plugin.json 的全集，单平台二进制会被过宽声明错误归组），只对放在
+        # 根目录的旧式包采信包内声明。
+        rel = pathlib.PurePosixPath(item['file'])
+        parent = rel.parent.name
+        if parent and parent != 'packages':
+            item['platforms'] = [parent]
         scanned.setdefault(item['id'], []).append(item)
 
     packages = {}
