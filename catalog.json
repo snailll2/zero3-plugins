@@ -1,6 +1,6 @@
 {
   "repo": "Zero3 Plugins",
-  "generated": "2026-12-28T11:33:50Z",
+  "generated": "2026-12-28T11:37:47Z",
   "packages": [
     {
       "id": "aciga",
@@ -524,8 +524,8 @@
       "name": "MQTT 实体",
       "version": "3.0.2-r11",
       "file": "packages/zero3/mqtt-entities-3.0.2-r11.z3pkg",
-      "size": 1161605,
-      "sha256": "be85e465773312db6cc6858a993f48b26a1dc51e81b8e71fd235967c18d0382f",
+      "size": 1161595,
+      "sha256": "d0aeb7015d887375f54a499c095a1e04512a29637eaa7c08f401987cd13cf3dc",
       "description": "MQTT 实体：把 MQTT 主题映射为实体池设备与实体，支持按 profile 配置接入与控制",
       "icon": "icons/mqtt-entities.svg",
       "platforms": [
@@ -549,14 +549,14 @@
         },
         "zero3": {
           "file": "packages/zero3/mqtt-entities-3.0.2-r11.z3pkg",
-          "size": 1161605,
-          "sha256": "be85e465773312db6cc6858a993f48b26a1dc51e81b8e71fd235967c18d0382f",
+          "size": 1161595,
+          "sha256": "d0aeb7015d887375f54a499c095a1e04512a29637eaa7c08f401987cd13cf3dc",
           "version": "3.0.2-r11"
         },
         "zero3s": {
           "file": "packages/zero3s/mqtt-entities-3.0.2-r11.z3pkg",
-          "size": 1161605,
-          "sha256": "be85e465773312db6cc6858a993f48b26a1dc51e81b8e71fd235967c18d0382f",
+          "size": 1161595,
+          "sha256": "d0aeb7015d887375f54a499c095a1e04512a29637eaa7c08f401987cd13cf3dc",
           "version": "3.0.2-r11"
         }
       }
