@@ -1,6 +1,6 @@
 {
   "repo": "Zero3 Plugins",
-  "generated": "2026-12-28T11:24:57Z",
+  "generated": "2026-12-28T11:29:30Z",
   "packages": [
     {
       "id": "aciga",
@@ -8,7 +8,7 @@
       "version": "0.2.8",
       "file": "packages/zero3/aciga-0.2.8.z3pkg",
       "size": 727997,
-      "sha256": "5ec57da358e032bf852d740dc9a8d4203cfd465ce8d7a36f82490c6d2c90bb85",
+      "sha256": "6d323881c837d82bbc25be759ae4b739121737e3f7b4de22d6c1b51d363b3de6",
       "description": "原厂设备桥接：把 ACIGA 面板已绑定的 Zigbee/BLE 子设备接入实体池并支持控制（复用原厂 aciga_broker 总线）",
       "icon": "icons/aciga.svg",
       "platforms": [
@@ -26,13 +26,13 @@
         "zero3": {
           "file": "packages/zero3/aciga-0.2.8.z3pkg",
           "size": 727997,
-          "sha256": "5ec57da358e032bf852d740dc9a8d4203cfd465ce8d7a36f82490c6d2c90bb85",
+          "sha256": "6d323881c837d82bbc25be759ae4b739121737e3f7b4de22d6c1b51d363b3de6",
           "version": "0.2.8"
         },
         "zero3s": {
           "file": "packages/zero3s/aciga-0.2.8.z3pkg",
           "size": 727997,
-          "sha256": "99bbbf3efcac97f4a42c03a1df8f13215ff85e8eabbd1cf044117ac98eb87cfc",
+          "sha256": "6d323881c837d82bbc25be759ae4b739121737e3f7b4de22d6c1b51d363b3de6",
           "version": "0.2.8"
         }
       }
@@ -43,7 +43,7 @@
       "version": "0.1.0",
       "file": "packages/zero3/aciga_calllift-0.1.0.z3pkg",
       "size": 608869,
-      "sha256": "6b58a3b5b9107739adb1fed7887bba22b91e20a16c37dc22a45b9b63efb6469b",
+      "sha256": "471e780a80f1e0993953a7de31ac1e7712b92ccadfbfca6aeb98fdb19e72d9e4",
       "platforms": [
         "zero3",
         "zero3s"
@@ -52,13 +52,13 @@
         "zero3": {
           "file": "packages/zero3/aciga_calllift-0.1.0.z3pkg",
           "size": 608869,
-          "sha256": "6b58a3b5b9107739adb1fed7887bba22b91e20a16c37dc22a45b9b63efb6469b",
+          "sha256": "471e780a80f1e0993953a7de31ac1e7712b92ccadfbfca6aeb98fdb19e72d9e4",
           "version": "0.1.0"
         },
         "zero3s": {
           "file": "packages/zero3s/aciga_calllift-0.1.0.z3pkg",
           "size": 608869,
-          "sha256": "d65edb5fd2c8702119209f00924c197cee6a423b966c205ff720fd382ad60d7a",
+          "sha256": "471e780a80f1e0993953a7de31ac1e7712b92ccadfbfca6aeb98fdb19e72d9e4",
           "version": "0.1.0"
         }
       }
@@ -69,7 +69,7 @@
       "version": "0.1.1",
       "file": "packages/zero3/aciga_sip-0.1.1.z3pkg",
       "size": 617053,
-      "sha256": "65b64f01a8607fa137b9eb1a1d69fb229759ddf7f2c17dd1b466d07a2fe0d936",
+      "sha256": "f3f44672803b4a9638a97f1cab79926901ac84b4aae3c453674cd37c54c4cb5d",
       "platforms": [
         "zero3",
         "zero3s"
@@ -78,13 +78,13 @@
         "zero3": {
           "file": "packages/zero3/aciga_sip-0.1.1.z3pkg",
           "size": 617053,
-          "sha256": "65b64f01a8607fa137b9eb1a1d69fb229759ddf7f2c17dd1b466d07a2fe0d936",
+          "sha256": "f3f44672803b4a9638a97f1cab79926901ac84b4aae3c453674cd37c54c4cb5d",
           "version": "0.1.1"
         },
         "zero3s": {
           "file": "packages/zero3s/aciga_sip-0.1.1.z3pkg",
           "size": 617053,
-          "sha256": "8c84d35f4352ab52751697548848256b383487a587d31478f0b2bc0b65951862",
+          "sha256": "f3f44672803b4a9638a97f1cab79926901ac84b4aae3c453674cd37c54c4cb5d",
           "version": "0.1.1"
         }
       }
@@ -95,7 +95,7 @@
       "version": "0.18.2",
       "file": "packages/zero3/ai-plan-data-0.18.2.z3pkg",
       "size": 882702,
-      "sha256": "d3f7e3c9ac36641bb0dc28369ecd0c514f14f2e2228d80c28e2a017673713975",
+      "sha256": "e8d52f290a017d3315eca343f02a42fa713a1cc7acda673d0c05443c0c9a59ad",
       "description": "AI 计划 · 数据：采集并归一化家庭与实体数据，为 AI 计划卡片提供历史、统计与依赖服务",
       "icon": "icons/ai-plan-data.svg",
       "platforms": [
@@ -112,7 +112,7 @@
         "zero3": {
           "file": "packages/zero3/ai-plan-data-0.18.2.z3pkg",
           "size": 882702,
-          "sha256": "d3f7e3c9ac36641bb0dc28369ecd0c514f14f2e2228d80c28e2a017673713975",
+          "sha256": "e8d52f290a017d3315eca343f02a42fa713a1cc7acda673d0c05443c0c9a59ad",
           "version": "0.18.2"
         }
       }
@@ -123,7 +123,7 @@
       "version": "0.18.4",
       "file": "packages/zero3/ai-plan-ui-0.18.4.z3pkg",
       "size": 312198,
-      "sha256": "1c40c7dd3d62396a916a33a5f5e4327ae4f8c7bd02feb6a5ec004b05e6d38c58",
+      "sha256": "ebf5f6190de05e948d743f26ca2e4a1050bfdbb7f4dc2f2c1339648827a500db",
       "description": "AI 计划 · 卡片：面板原生 AI 计划卡片组件，展示日程、家庭概览与 AI 建议（依赖 ai-plan-data）",
       "icon": "icons/ai-plan-ui.svg",
       "platforms": [
@@ -140,7 +140,7 @@
         "zero3": {
           "file": "packages/zero3/ai-plan-ui-0.18.4.z3pkg",
           "size": 312198,
-          "sha256": "1c40c7dd3d62396a916a33a5f5e4327ae4f8c7bd02feb6a5ec004b05e6d38c58",
+          "sha256": "ebf5f6190de05e948d743f26ca2e4a1050bfdbb7f4dc2f2c1339648827a500db",
           "version": "0.18.4"
         }
       }
@@ -151,7 +151,7 @@
       "version": "3.2.3",
       "file": "packages/zero3/ble-3.2.3.z3pkg",
       "size": 1228728,
-      "sha256": "ff672135357006621768890142cc2db2c065aaa5075abc09c49723fe7e6af512",
+      "sha256": "d56df0e521daca4ac13edd741a69b8e93b76b8be09948268249335e2a58f5bf1",
       "description": "蓝牙代理：扫描/连接 BLE 设备，经 MQTT 桥接接入实体池并支持控制（与 Zigbee 网关共用 radio 网关服务）",
       "icon": "icons/ble.svg",
       "platforms": [
@@ -169,13 +169,13 @@
         "zero3": {
           "file": "packages/zero3/ble-3.2.3.z3pkg",
           "size": 1228728,
-          "sha256": "ff672135357006621768890142cc2db2c065aaa5075abc09c49723fe7e6af512",
+          "sha256": "d56df0e521daca4ac13edd741a69b8e93b76b8be09948268249335e2a58f5bf1",
           "version": "3.2.3"
         },
         "zero3s": {
           "file": "packages/zero3s/ble-3.2.3.z3pkg",
           "size": 1228728,
-          "sha256": "09a5af61644c3385c7e766681346a4a32bf1e05610269d968cc02a97344f8f14",
+          "sha256": "d56df0e521daca4ac13edd741a69b8e93b76b8be09948268249335e2a58f5bf1",
           "version": "3.2.3"
         }
       }
@@ -186,7 +186,7 @@
       "version": "3.0.7",
       "file": "packages/zero3/camera-3.0.7.z3pkg",
       "size": 739867,
-      "sha256": "fec99d76c5cae66c113914536489688b05d0038a508397aa4c425d1da39c9421",
+      "sha256": "0aff15ce5e6fde377d0267143a669672e1dce047775a8d250ae14b0053547c1c",
       "description": "摄像头：接入摄像头通道并提供实时画面预览与管理组件页，画面可作为实体接入",
       "icon": "icons/camera.svg",
       "platforms": [
@@ -204,13 +204,13 @@
         "zero3": {
           "file": "packages/zero3/camera-3.0.7.z3pkg",
           "size": 739867,
-          "sha256": "fec99d76c5cae66c113914536489688b05d0038a508397aa4c425d1da39c9421",
+          "sha256": "0aff15ce5e6fde377d0267143a669672e1dce047775a8d250ae14b0053547c1c",
           "version": "3.0.7"
         },
         "zero3s": {
           "file": "packages/zero3s/camera-3.0.7.z3pkg",
           "size": 739867,
-          "sha256": "58801f1c4eb4c3126354a8c51594496f3ca9429fc5dc9af197eafa1eb28071e2",
+          "sha256": "0aff15ce5e6fde377d0267143a669672e1dce047775a8d250ae14b0053547c1c",
           "version": "3.0.7"
         }
       }
@@ -219,9 +219,9 @@
       "id": "demo-entities",
       "name": "demo-entities",
       "version": "0.1.3",
-      "file": "packages/demo-entities-0.1.3.z3pkg",
-      "size": 370263,
-      "sha256": "f28a6778c4283d6e2f9bfa9b689bc7a44342ac6b510c45367fc822cb41cea304",
+      "file": "packages/moore4c/demo-entities-0.1.3.z3pkg",
+      "size": 239951,
+      "sha256": "3fcbe1163beb54adc2c5aada1ad1726b39c1cc975aab6712952ffa425d8f34d5",
       "platforms": [
         "moore4c",
         "zero3",
@@ -229,21 +229,21 @@
       ],
       "files": {
         "moore4c": {
-          "file": "packages/demo-entities-0.1.3.z3pkg",
-          "size": 370263,
-          "sha256": "f28a6778c4283d6e2f9bfa9b689bc7a44342ac6b510c45367fc822cb41cea304",
+          "file": "packages/moore4c/demo-entities-0.1.3.z3pkg",
+          "size": 239951,
+          "sha256": "3fcbe1163beb54adc2c5aada1ad1726b39c1cc975aab6712952ffa425d8f34d5",
           "version": "0.1.3"
         },
         "zero3": {
           "file": "packages/zero3/demo-entities-0.1.3.z3pkg",
           "size": 628859,
-          "sha256": "fa9271d9119524cc374384893eb5742f7bd96c6a31bf1ee2afd605bedc580a64",
+          "sha256": "b94fba469cd4749976e0f06d1750b91cce4d6e010fa3573c6fba16d4b191946a",
           "version": "0.1.3"
         },
         "zero3s": {
           "file": "packages/zero3s/demo-entities-0.1.3.z3pkg",
           "size": 628859,
-          "sha256": "52de17d7ba93fd135d1aaf5bf61d27ee265b1993e6bd3290bbeb40acfc188e74",
+          "sha256": "b94fba469cd4749976e0f06d1750b91cce4d6e010fa3573c6fba16d4b191946a",
           "version": "0.1.3"
         }
       }
@@ -294,9 +294,9 @@
       "id": "entity-ui-ring",
       "name": "entity-ui-ring",
       "version": "1.0.2",
-      "file": "packages/entity-ui-ring-1.0.2.z3pkg",
-      "size": 42444,
-      "sha256": "c2712b616b7f6300fd241c8f8c92cb7e6dfb26e545a04ded37d63b3ce82a7c0b",
+      "file": "packages/moore4c/entity-ui-ring-1.0.2.z3pkg",
+      "size": 42430,
+      "sha256": "0ef85bb16dc3265c8cda47f37207363dfc3daaf61cc898f4a5305f762c4d8e93",
       "platforms": [
         "moore4c",
         "zero3",
@@ -304,21 +304,21 @@
       ],
       "files": {
         "moore4c": {
-          "file": "packages/entity-ui-ring-1.0.2.z3pkg",
-          "size": 42444,
-          "sha256": "c2712b616b7f6300fd241c8f8c92cb7e6dfb26e545a04ded37d63b3ce82a7c0b",
+          "file": "packages/moore4c/entity-ui-ring-1.0.2.z3pkg",
+          "size": 42430,
+          "sha256": "0ef85bb16dc3265c8cda47f37207363dfc3daaf61cc898f4a5305f762c4d8e93",
           "version": "1.0.2"
         },
         "zero3": {
           "file": "packages/zero3/entity-ui-ring-1.0.2.z3pkg",
           "size": 40602,
-          "sha256": "949968587742088e2d30030704b399efb2e38b44be274c8e3b9f0883d836a12d",
+          "sha256": "1df620f6348925c830133253b033ec8aa1cb6dbbcbc944480b7025a8b0355381",
           "version": "1.0.2"
         },
         "zero3s": {
           "file": "packages/zero3s/entity-ui-ring-1.0.2.z3pkg",
           "size": 40602,
-          "sha256": "11ecc8827afe2d4e92c8c0419b3fd60c7d6f7893385ac92110f55aab6d0869dd",
+          "sha256": "1df620f6348925c830133253b033ec8aa1cb6dbbcbc944480b7025a8b0355381",
           "version": "1.0.2"
         }
       }
@@ -347,9 +347,9 @@
           "version": "1.2.2"
         },
         "moore4c": {
-          "file": "packages/file-manager-1.2.2.z3pkg",
-          "size": 695943,
-          "sha256": "808af7d26444f22c45db193db9f6adc973d93cb28412da8215b8efa01202eb78",
+          "file": "packages/moore4c/file-manager-1.2.2.z3pkg",
+          "size": 325368,
+          "sha256": "590626188025d05c589aa20ad8b4987a34e84970d1528909a2092c6b95f82583",
           "version": "1.2.2"
         },
         "nx5": {
@@ -361,13 +361,13 @@
         "zero3": {
           "file": "packages/zero3/file-manager-1.2.2.z3pkg",
           "size": 696296,
-          "sha256": "7c9a7e4222e883cbf57d982d4dec4b440d6afd01547072e0f4ef39bc7de50d06",
+          "sha256": "88a67456961bd9b23a30d510521b76198882d643bffa7cfa86217ce8851f125c",
           "version": "1.2.2"
         },
         "zero3s": {
           "file": "packages/zero3s/file-manager-1.2.2.z3pkg",
           "size": 696296,
-          "sha256": "58ea909c97f7c71092eec6f8ec5cd93664a745984785db2a0560298a65b6ef69",
+          "sha256": "88a67456961bd9b23a30d510521b76198882d643bffa7cfa86217ce8851f125c",
           "version": "1.2.2"
         }
       }
@@ -376,13 +376,14 @@
       "id": "homeassistant",
       "name": "Home Assistant",
       "version": "3.3.0",
-      "file": "packages/zero3/homeassistant-3.3.0.z3pkg",
-      "size": 1304932,
-      "sha256": "a3493814d91b177a0fc3286039149da45a7d04f077a6237559c3dab0f99cfe4a",
+      "file": "packages/z6/homeassistant-3.3.0.z3pkg",
+      "size": 1320088,
+      "sha256": "fa990a6f23631be7fcfb4d9856c6a721021c9d7c002a2883a88d2ae0d16375bd",
       "description": "Home Assistant：连接 HA 实例，把 HA 实体同步进实体池并支持控制与事件订阅（支持 http/https）",
       "icon": "icons/homeassistant.svg",
       "platforms": [
         "nx5",
+        "z6",
         "zero3",
         "zero3s"
       ],
@@ -393,16 +394,22 @@
           "sha256": "8359b48d3f4862337ef1295c8cf042a834a4e626213eadb1388e6fd82f58adfc",
           "version": "3.2.3"
         },
+        "z6": {
+          "file": "packages/z6/homeassistant-3.3.0.z3pkg",
+          "size": 1320088,
+          "sha256": "fa990a6f23631be7fcfb4d9856c6a721021c9d7c002a2883a88d2ae0d16375bd",
+          "version": "3.3.0"
+        },
         "zero3": {
           "file": "packages/zero3/homeassistant-3.3.0.z3pkg",
           "size": 1304932,
-          "sha256": "a3493814d91b177a0fc3286039149da45a7d04f077a6237559c3dab0f99cfe4a",
+          "sha256": "b143a54f9f08370a83f415100c0f943a80582b3aabe181e079b40b77a7190341",
           "version": "3.3.0"
         },
         "zero3s": {
           "file": "packages/zero3s/homeassistant-3.3.0.z3pkg",
           "size": 1304932,
-          "sha256": "56c9c946237aaf7edc057aeae2715a65cd3472a9ea009ab30ca2a86eb227e2d4",
+          "sha256": "b143a54f9f08370a83f415100c0f943a80582b3aabe181e079b40b77a7190341",
           "version": "3.3.0"
         }
       }
@@ -431,13 +438,13 @@
         "zero3": {
           "file": "packages/zero3/intercom-1.5.1.z3pkg",
           "size": 684934,
-          "sha256": "d419631bc024e40db7930c4cd33df7fd5a1f08683a76569138dc71ba7bb69d43",
+          "sha256": "3cb59947531fb821a045ef086c7869dc73aec78d7039e76cdd6cdd969e2b2fee",
           "version": "1.5.1"
         },
         "zero3s": {
           "file": "packages/zero3s/intercom-1.5.1.z3pkg",
           "size": 684934,
-          "sha256": "8547d8f005a661265eb7456103a128f883b1cd19d077c457bc7ab2478f861349",
+          "sha256": "3cb59947531fb821a045ef086c7869dc73aec78d7039e76cdd6cdd969e2b2fee",
           "version": "1.5.1"
         }
       }
@@ -448,7 +455,7 @@
       "version": "3.3.4",
       "file": "packages/zero3/mijia-3.3.4.z3pkg",
       "size": 852620,
-      "sha256": "55b0c31da3e344288b51a6ae4030a8a8f766576f975b9889c1603b07e1c8e533",
+      "sha256": "be08ede20fdcc2387909b2154c79e60028f3ef8516ce38a0170e84ac5691e9d2",
       "description": "米家：接入小米米家设备，同步实体并支持控制，本地中枢直连与云端通道可并存",
       "icon": "icons/mijia.svg",
       "platforms": [
@@ -466,13 +473,13 @@
         "zero3": {
           "file": "packages/zero3/mijia-3.3.4.z3pkg",
           "size": 852620,
-          "sha256": "55b0c31da3e344288b51a6ae4030a8a8f766576f975b9889c1603b07e1c8e533",
+          "sha256": "be08ede20fdcc2387909b2154c79e60028f3ef8516ce38a0170e84ac5691e9d2",
           "version": "3.3.4"
         },
         "zero3s": {
           "file": "packages/zero3s/mijia-3.3.4.z3pkg",
           "size": 852620,
-          "sha256": "c78e4d24e674372861614ffd61bbf828f81c2d036f19a58696ccfa4f15bae325",
+          "sha256": "be08ede20fdcc2387909b2154c79e60028f3ef8516ce38a0170e84ac5691e9d2",
           "version": "3.3.4"
         }
       }
@@ -483,7 +490,7 @@
       "version": "2.7.5",
       "file": "packages/zero3/monitoring-dashboard-ui-2.7.5.z3pkg",
       "size": 123746,
-      "sha256": "a740796697ba89affd88872252260ad1046226f8c7f980ed0ba2e0bca4494a9f",
+      "sha256": "a8d9de6d5f921498c131c6eb2ed78f640b4e58f2fa225b589279c3b45c011e20",
       "description": "监控仪表盘：面板原生监控卡片，实时展示 CPU/内存/存储/负载等指标与历史曲线",
       "icon": "icons/monitoring-dashboard-ui.svg",
       "platforms": [
@@ -501,13 +508,13 @@
         "zero3": {
           "file": "packages/zero3/monitoring-dashboard-ui-2.7.5.z3pkg",
           "size": 123746,
-          "sha256": "a740796697ba89affd88872252260ad1046226f8c7f980ed0ba2e0bca4494a9f",
+          "sha256": "a8d9de6d5f921498c131c6eb2ed78f640b4e58f2fa225b589279c3b45c011e20",
           "version": "2.7.5"
         },
         "zero3s": {
           "file": "packages/zero3s/monitoring-dashboard-ui-2.7.5.z3pkg",
           "size": 123746,
-          "sha256": "31aa3fdc63e9e3725f959bcb4e143a163e1b0bd373b95c6c8a18c29faa02f6fb",
+          "sha256": "a8d9de6d5f921498c131c6eb2ed78f640b4e58f2fa225b589279c3b45c011e20",
           "version": "2.7.5"
         }
       }
@@ -518,7 +525,7 @@
       "version": "3.0.2-r11",
       "file": "packages/zero3/mqtt-entities-3.0.2-r11.z3pkg",
       "size": 1161605,
-      "sha256": "15957ac2de9d735e74bb24594b0336f2f336b3ae984df439b32917fd7a407eb2",
+      "sha256": "be85e465773312db6cc6858a993f48b26a1dc51e81b8e71fd235967c18d0382f",
       "description": "MQTT 实体：把 MQTT 主题映射为实体池设备与实体，支持按 profile 配置接入与控制",
       "icon": "icons/mqtt-entities.svg",
       "platforms": [
@@ -543,13 +550,13 @@
         "zero3": {
           "file": "packages/zero3/mqtt-entities-3.0.2-r11.z3pkg",
           "size": 1161605,
-          "sha256": "15957ac2de9d735e74bb24594b0336f2f336b3ae984df439b32917fd7a407eb2",
+          "sha256": "be85e465773312db6cc6858a993f48b26a1dc51e81b8e71fd235967c18d0382f",
           "version": "3.0.2-r11"
         },
         "zero3s": {
           "file": "packages/zero3s/mqtt-entities-3.0.2-r11.z3pkg",
           "size": 1161605,
-          "sha256": "a381de7b9eb1ae7ecbe218de8d46ba5d979eb832306166f6bf1b5d0453310ad9",
+          "sha256": "be85e465773312db6cc6858a993f48b26a1dc51e81b8e71fd235967c18d0382f",
           "version": "3.0.2-r11"
         }
       }
@@ -560,7 +567,7 @@
       "version": "1.3",
       "file": "packages/zero3/physical-keys-1.3.z3pkg",
       "size": 608350,
-      "sha256": "d1c0aa34dc94d2e8db6047b8ec95c1468c35792f43ef8a710efab90bf629c31c",
+      "sha256": "57d0224ee697aa4c9a542162429cc79e983a07aea544eb1a31badab39e5ea209",
       "description": "实体按键：为面板物理按键分配动作，可映射到实体控制或场景触发",
       "icon": "icons/physical-keys.svg",
       "platforms": [
@@ -578,13 +585,13 @@
         "zero3": {
           "file": "packages/zero3/physical-keys-1.3.z3pkg",
           "size": 608350,
-          "sha256": "d1c0aa34dc94d2e8db6047b8ec95c1468c35792f43ef8a710efab90bf629c31c",
+          "sha256": "57d0224ee697aa4c9a542162429cc79e983a07aea544eb1a31badab39e5ea209",
           "version": "1.3"
         },
         "zero3s": {
           "file": "packages/zero3s/physical-keys-1.3.z3pkg",
           "size": 608350,
-          "sha256": "bdfba727bdad15132e91f1df3f50811473a7c36603c3c16b02928b4d48c7e8ed",
+          "sha256": "57d0224ee697aa4c9a542162429cc79e983a07aea544eb1a31badab39e5ea209",
           "version": "1.3"
         }
       }
@@ -613,13 +620,13 @@
         "zero3": {
           "file": "packages/zero3/scene-3d-ui-0.8.3.z3pkg",
           "size": 92166,
-          "sha256": "d21c9d0ed913e61ef80e9805007a11d12b87b8f1cad946f2e81d503ebb01d703",
+          "sha256": "a81538f5ab4b00eb0d38ede33a63f6d7f4b0abe15d356764e594e764abac98f6",
           "version": "0.8.3"
         },
         "zero3s": {
           "file": "packages/zero3s/scene-3d-ui-0.8.3.z3pkg",
           "size": 92166,
-          "sha256": "3b3e715aafacfe5d7967e5889ac6343d51535d8f8d0073deb38c4978df322af2",
+          "sha256": "a81538f5ab4b00eb0d38ede33a63f6d7f4b0abe15d356764e594e764abac98f6",
           "version": "0.8.3"
         }
       }
@@ -628,9 +635,9 @@
       "id": "shell-command",
       "name": "本地 Shell 命令",
       "version": "1.2.3",
-      "file": "packages/zero3/shell-command-1.2.3.z3pkg",
-      "size": 608413,
-      "sha256": "3284793c2912a4bfaa4c4d5f5e68ec192af31fab8aa5587bbced47e1ff351d76",
+      "file": "packages/moore4c/shell-command-1.2.3.z3pkg",
+      "size": 239657,
+      "sha256": "e1f81a2e5af5ccfd5128a4db894105ef5a68846d7863f335f2835a044678a67a",
       "description": "本地 Shell 命令：登记面板本地可执行命令（commands.json 白名单），供工作台调用并回传输出",
       "icon": "icons/shell-command.svg",
       "platforms": [
@@ -648,10 +655,10 @@
           "version": "1.2.2"
         },
         "moore4c": {
-          "file": "packages/shell-command-1.2.2.z3pkg",
-          "size": 608402,
-          "sha256": "12e25d577423f9312a128452ef40fa49c1f66db0a5df441ef3cb53c7b1746d9d",
-          "version": "1.2.2"
+          "file": "packages/moore4c/shell-command-1.2.3.z3pkg",
+          "size": 239657,
+          "sha256": "e1f81a2e5af5ccfd5128a4db894105ef5a68846d7863f335f2835a044678a67a",
+          "version": "1.2.3"
         },
         "nx5": {
           "file": "packages/shell-command-1.2.2.z3pkg",
@@ -662,13 +669,13 @@
         "zero3": {
           "file": "packages/zero3/shell-command-1.2.3.z3pkg",
           "size": 608413,
-          "sha256": "3284793c2912a4bfaa4c4d5f5e68ec192af31fab8aa5587bbced47e1ff351d76",
+          "sha256": "f2e6eb4db11bf93b3e7b26376185139c8d1fad0998766f0cac86cee82699acd7",
           "version": "1.2.3"
         },
         "zero3s": {
           "file": "packages/zero3s/shell-command-1.2.3.z3pkg",
           "size": 608413,
-          "sha256": "00b5871d46bc0b3abd979d01aef5822ecd71bd6e5066cd37eb63249f1ecb2469",
+          "sha256": "f2e6eb4db11bf93b3e7b26376185139c8d1fad0998766f0cac86cee82699acd7",
           "version": "1.2.3"
         }
       }
@@ -677,9 +684,9 @@
       "id": "udp-command",
       "name": "UDP 命令",
       "version": "1.4",
-      "file": "packages/zero3/udp-command-1.4.z3pkg",
-      "size": 661655,
-      "sha256": "047da8dff818efd16d96c126df6c18ca2656a023ba0590c1d865184898eec4db",
+      "file": "packages/moore4c/udp-command-1.4.z3pkg",
+      "size": 240515,
+      "sha256": "4637d8bbe24d51b0714fc528e3133a58fb12d40caad13830b1de5bb9f4814fb4",
       "description": "UDP 命令：通过 UDP 报文控制/上报设备，把指定端口的命令映射为实体动作",
       "icon": "icons/udp-command.svg",
       "platforms": [
@@ -697,10 +704,10 @@
           "version": "1.3"
         },
         "moore4c": {
-          "file": "packages/udp-command-1.3.z3pkg",
-          "size": 661644,
-          "sha256": "03f621f6f97c0e4ea7720cc3ee709cc1500f9ca5afc0227e4ef40f5a08f4c01a",
-          "version": "1.3"
+          "file": "packages/moore4c/udp-command-1.4.z3pkg",
+          "size": 240515,
+          "sha256": "4637d8bbe24d51b0714fc528e3133a58fb12d40caad13830b1de5bb9f4814fb4",
+          "version": "1.4"
         },
         "nx5": {
           "file": "packages/udp-command-1.3.z3pkg",
@@ -711,13 +718,13 @@
         "zero3": {
           "file": "packages/zero3/udp-command-1.4.z3pkg",
           "size": 661655,
-          "sha256": "047da8dff818efd16d96c126df6c18ca2656a023ba0590c1d865184898eec4db",
+          "sha256": "7e6a9f4a6c9e0a9b5f7361d8d1c559b19b66f3b0cd620dfd03f87a680dab95ce",
           "version": "1.4"
         },
         "zero3s": {
           "file": "packages/zero3s/udp-command-1.4.z3pkg",
           "size": 661655,
-          "sha256": "fa7767c59f6b46ed9158029e7149a3777d4dc10788039671bd876b5b84622ed7",
+          "sha256": "7e6a9f4a6c9e0a9b5f7361d8d1c559b19b66f3b0cd620dfd03f87a680dab95ce",
           "version": "1.4"
         }
       }
@@ -746,13 +753,13 @@
         "zero3": {
           "file": "packages/zero3/weather-3.1.1-g39.z3pkg",
           "size": 3328775,
-          "sha256": "223ddd1a5b681003af245ea4805fb0370aba64a3244e750622a957d4133e3d65",
+          "sha256": "a52d71cff0e1858c49951b6c046a20ace84e260d75f2b0dac77aabfefb0f3b8c",
           "version": "3.1.1-g39"
         },
         "zero3s": {
           "file": "packages/zero3s/weather-3.1.1-g39.z3pkg",
           "size": 3328775,
-          "sha256": "8ce649b50a70b436bed152ddee63cf12becc47a73a14b56661ba58dbe30189a8",
+          "sha256": "a52d71cff0e1858c49951b6c046a20ace84e260d75f2b0dac77aabfefb0f3b8c",
           "version": "3.1.1-g39"
         }
       }
@@ -761,9 +768,9 @@
       "id": "web-terminal",
       "name": "Web 终端",
       "version": "1.2.4",
-      "file": "packages/zero3/web-terminal-1.2.4.z3pkg",
-      "size": 638630,
-      "sha256": "b7a54b69b797eb897d5e3add862af6c1986b00c6f65f9604ee1a1e9ade5dd223",
+      "file": "packages/moore4c/web-terminal-1.2.4.z3pkg",
+      "size": 266698,
+      "sha256": "12c8ad6f85596d00e7e681cdd9a51cf5d20206f4d587dc1a43a8ffa54cd48f70",
       "description": "Web 终端：在浏览器里打开面板命令行终端（默认关闭，需 Z3_ENABLE_WEB_TERMINAL 启用）",
       "icon": "icons/web-terminal.svg",
       "platforms": [
@@ -774,10 +781,10 @@
       ],
       "files": {
         "moore4c": {
-          "file": "packages/web-terminal-1.2.1.z3pkg",
-          "size": 638271,
-          "sha256": "c99e37a8c56398bb6b78741b8da238677ee7a27885110aa1d48e8e9016cfc335",
-          "version": "1.2.1"
+          "file": "packages/moore4c/web-terminal-1.2.4.z3pkg",
+          "size": 266698,
+          "sha256": "12c8ad6f85596d00e7e681cdd9a51cf5d20206f4d587dc1a43a8ffa54cd48f70",
+          "version": "1.2.4"
         },
         "nx5": {
           "file": "packages/web-terminal-1.2.1.z3pkg",
@@ -788,13 +795,13 @@
         "zero3": {
           "file": "packages/zero3/web-terminal-1.2.4.z3pkg",
           "size": 638630,
-          "sha256": "b7a54b69b797eb897d5e3add862af6c1986b00c6f65f9604ee1a1e9ade5dd223",
+          "sha256": "bcf2b20ef5322b2e9fea6f0a3144303d363baeca3c1214e97cb3b569e78fb2c0",
           "version": "1.2.4"
         },
         "zero3s": {
           "file": "packages/zero3s/web-terminal-1.2.4.z3pkg",
           "size": 638630,
-          "sha256": "043b11e618f2c33b59dddebb6eae041d7115a84c95cf6d0cb7f241a8bfca4dcc",
+          "sha256": "bcf2b20ef5322b2e9fea6f0a3144303d363baeca3c1214e97cb3b569e78fb2c0",
           "version": "1.2.4"
         }
       }
@@ -805,7 +812,7 @@
       "version": "0.1.6",
       "file": "packages/zero3/xiaozhi-0.1.6.z3pkg",
       "size": 1657711,
-      "sha256": "126e90348c528575e6ab1c34c6a1f6d8c9189a75c6077a6a3dc99bf1b0039252",
+      "sha256": "f0e99097de9d4f51583b91d957b24bcb237048eef9405b4feaab02a4d2e5e6b0",
       "description": "小智语音：面板麦克风/扬声器语音对话，MCP 工具控制实体池设备",
       "icon": "icons/xiaozhi.svg",
       "platforms": [
@@ -823,13 +830,13 @@
         "zero3": {
           "file": "packages/zero3/xiaozhi-0.1.6.z3pkg",
           "size": 1657711,
-          "sha256": "126e90348c528575e6ab1c34c6a1f6d8c9189a75c6077a6a3dc99bf1b0039252",
+          "sha256": "f0e99097de9d4f51583b91d957b24bcb237048eef9405b4feaab02a4d2e5e6b0",
           "version": "0.1.6"
         },
         "zero3s": {
           "file": "packages/zero3s/xiaozhi-0.1.6.z3pkg",
           "size": 1657711,
-          "sha256": "ed3bee093e5be303d8db819ff7e1a380198bb5eaf7e63cb1930bbc3b8dde7ea6",
+          "sha256": "f0e99097de9d4f51583b91d957b24bcb237048eef9405b4feaab02a4d2e5e6b0",
           "version": "0.1.6"
         }
       }
@@ -858,13 +865,13 @@
         "zero3": {
           "file": "packages/zero3/zigbee-3.2.2.z3pkg",
           "size": 1272013,
-          "sha256": "f8e4fa044750445bd07a06f88c4b7c014f0520ff5414090b4393dd51763a6d21",
+          "sha256": "9d9387fc0178c18e1da0a52ee01f518c1ae8c0cc7fee4804dd7901cede415482",
           "version": "3.2.2"
         },
         "zero3s": {
           "file": "packages/zero3s/zigbee-3.2.2.z3pkg",
           "size": 1272013,
-          "sha256": "80e447f9de2d3650e0bd0db8390d088940f3957acd6bcad1ea372ac498b1a142",
+          "sha256": "9d9387fc0178c18e1da0a52ee01f518c1ae8c0cc7fee4804dd7901cede415482",
           "version": "3.2.2"
         }
       }
