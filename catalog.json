@@ -1,6 +1,6 @@
 {
   "repo": "Zero3 Plugins",
-  "generated": "2026-12-28T10:18:32Z",
+  "generated": "2026-12-28T10:39:59Z",
   "packages": [
     {
       "id": "aciga",
@@ -302,15 +302,37 @@
     {
       "id": "xiaozhi",
       "name": "小智语音",
-      "version": "0.1.4",
-      "file": "packages/nx5/xiaozhi-0.1.4.z3pkg",
-      "size": 1643002,
-      "sha256": "f2575d0d1135faa77eb0e9b4dd9d4391ae8b18106e696050ff47d4da66525499",
+      "version": "0.1.6",
+      "file": "packages/zero3/xiaozhi-0.1.6.z3pkg",
+      "size": 1657711,
+      "sha256": "0763b9c918b701f40731dcf29e569ba38e4a28cb53ed7baff1aa6a6c8b16ca9f",
       "description": "小智语音：面板麦克风/扬声器语音对话，MCP 工具控制实体池设备",
       "icon": "icons/xiaozhi.svg",
       "platforms": [
-        "nx5"
-      ]
+        "nx5",
+        "zero3",
+        "zero3s"
+      ],
+      "files": {
+        "nx5": {
+          "file": "packages/nx5/xiaozhi-0.1.4.z3pkg",
+          "size": 1643002,
+          "sha256": "f2575d0d1135faa77eb0e9b4dd9d4391ae8b18106e696050ff47d4da66525499",
+          "version": "0.1.4"
+        },
+        "zero3": {
+          "file": "packages/zero3/xiaozhi-0.1.6.z3pkg",
+          "size": 1657711,
+          "sha256": "0763b9c918b701f40731dcf29e569ba38e4a28cb53ed7baff1aa6a6c8b16ca9f",
+          "version": "0.1.6"
+        },
+        "zero3s": {
+          "file": "packages/zero3/xiaozhi-0.1.6.z3pkg",
+          "size": 1657711,
+          "sha256": "0763b9c918b701f40731dcf29e569ba38e4a28cb53ed7baff1aa6a6c8b16ca9f",
+          "version": "0.1.6"
+        }
+      }
     },
     {
       "id": "zigbee",
