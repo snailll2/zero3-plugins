@@ -1,17 +1,26 @@
 #!/usr/bin/env python3
 """Regenerate catalog.json for this Zero3 plugin store repository.
 
-Scans packages/*.z3pkg (signed NX5 ARM plugin packages, Z3PKG003), reads the
-plugin id/version from the package header, the file size and sha256, and the
-platform compatibility declaration from the Z3PLT001 trailer when present.
+Scans packages/**/*.z3pkg recursively (signed plugin packages, Z3PKG003), reads
+the plugin id/version from the package header, the file size and sha256, and
+the platform compatibility declaration from the Z3PLT001 trailer when present.
+
+One package per plugin id yields the flat entry shape (file/size/sha256/
+platforms). Several packages for one id (one per device platform, staged under
+packages/<platform>/) yield a per-platform "files" map:
+  "files": {"nx5": {"file": "...", "size": ..., "sha256": "...", "version": "..."}, ...}
+Same platform covered twice keeps the highest version and reports the drop.
 Display names are preserved from an existing catalog.json (or taken from an
-optional --names JSON mapping id -> name).
+optional --names JSON mapping id -> name). Descriptions come from
+descriptions.json (or --descriptions) and icons from icons/<id>.svg; both are
+emitted only for the plugin ids they cover.
 """
 import argparse
 import datetime
 import hashlib
 import json
 import pathlib
+import re
 import struct
 import sys
 
@@ -20,7 +29,13 @@ HEADER_LEN = 112  # prefix + sha256
 PLATFORM_MARKER = b'Z3PLT001'
 
 
-def parse_package(path):
+def version_key(version):
+    """Natural sort key: digit runs compare numerically, the rest as strings."""
+    return tuple(int(part) if part.isdigit() else part
+                 for part in re.split(r'(\d+)', str(version)))
+
+
+def parse_package(path, packages_dir):
     raw = path.read_bytes()
     if len(raw) < HEADER_LEN:
         raise ValueError(f'{path.name}: too short for a Z3PKG header')
@@ -46,13 +61,14 @@ def parse_package(path):
                 declaration = None
             if isinstance(declaration, dict) and isinstance(declaration.get('platforms'), list):
                 platforms = sorted(str(p) for p in declaration['platforms'])
+    rel = path.relative_to(packages_dir.parent).as_posix()
     return {
         'id': pid,
         'version': version,
         'protocol': proto,
         'sha256': hashlib.sha256(raw).hexdigest(),
         'size': len(raw),
-        'file': f'packages/{path.name}',
+        'file': rel,
         'platforms': platforms,
     }
 
@@ -64,6 +80,10 @@ def main():
     parser.add_argument('--output', type=pathlib.Path, default=root / 'catalog.json')
     parser.add_argument('--repo', default=None, help='catalog repo label (default: keep existing or "Zero3 Plugins")')
     parser.add_argument('--names', type=pathlib.Path, help='JSON object mapping plugin id to display name')
+    parser.add_argument('--descriptions', type=pathlib.Path,
+                        help='JSON object mapping plugin id to description (default: descriptions.json next to catalog.json)')
+    parser.add_argument('--icons-dir', type=pathlib.Path,
+                        help='directory of per-plugin <id>.svg files (default: icons/ next to catalog.json)')
     parser.add_argument('--generated', default=None, help='override timestamp (default: now UTC)')
     args = parser.parse_args()
 
@@ -83,25 +103,63 @@ def main():
         if not isinstance(loaded, dict):
             raise SystemExit('--names must be a JSON object mapping id to name')
         names = {str(k): str(v) for k, v in loaded.items()}
+    old_descriptions = {p['id']: p.get('description') for p in existing.get('packages', [])
+                        if isinstance(p, dict) and isinstance(p.get('id'), str)} if isinstance(existing, dict) else {}
+    descriptions = {}
+    default_desc = root / 'descriptions.json'
+    desc_path = args.descriptions if args.descriptions else (default_desc if default_desc.is_file() else None)
+    if desc_path and desc_path.is_file():
+        loaded = json.loads(desc_path.read_text(encoding='utf-8'))
+        if not isinstance(loaded, dict):
+            raise SystemExit('--descriptions must be a JSON object mapping id to description')
+        descriptions = {str(k): str(v).strip() for k, v in loaded.items() if str(v).strip()}
+    icons_dir = args.icons_dir if args.icons_dir is not None else root / 'icons'
 
     if not args.packages.is_dir():
         raise SystemExit(f'missing packages directory: {args.packages}')
+    scanned = {}
+    for path in sorted(args.packages.rglob('*.z3pkg')):
+        item = parse_package(path, args.packages)
+        scanned.setdefault(item['id'], []).append(item)
+
     packages = {}
-    for path in sorted(args.packages.glob('*.z3pkg')):
-        item = parse_package(path)
-        pid = item['id']
-        if pid in packages:
-            raise SystemExit(f'duplicate plugin id {pid}: {packages[pid]["file"]} and {item["file"]}')
+    for pid, items in sorted(scanned.items()):
+        # 同一平台被多份包覆盖：保留版本最高的一份并报告丢弃。
+        chosen = {}
+        for item in sorted(items, key=lambda x: version_key(x['version'])):
+            for platform in (item['platforms'] or ['*']):
+                previous = chosen.get(platform)
+                if previous is not None and version_key(previous['version']) > version_key(item['version']):
+                    print(f"  drop {item['file']} (older than {previous['file']} for platform {platform})")
+                    continue
+                if previous is not None and previous['file'] != item['file']:
+                    print(f"  drop {previous['file']} (older than {item['file']} for platform {platform})")
+                chosen[platform] = item
+        kept = {id(item): item for item in chosen.values()}
+        primary = max(kept.values(), key=lambda x: version_key(x['version']))
         entry = {
             'id': pid,
             'name': names.get(pid) or old_names.get(pid) or pid,
-            'version': item['version'],
-            'file': item['file'],
-            'size': item['size'],
-            'sha256': item['sha256'],
+            'version': primary['version'],
+            'file': primary['file'],
+            'size': primary['size'],
+            'sha256': primary['sha256'],
         }
-        if item['platforms'] is not None:
-            entry['platforms'] = item['platforms']
+        description = descriptions.get(pid) or old_descriptions.get(pid)
+        if description:
+            entry['description'] = description
+        icon = icons_dir / f'{pid}.svg'
+        if icon.is_file():
+            entry['icon'] = f'icons/{pid}.svg'
+        union = sorted({p for item in kept.values() for p in (item['platforms'] or [])})
+        if union:
+            entry['platforms'] = union
+        if len(kept) > 1:
+            entry['files'] = {
+                platform: {'file': item['file'], 'size': item['size'],
+                           'sha256': item['sha256'], 'version': item['version']}
+                for platform, item in sorted(chosen.items()) if platform != '*'
+            }
         packages[pid] = entry
 
     repo = args.repo or (existing.get('repo') if isinstance(existing, dict) else None) or 'Zero3 Plugins'

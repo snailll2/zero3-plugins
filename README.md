@@ -11,9 +11,12 @@ https://raw.githubusercontent.com/snailll2/zero3-plugins/main/catalog.json
 ## 目录结构
 
 ```text
-catalog.json                 插件目录（商店读取的入口）
-packages/<id>-<version>.z3pkg  已签名的插件包（NX5 ARM / Z3PKG003）
-tools/generate-catalog.py    从 packages/ 重新生成 catalog.json
+catalog.json                        插件目录（商店读取的入口）
+packages/<id>-<version>.z3pkg       已签名的插件包（多平台声明时留在根目录）
+packages/<platform>/<id>-<version>.z3pkg  单平台二进制按平台分子目录（如 packages/nx5/）
+descriptions.json                   id -> 说明文案（生成目录时并入每个条目的 description）
+icons/<id>.svg                      插件图标（生成目录时并入每个条目的 icon，相对路径）
+tools/generate-catalog.py           从 packages/ 递归重新生成 catalog.json
 ```
 
 `catalog.json`：
@@ -26,6 +29,8 @@ tools/generate-catalog.py    从 packages/ 重新生成 catalog.json
     {
       "id": "xiaozhi",
       "name": "小智语音",
+      "description": "小智语音：面板麦克风/扬声器语音对话，MCP 工具控制实体池设备",
+      "icon": "icons/xiaozhi.svg",
       "version": "0.1.4",
       "file": "packages/xiaozhi-0.1.4.z3pkg",
       "size": 1643002,
@@ -37,6 +42,8 @@ tools/generate-catalog.py    从 packages/ 重新生成 catalog.json
 ```
 
 - `file` 相对仓库根目录（`catalog.json` 所在目录）；商店用仓库基地址拼接下载。
+- `description` / `icon` 可选：分别来自 `descriptions.json` 与 `icons/<id>.svg`，缺哪个字段商店就少显示哪项（图标回退到内置默认图形）。
+- **多平台二进制**：同一插件 id 放多份包（每个平台一份，`packages/<platform>/` 子目录），生成器输出 `files` 映射 `平台 -> {file,size,sha256,version}`；商店按设备 `/api/version` 的 `platform` 选文件下载。单包插件保持旧式 `file`/`size`/`sha256`/`platforms` 字段，两种形态并存。同一平台出现多份包时保留版本最高的一份并在生成时报告。
 - `platforms` 来自插件包内的 `Z3PLT001` 平台声明（缺省表示全平台）；商店据此标记「不兼容当前设备」并禁用安装。
 - 包是已签名包（`Z3PKG003`，RSA-2048/3072/4096）：设备侧仍按本机受信发布者公钥校验签名，目录里的 `sha256` 仅作完整性参考。
 
@@ -54,7 +61,7 @@ tools/generate-catalog.py    从 packages/ 重新生成 catalog.json
 
 1. 用 SDK 2.0 为目标平台构建并签名插件包（每个包含 `plugin.json` 的插件目录执行 `z3 package --target nx5 --sign-key <publisher.pem>`，产物在 `.z3/nx5/<id>.z3pkg`）。
 2. 把包放到 `packages/<id>-<version>.z3pkg`，同一 `id` 只保留当前一个版本（旧包移除或归档）。
-3. 重新生成目录（会保留原有 `repo`/`generated` 以外按 id 记录的显示名，也可用 `--names` 传入 `id -> 名称` 映射）：
+3. 重新生成目录（保留原有按 id 记录的显示名与说明；也可用 `--names`/`--descriptions` 传入映射）。说明文案维护在 `descriptions.json`，图标放 `icons/<id>.svg`（与源码树 `plugins/<id>/icon.svg` 同源，打包进包内的图标由 `web/components.json` 的 `icon` 键声明）：
 
    ```sh
    python3 tools/generate-catalog.py
