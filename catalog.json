@@ -1,6 +1,6 @@
 {
   "repo": "Zero3 Plugins",
-  "generated": "2026-12-29T08:28:28Z",
+  "generated": "2026-12-29T08:50:17Z",
   "packages": [
     {
       "id": "aciga",
@@ -12,17 +12,10 @@
       "description": "原厂设备桥接：把 ACIGA 面板已绑定的 Zigbee/BLE 子设备接入实体池并支持控制（复用原厂 aciga_broker 总线）",
       "icon": "icons/aciga.svg",
       "platforms": [
-        "nx5",
         "zero3",
         "zero3s"
       ],
       "files": {
-        "nx5": {
-          "file": "packages/nx5/aciga-0.1.5.z3pkg",
-          "size": 723633,
-          "sha256": "3f7d33ab6e32a9cce72d6c8bd54b226094e145e60119eef6570a880c86b00f71",
-          "version": "0.1.5"
-        },
         "zero3": {
           "file": "packages/zero3/aciga-0.2.9.z3pkg",
           "size": 727997,
@@ -99,23 +92,8 @@
       "description": "AI 计划 · 数据：采集并归一化家庭与实体数据，为 AI 计划卡片提供历史、统计与依赖服务",
       "icon": "icons/ai-plan-data.svg",
       "platforms": [
-        "nx5",
         "zero3"
-      ],
-      "files": {
-        "nx5": {
-          "file": "packages/nx5/ai-plan-data-0.18.1.z3pkg",
-          "size": 877373,
-          "sha256": "57f995d0ea659b2d0201f061fca04b4e1182fe163077ee8a1c8f6a16e95a319d",
-          "version": "0.18.1"
-        },
-        "zero3": {
-          "file": "packages/zero3/ai-plan-data-0.18.2.z3pkg",
-          "size": 882702,
-          "sha256": "3eb163fe04756986b2a0ec9104f84c29cc2e9c5e35f50d1a7998fed15ce80cd6",
-          "version": "0.18.2"
-        }
-      }
+      ]
     },
     {
       "id": "ai-plan-ui",
@@ -127,23 +105,8 @@
       "description": "AI 计划 · 卡片：面板原生 AI 计划卡片组件，展示日程、家庭概览与 AI 建议（依赖 ai-plan-data）",
       "icon": "icons/ai-plan-ui.svg",
       "platforms": [
-        "nx5",
         "zero3"
-      ],
-      "files": {
-        "nx5": {
-          "file": "packages/nx5/ai-plan-ui-0.18.3.z3pkg",
-          "size": 312176,
-          "sha256": "df6e8baabdd86c860fd2b6553355236cb72d9347993dca86acd01b8a38df5dae",
-          "version": "0.18.3"
-        },
-        "zero3": {
-          "file": "packages/zero3/ai-plan-ui-0.18.4.z3pkg",
-          "size": 312198,
-          "sha256": "ebf5f6190de05e948d743f26ca2e4a1050bfdbb7f4dc2f2c1339648827a500db",
-          "version": "0.18.4"
-        }
-      }
+      ]
     },
     {
       "id": "ble",
@@ -155,17 +118,10 @@
       "description": "蓝牙代理：扫描/连接 BLE 设备，经 MQTT 桥接接入实体池并支持控制（与 Zigbee 网关共用 radio 网关服务）",
       "icon": "icons/ble.svg",
       "platforms": [
-        "nx5",
         "zero3",
         "zero3s"
       ],
       "files": {
-        "nx5": {
-          "file": "packages/nx5/ble-3.2.2.z3pkg",
-          "size": 1228469,
-          "sha256": "ccda0debd1152198e9de4d4deda370badafd281449e824e2b82801e77a6d18a4",
-          "version": "3.2.2"
-        },
         "zero3": {
           "file": "packages/zero3/ble-3.2.3.z3pkg",
           "size": 1232824,
@@ -190,17 +146,10 @@
       "description": "摄像头：接入摄像头通道并提供实时画面预览与管理组件页，画面可作为实体接入",
       "icon": "icons/camera.svg",
       "platforms": [
-        "nx5",
         "zero3",
         "zero3s"
       ],
       "files": {
-        "nx5": {
-          "file": "packages/nx5/camera-3.0.2-r100a49.z3pkg",
-          "size": 710830,
-          "sha256": "80ea5bbe1ad447daa01ccf97eac1650cb323ed0037f3cf16c58c606949202e9d",
-          "version": "3.0.2-r100a49"
-        },
         "zero3": {
           "file": "packages/zero3/camera-3.0.7.z3pkg",
           "size": 739867,
@@ -259,7 +208,6 @@
       "icon": "icons/entity-ui.svg",
       "platforms": [
         "moore4c",
-        "nx5",
         "z6",
         "zero3",
         "zero3s"
@@ -270,12 +218,6 @@
           "size": 436134,
           "sha256": "2880bc5502671e56785c40f762a5659e79c6bbe61be1056aea4e23a26b6c4b33",
           "version": "1.1.20"
-        },
-        "nx5": {
-          "file": "packages/nx5/entity-ui-1.1.7.z3pkg",
-          "size": 335251,
-          "sha256": "5c6a1e1eee39f3a59022a7a9a08f0ef7476fe922e71b7c080018ed0bac08b064",
-          "version": "1.1.7"
         },
         "z6": {
           "file": "packages/z6/entity-ui-1.1.20.z3pkg",
@@ -334,35 +276,21 @@
       "id": "file-manager",
       "name": "文件管理",
       "version": "1.2.2",
-      "file": "packages/file-manager-1.2.2.z3pkg",
-      "size": 695943,
-      "sha256": "808af7d26444f22c45db193db9f6adc973d93cb28412da8215b8efa01202eb78",
+      "file": "packages/moore4c/file-manager-1.2.2.z3pkg",
+      "size": 325452,
+      "sha256": "80ee11c313ec73a9a001a067f969826c9a52a08a775fc04c5bae3871a94c07a2",
       "description": "文件管理：浏览面板文件系统，支持上传、下载、重命名与目录管理，背景图片等走同一通道",
       "icon": "icons/file-manager.svg",
       "platforms": [
-        "android720",
         "moore4c",
-        "nx5",
         "zero3",
         "zero3s"
       ],
       "files": {
-        "android720": {
-          "file": "packages/file-manager-1.2.2.z3pkg",
-          "size": 695943,
-          "sha256": "808af7d26444f22c45db193db9f6adc973d93cb28412da8215b8efa01202eb78",
-          "version": "1.2.2"
-        },
         "moore4c": {
           "file": "packages/moore4c/file-manager-1.2.2.z3pkg",
           "size": 325452,
           "sha256": "80ee11c313ec73a9a001a067f969826c9a52a08a775fc04c5bae3871a94c07a2",
-          "version": "1.2.2"
-        },
-        "nx5": {
-          "file": "packages/file-manager-1.2.2.z3pkg",
-          "size": 695943,
-          "sha256": "808af7d26444f22c45db193db9f6adc973d93cb28412da8215b8efa01202eb78",
           "version": "1.2.2"
         },
         "zero3": {
@@ -389,18 +317,11 @@
       "description": "Home Assistant：连接 HA 实例，把 HA 实体同步进实体池并支持控制与事件订阅（支持 http/https）",
       "icon": "icons/homeassistant.svg",
       "platforms": [
-        "nx5",
         "z6",
         "zero3",
         "zero3s"
       ],
       "files": {
-        "nx5": {
-          "file": "packages/nx5/homeassistant-3.2.3.z3pkg",
-          "size": 1291716,
-          "sha256": "8359b48d3f4862337ef1295c8cf042a834a4e626213eadb1388e6fd82f58adfc",
-          "version": "3.2.3"
-        },
         "z6": {
           "file": "packages/z6/homeassistant-3.3.0.z3pkg",
           "size": 1108632,
@@ -425,23 +346,16 @@
       "id": "intercom",
       "name": "语音对讲",
       "version": "1.5.1",
-      "file": "packages/nx5/intercom-1.5.1.z3pkg",
-      "size": 684923,
-      "sha256": "58cdaddb4f90aa9d4a3f7bff36678ecb6312cea23c398f9831a36198c6e82e0c",
+      "file": "packages/zero3/intercom-1.5.1.z3pkg",
+      "size": 684934,
+      "sha256": "fc101ee1b616b0cd8635357193d8feafc5b57f888309f28798d504f7251d60f7",
       "description": "语音对讲：室内机与门口机呼叫、通话与开门控制，联系人与模式在工作台配置",
       "icon": "icons/intercom.svg",
       "platforms": [
-        "nx5",
         "zero3",
         "zero3s"
       ],
       "files": {
-        "nx5": {
-          "file": "packages/nx5/intercom-1.5.1.z3pkg",
-          "size": 684923,
-          "sha256": "58cdaddb4f90aa9d4a3f7bff36678ecb6312cea23c398f9831a36198c6e82e0c",
-          "version": "1.5.1"
-        },
         "zero3": {
           "file": "packages/zero3/intercom-1.5.1.z3pkg",
           "size": 684934,
@@ -460,24 +374,17 @@
       "id": "mijia",
       "name": "米家",
       "version": "3.3.6",
-      "file": "packages/zero3/mijia-3.3.6.z3pkg",
-      "size": 1222058,
-      "sha256": "8f218ada867de77a33533e5a47a80639277f3f935f4db6949bc6edef2b8906c6",
+      "file": "packages/z6/mijia-3.3.6.z3pkg",
+      "size": 2021014,
+      "sha256": "cbda6ed5cb7ec1700ede3ab886b72510334a90c8a7d3a5d09dee96504be2de89",
       "description": "米家：接入小米米家设备，同步实体并支持控制，本地中枢直连与云端通道可并存",
       "icon": "icons/mijia.svg",
       "platforms": [
-        "nx5",
         "z6",
         "zero3",
         "zero3s"
       ],
       "files": {
-        "nx5": {
-          "file": "packages/nx5/mijia-3.2.3.z3pkg",
-          "size": 3880080,
-          "sha256": "e60f86f45a7e47125212ab4bbc50be5a47672b80a84e6a3e5f3fab6170e31f6a",
-          "version": "3.2.3"
-        },
         "z6": {
           "file": "packages/z6/mijia-3.3.6.z3pkg",
           "size": 2021014,
@@ -508,18 +415,11 @@
       "description": "监控仪表盘：面板原生监控卡片，实时展示 CPU/内存/存储/负载等指标与历史曲线",
       "icon": "icons/monitoring-dashboard-ui.svg",
       "platforms": [
-        "nx5",
         "z6",
         "zero3",
         "zero3s"
       ],
       "files": {
-        "nx5": {
-          "file": "packages/nx5/monitoring-dashboard-ui-2.7.1.z3pkg",
-          "size": 123272,
-          "sha256": "669d19aeca977e26cb9ae50514b6295263e1eecf6e5d6dca8953e3ea1534c25a",
-          "version": "2.7.1"
-        },
         "z6": {
           "file": "packages/z6/monitoring-dashboard-ui-2.7.5.z3pkg",
           "size": 131399,
@@ -550,24 +450,10 @@
       "description": "MQTT 实体：把 MQTT 主题映射为实体池设备与实体，支持按 profile 配置接入与控制",
       "icon": "icons/mqtt-entities.svg",
       "platforms": [
-        "moore4c",
-        "nx5",
         "zero3",
         "zero3s"
       ],
       "files": {
-        "moore4c": {
-          "file": "packages/mqtt-entities-3.0.2-r10.z3pkg",
-          "size": 1161602,
-          "sha256": "188fac176617cb26f3f2cd4b2bf38c83b2e620a2cf2cdc3715b0eb4b147204bb",
-          "version": "3.0.2-r10"
-        },
-        "nx5": {
-          "file": "packages/mqtt-entities-3.0.2-r10.z3pkg",
-          "size": 1161602,
-          "sha256": "188fac176617cb26f3f2cd4b2bf38c83b2e620a2cf2cdc3715b0eb4b147204bb",
-          "version": "3.0.2-r10"
-        },
         "zero3": {
           "file": "packages/zero3/mqtt-entities-3.0.2-r11.z3pkg",
           "size": 1161595,
@@ -592,17 +478,10 @@
       "description": "实体按键：为面板物理按键分配动作，可映射到实体控制或场景触发",
       "icon": "icons/physical-keys.svg",
       "platforms": [
-        "nx5",
         "zero3",
         "zero3s"
       ],
       "files": {
-        "nx5": {
-          "file": "packages/nx5/physical-keys-1.2.z3pkg",
-          "size": 608339,
-          "sha256": "7a4a68d844ff4a2bd3be1e0d45e45de61319c3af530ce838ba51a1d29cfa22dc",
-          "version": "1.2"
-        },
         "zero3": {
           "file": "packages/zero3/physical-keys-1.3.z3pkg",
           "size": 608350,
@@ -621,23 +500,16 @@
       "id": "scene-3d-ui",
       "name": "3D 场景",
       "version": "0.8.3",
-      "file": "packages/nx5/scene-3d-ui-0.8.3.z3pkg",
-      "size": 50663,
-      "sha256": "bdc41b1181e3de32ef33f4f3e12182fcc7cbdee4200b9adcc01a9e56ef1453b1",
+      "file": "packages/zero3/scene-3d-ui-0.8.3.z3pkg",
+      "size": 92166,
+      "sha256": "a81538f5ab4b00eb0d38ede33a63f6d7f4b0abe15d356764e594e764abac98f6",
       "description": "3D 场景：面板原生 3D 渲染卡片，用于展示可交互的立体场景组件",
       "icon": "icons/scene-3d-ui.svg",
       "platforms": [
-        "nx5",
         "zero3",
         "zero3s"
       ],
       "files": {
-        "nx5": {
-          "file": "packages/nx5/scene-3d-ui-0.8.3.z3pkg",
-          "size": 50663,
-          "sha256": "bdc41b1181e3de32ef33f4f3e12182fcc7cbdee4200b9adcc01a9e56ef1453b1",
-          "version": "0.8.3"
-        },
         "zero3": {
           "file": "packages/zero3/scene-3d-ui-0.8.3.z3pkg",
           "size": 92166,
@@ -662,30 +534,16 @@
       "description": "本地 Shell 命令：登记面板本地可执行命令（commands.json 白名单），供工作台调用并回传输出",
       "icon": "icons/shell-command.svg",
       "platforms": [
-        "android720",
         "moore4c",
-        "nx5",
         "zero3",
         "zero3s"
       ],
       "files": {
-        "android720": {
-          "file": "packages/shell-command-1.2.2.z3pkg",
-          "size": 608402,
-          "sha256": "12e25d577423f9312a128452ef40fa49c1f66db0a5df441ef3cb53c7b1746d9d",
-          "version": "1.2.2"
-        },
         "moore4c": {
           "file": "packages/moore4c/shell-command-1.2.3.z3pkg",
           "size": 239741,
           "sha256": "43b6c360c68605b03f30f59f8ef582269d9ea03d84a8ae8e7a89be5258ad5465",
           "version": "1.2.3"
-        },
-        "nx5": {
-          "file": "packages/shell-command-1.2.2.z3pkg",
-          "size": 608402,
-          "sha256": "12e25d577423f9312a128452ef40fa49c1f66db0a5df441ef3cb53c7b1746d9d",
-          "version": "1.2.2"
         },
         "zero3": {
           "file": "packages/zero3/shell-command-1.2.3.z3pkg",
@@ -711,30 +569,16 @@
       "description": "UDP 命令：通过 UDP 报文控制/上报设备，把指定端口的命令映射为实体动作",
       "icon": "icons/udp-command.svg",
       "platforms": [
-        "android720",
         "moore4c",
-        "nx5",
         "zero3",
         "zero3s"
       ],
       "files": {
-        "android720": {
-          "file": "packages/udp-command-1.3.z3pkg",
-          "size": 661644,
-          "sha256": "03f621f6f97c0e4ea7720cc3ee709cc1500f9ca5afc0227e4ef40f5a08f4c01a",
-          "version": "1.3"
-        },
         "moore4c": {
           "file": "packages/moore4c/udp-command-1.4.z3pkg",
           "size": 240599,
           "sha256": "6934c9f2d83c90d0c5f6a924cb2fd9cb2b7de7cfbb20bd5de479b338a8e61247",
           "version": "1.4"
-        },
-        "nx5": {
-          "file": "packages/udp-command-1.3.z3pkg",
-          "size": 661644,
-          "sha256": "03f621f6f97c0e4ea7720cc3ee709cc1500f9ca5afc0227e4ef40f5a08f4c01a",
-          "version": "1.3"
         },
         "zero3": {
           "file": "packages/zero3/udp-command-1.4.z3pkg",
@@ -754,24 +598,17 @@
       "id": "weather",
       "name": "天气",
       "version": "3.1.1-g39",
-      "file": "packages/nx5/weather-3.1.1-g39.z3pkg",
-      "size": 3328772,
-      "sha256": "3d517f0f125e427555b073ee9f4b7feb1889332602ec7311b99b8ca0f2616db4",
+      "file": "packages/z6/weather-3.1.1-g39.z3pkg",
+      "size": 1326772,
+      "sha256": "768e9a800fa6fe5fc13e91a7d63778cba3703814b6a4d043925865539ae08e92",
       "description": "天气：拉取在线天气并注册温度/湿度/预报等实体，供面板卡片使用",
       "icon": "icons/weather.svg",
       "platforms": [
-        "nx5",
         "z6",
         "zero3",
         "zero3s"
       ],
       "files": {
-        "nx5": {
-          "file": "packages/nx5/weather-3.1.1-g39.z3pkg",
-          "size": 3328772,
-          "sha256": "3d517f0f125e427555b073ee9f4b7feb1889332602ec7311b99b8ca0f2616db4",
-          "version": "3.1.1-g39"
-        },
         "z6": {
           "file": "packages/z6/weather-3.1.1-g39.z3pkg",
           "size": 1326772,
@@ -803,7 +640,6 @@
       "icon": "icons/web-terminal.svg",
       "platforms": [
         "moore4c",
-        "nx5",
         "zero3",
         "zero3s"
       ],
@@ -813,12 +649,6 @@
           "size": 266734,
           "sha256": "64ea464fa3b1b7a100e5d7076a1e5f632c01cf003712a1e829621c1118e46f22",
           "version": "1.2.4"
-        },
-        "nx5": {
-          "file": "packages/web-terminal-1.2.1.z3pkg",
-          "size": 638271,
-          "sha256": "c99e37a8c56398bb6b78741b8da238677ee7a27885110aa1d48e8e9016cfc335",
-          "version": "1.2.1"
         },
         "zero3": {
           "file": "packages/zero3/web-terminal-1.2.4.z3pkg",
@@ -844,17 +674,10 @@
       "description": "小智语音：面板麦克风/扬声器语音对话，MCP 工具控制实体池设备",
       "icon": "icons/xiaozhi.svg",
       "platforms": [
-        "nx5",
         "zero3",
         "zero3s"
       ],
       "files": {
-        "nx5": {
-          "file": "packages/nx5/xiaozhi-0.1.4.z3pkg",
-          "size": 1643002,
-          "sha256": "f2575d0d1135faa77eb0e9b4dd9d4391ae8b18106e696050ff47d4da66525499",
-          "version": "0.1.4"
-        },
         "zero3": {
           "file": "packages/zero3/xiaozhi-0.1.6.z3pkg",
           "size": 1657711,
@@ -873,23 +696,16 @@
       "id": "zigbee",
       "name": "Zigbee 网关",
       "version": "3.2.2",
-      "file": "packages/nx5/zigbee-3.2.2.z3pkg",
-      "size": 1271257,
-      "sha256": "aa0685c2e110c7503dcd2871d8a7e9f2fdc50e23bb354ed2a666fab29b0d765b",
+      "file": "packages/zero3/zigbee-3.2.2.z3pkg",
+      "size": 1272013,
+      "sha256": "e1dfd56d26769b739dd69d664e0d3a3a1aa1c2f94101b2a57cd25ac64f90867c",
       "description": "Zigbee 网关：扫描/配对 Zigbee 设备，经 MQTT 桥接接入实体池并支持控制（与蓝牙代理共用 radio 网关）",
       "icon": "icons/zigbee.svg",
       "platforms": [
-        "nx5",
         "zero3",
         "zero3s"
       ],
       "files": {
-        "nx5": {
-          "file": "packages/nx5/zigbee-3.2.2.z3pkg",
-          "size": 1271257,
-          "sha256": "aa0685c2e110c7503dcd2871d8a7e9f2fdc50e23bb354ed2a666fab29b0d765b",
-          "version": "3.2.2"
-        },
         "zero3": {
           "file": "packages/zero3/zigbee-3.2.2.z3pkg",
           "size": 1272013,
