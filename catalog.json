@@ -1,6 +1,6 @@
 {
   "repo": "Zero3 Plugins",
-  "generated": "2026-12-29T10:48:10Z",
+  "generated": "2026-12-29T11:35:02Z",
   "packages": [
     {
       "id": "aciga",
@@ -325,17 +325,24 @@
       "id": "homeassistant",
       "name": "Home Assistant",
       "version": "3.3.0",
-      "file": "packages/z6/homeassistant-3.3.0.z3pkg",
-      "size": 1108632,
-      "sha256": "b9a25e0918147a7a9bf8dc3e90ada2bc1a261c3c25a6a29d4f767fb9ea23d402",
+      "file": "packages/android720/homeassistant-3.3.0.z3pkg",
+      "size": 4142957,
+      "sha256": "8efdaafd58b9c552231d8d0e002111b4b8eeaf0a9e301001c56357628a66cb10",
       "description": "Home Assistant：连接 HA 实例，把 HA 实体同步进实体池并支持控制与事件订阅（支持 http/https）",
       "icon": "icons/homeassistant.svg",
       "platforms": [
+        "android720",
         "z6",
         "zero3",
         "zero3s"
       ],
       "files": {
+        "android720": {
+          "file": "packages/android720/homeassistant-3.3.0.z3pkg",
+          "size": 4142957,
+          "sha256": "8efdaafd58b9c552231d8d0e002111b4b8eeaf0a9e301001c56357628a66cb10",
+          "version": "3.3.0"
+        },
         "z6": {
           "file": "packages/z6/homeassistant-3.3.0.z3pkg",
           "size": 1108632,
@@ -388,17 +395,24 @@
       "id": "mijia",
       "name": "米家",
       "version": "3.3.6",
-      "file": "packages/z6/mijia-3.3.6.z3pkg",
-      "size": 2021014,
-      "sha256": "cbda6ed5cb7ec1700ede3ab886b72510334a90c8a7d3a5d09dee96504be2de89",
+      "file": "packages/android720/mijia-3.3.6.z3pkg",
+      "size": 9325259,
+      "sha256": "99fd150879d3b761a955a406c56906677705b27a212eb17b3b27a70dbb5ad97b",
       "description": "米家：接入小米米家设备，同步实体并支持控制，本地中枢直连与云端通道可并存",
       "icon": "icons/mijia.svg",
       "platforms": [
+        "android720",
         "z6",
         "zero3",
         "zero3s"
       ],
       "files": {
+        "android720": {
+          "file": "packages/android720/mijia-3.3.6.z3pkg",
+          "size": 9325259,
+          "sha256": "99fd150879d3b761a955a406c56906677705b27a212eb17b3b27a70dbb5ad97b",
+          "version": "3.3.6"
+        },
         "z6": {
           "file": "packages/z6/mijia-3.3.6.z3pkg",
           "size": 2021014,
@@ -458,16 +472,23 @@
       "id": "mqtt-entities",
       "name": "MQTT 实体",
       "version": "3.0.2-r11",
-      "file": "packages/zero3/mqtt-entities-3.0.2-r11.z3pkg",
-      "size": 1161595,
-      "sha256": "5ab5d670d78460365d306b8535bc03a89f8bc440fbe9c6baadb927256ba28b97",
+      "file": "packages/android720/mqtt-entities-3.0.2-r11.z3pkg",
+      "size": 3990108,
+      "sha256": "dc093947cbd1a048322c21d39f15903ad9ca3538370819abc16add284ae26a07",
       "description": "MQTT 实体：把 MQTT 主题映射为实体池设备与实体，支持按 profile 配置接入与控制",
       "icon": "icons/mqtt-entities.svg",
       "platforms": [
+        "android720",
         "zero3",
         "zero3s"
       ],
       "files": {
+        "android720": {
+          "file": "packages/android720/mqtt-entities-3.0.2-r11.z3pkg",
+          "size": 3990108,
+          "sha256": "dc093947cbd1a048322c21d39f15903ad9ca3538370819abc16add284ae26a07",
+          "version": "3.0.2-r11"
+        },
         "zero3": {
           "file": "packages/zero3/mqtt-entities-3.0.2-r11.z3pkg",
           "size": 1161595,
@@ -626,17 +647,24 @@
       "id": "weather",
       "name": "天气",
       "version": "3.1.1-g39",
-      "file": "packages/z6/weather-3.1.1-g39.z3pkg",
-      "size": 1326772,
-      "sha256": "768e9a800fa6fe5fc13e91a7d63778cba3703814b6a4d043925865539ae08e92",
+      "file": "packages/android720/weather-3.1.1-g39.z3pkg",
+      "size": 8409529,
+      "sha256": "7338a3a96382a41cdab907c6609434856223ea6cf18f802a523d250b1bf7f867",
       "description": "天气：拉取在线天气并注册温度/湿度/预报等实体，供面板卡片使用",
       "icon": "icons/weather.svg",
       "platforms": [
+        "android720",
         "z6",
         "zero3",
         "zero3s"
       ],
       "files": {
+        "android720": {
+          "file": "packages/android720/weather-3.1.1-g39.z3pkg",
+          "size": 8409529,
+          "sha256": "7338a3a96382a41cdab907c6609434856223ea6cf18f802a523d250b1bf7f867",
+          "version": "3.1.1-g39"
+        },
         "z6": {
           "file": "packages/z6/weather-3.1.1-g39.z3pkg",
           "size": 1326772,
@@ -661,17 +689,24 @@
       "id": "web-terminal",
       "name": "Web 终端",
       "version": "1.2.4",
-      "file": "packages/moore4c/web-terminal-1.2.4.z3pkg",
-      "size": 266734,
-      "sha256": "64ea464fa3b1b7a100e5d7076a1e5f632c01cf003712a1e829621c1118e46f22",
+      "file": "packages/android720/web-terminal-1.2.4.z3pkg",
+      "size": 317175,
+      "sha256": "18f061e55a7f9e58cea2297e4110a45ee46b14558ed5dd71e9454e263acaf066",
       "description": "Web 终端：在浏览器里打开面板命令行终端（默认关闭，需 Z3_ENABLE_WEB_TERMINAL 启用）",
       "icon": "icons/web-terminal.svg",
       "platforms": [
+        "android720",
         "moore4c",
         "zero3",
         "zero3s"
       ],
       "files": {
+        "android720": {
+          "file": "packages/android720/web-terminal-1.2.4.z3pkg",
+          "size": 317175,
+          "sha256": "18f061e55a7f9e58cea2297e4110a45ee46b14558ed5dd71e9454e263acaf066",
+          "version": "1.2.4"
+        },
         "moore4c": {
           "file": "packages/moore4c/web-terminal-1.2.4.z3pkg",
           "size": 266734,
@@ -696,16 +731,23 @@
       "id": "xiaozhi",
       "name": "小智语音",
       "version": "0.1.6",
-      "file": "packages/zero3/xiaozhi-0.1.6.z3pkg",
-      "size": 1657711,
-      "sha256": "390716aa4aabd5216955ec1c23a4d42d8f99d3c7979681d1f77b09ed4bd2da20",
+      "file": "packages/android720/xiaozhi-0.1.6.z3pkg",
+      "size": 5793072,
+      "sha256": "a1b34fa1c1683046ee6cc8d7e04774d5a8e24f913082203ef2d5e964fd0d5921",
       "description": "小智语音：面板麦克风/扬声器语音对话，MCP 工具控制实体池设备",
       "icon": "icons/xiaozhi.svg",
       "platforms": [
+        "android720",
         "zero3",
         "zero3s"
       ],
       "files": {
+        "android720": {
+          "file": "packages/android720/xiaozhi-0.1.6.z3pkg",
+          "size": 5793072,
+          "sha256": "a1b34fa1c1683046ee6cc8d7e04774d5a8e24f913082203ef2d5e964fd0d5921",
+          "version": "0.1.6"
+        },
         "zero3": {
           "file": "packages/zero3/xiaozhi-0.1.6.z3pkg",
           "size": 1657711,
@@ -724,16 +766,23 @@
       "id": "zigbee",
       "name": "Zigbee 网关",
       "version": "3.2.2",
-      "file": "packages/zero3/zigbee-3.2.2.z3pkg",
-      "size": 1272013,
-      "sha256": "e1dfd56d26769b739dd69d664e0d3a3a1aa1c2f94101b2a57cd25ac64f90867c",
+      "file": "packages/android720/zigbee-3.2.2.z3pkg",
+      "size": 4131670,
+      "sha256": "8b2f41e126ca30a161e21ebd3907de926376cd67e317f53384b2930874bfb473",
       "description": "Zigbee 网关：扫描/配对 Zigbee 设备，经 MQTT 桥接接入实体池并支持控制（与蓝牙代理共用 radio 网关）",
       "icon": "icons/zigbee.svg",
       "platforms": [
+        "android720",
         "zero3",
         "zero3s"
       ],
       "files": {
+        "android720": {
+          "file": "packages/android720/zigbee-3.2.2.z3pkg",
+          "size": 4131670,
+          "sha256": "8b2f41e126ca30a161e21ebd3907de926376cd67e317f53384b2930874bfb473",
+          "version": "3.2.2"
+        },
         "zero3": {
           "file": "packages/zero3/zigbee-3.2.2.z3pkg",
           "size": 1272013,
