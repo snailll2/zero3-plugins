@@ -17,21 +17,31 @@
 其他入门示例（最小 process/资源插件）见源码仓 `plugins/examples/` 与
 `docs/plugin-dev/`（含 saver-clock 的开发文档）。
 
-## 构建
+## 构建不依赖 Zero3 源码仓
 
-插件从导出的 SDK 构建（`sdk/archives/` 里的版本与各插件发布时使用的 SDK 对齐，
-当前 `1.14.11`）。SDK 归档解压后就是源码仓的 `sdk/` 布局：
+只需要 SDK 两个压缩包（`sdk/archives/<版本>/` 下，当前 `1.14.11`，与各插件
+发布时使用的 SDK 对齐）+ 目标平台的交叉编译器（zero3/zero3s/moore4c 用
+`gcc-arm-linux-gnueabi[hf]`，z6 用 armv5 musl）+ 一个签名私钥：
 
 ```sh
-# 布局：示例目录与 sdk/ 同父目录（与 zero3 源码仓 plugins/<id> + sdk/ 一致）
-unzip sdk/archives/1.14.11.zip -d ~/zero3-sdk
-cp -r examples/demo-entities ~/zero3-sdk/plugins/
-cd ~/zero3-sdk
-python3 sdk/tools/z3 validate --project plugins/demo-entities
-python3 sdk/tools/z3 package --project plugins/demo-entities --target zero3 --sign-key <你的私钥>
+# 1) 两个包解压到同一目录（自动合并为一个 SDK 树）
+mkdir -p ~/zero3-sdk && cd ~/zero3-sdk
+unzip Zero3-Plugin-SDK-1.14.11.zip                     # 基座：sdk/tools、cmake、include、docs…
+unzip Zero3-Plugin-SDK-1.14.11-zero3-linux-arm.zip     # 目标扩展：targets/zero3-linux-arm（full-lvgl + 预编译库）
+
+# 2) 插件目录放在 sdk/ 旁边（与源码仓 plugins/<id> + sdk/ 同布局）
+cp -r examples/entity-ui plugins/
+
+# 3) 在插件目录里校验 / 打包（SDK 按自身位置定位，无需源码仓）
+cd plugins/entity-ui
+python3 ../../sdk/tools/z3 validate
+python3 ../../sdk/tools/z3 package --target zero3 --sign-key <你的私钥>
+# 产物：.z3/zero3/entity-ui.z3pkg
 ```
 
+- 2026-12-29 实测：`demo-entities`（process 插件）与 `entity-ui`（原生 UI 模块，
+  full-lvgl）均在仅含 SDK 两包 + `gcc-arm-linux-gnueabi` 的干净容器里打包成功。
 - `--target` 取值见各插件 `plugin.json` 的 `platforms`；安装包架构必须与设备匹配。
-- 签名：设备只信任已配置的发布者公钥（出厂内置 / 设置页导入）；未签名包安装时
-  需要在 Web 里显式确认。
-- 更多开发文档（13 篇）与最小示例也在 SDK 归档的 `docs/plugin-dev/` 里。
+- 签名：设备只信任已配置的发布者公钥（出厂内置 / 设置页导入）；自签测试包安装时
+  需在 Web 里显式确认。证书验证过的正式发布用发布者密钥。
+- 更多开发文档（13 篇）与最小示例在 SDK 的 `docs/plugin-dev/` 里。
