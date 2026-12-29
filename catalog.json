@@ -1,6 +1,6 @@
 {
   "repo": "Zero3 Plugins",
-  "generated": "2026-12-29T11:35:02Z",
+  "generated": "2026-12-29T12:13:35Z",
   "packages": [
     {
       "id": "aciga",
@@ -208,18 +208,25 @@
       "id": "entity-ui",
       "name": "实体组件 UI",
       "version": "1.1.20",
-      "file": "packages/moore4c/entity-ui-1.1.20.z3pkg",
-      "size": 436134,
-      "sha256": "2880bc5502671e56785c40f762a5659e79c6bbe61be1056aea4e23a26b6c4b33",
+      "file": "packages/android720/entity-ui-1.1.20-android720.z3pkg",
+      "size": 522731,
+      "sha256": "0d18c36f06c9d6211031eaef7c1651f2c7ff45a73a577b88380911ff931c9550",
       "description": "实体组件 UI：面板原生实体卡片组件库，提供富卡片渲染器与设计器可用的多种实体组件样式",
       "icon": "icons/entity-ui.svg",
       "platforms": [
+        "android720",
         "moore4c",
         "z6",
         "zero3",
         "zero3s"
       ],
       "files": {
+        "android720": {
+          "file": "packages/android720/entity-ui-1.1.20-android720.z3pkg",
+          "size": 522731,
+          "sha256": "0d18c36f06c9d6211031eaef7c1651f2c7ff45a73a577b88380911ff931c9550",
+          "version": "1.1.20"
+        },
         "moore4c": {
           "file": "packages/moore4c/entity-ui-1.1.20.z3pkg",
           "size": 436134,
