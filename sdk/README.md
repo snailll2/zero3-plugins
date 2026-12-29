@@ -1,7 +1,7 @@
 # Zero3 插件开发 SDK
 
-本目录提供 Zero3 插件开发 SDK 的索引入口。SDK 二进制附件发布在本仓库的 GitHub Releases
-（标签 `sdk-v<版本>`），最新版本与校验信息记录在 [`latest.json`](latest.json)。
+本目录提供 Zero3 插件开发 SDK 的索引入口。SDK 归档直接提交在本仓库 `sdk/archives/<版本>/`，
+最新版本与校验信息记录在 [`latest.json`](latest.json)。
 
 ## 获取 SDK
 
@@ -14,8 +14,7 @@
 - `Zero3-Plugin-SDK-<版本>-linux-aarch64.zip`：Linux AArch64 开发容器扩展。
 - `Zero3-Plugin-SDK-<版本>-moore4c-linux-arm.zip`：Moore 4c（ARMv7 hard-float）Full LVGL 扩展。
 
-也可以直接访问 Releases 页面：
-https://github.com/snailll2/zero3-plugins/releases
+归档路径：`sdk/archives/<版本>/`（raw：https://raw.githubusercontent.com/snailll2/zero3-plugins/main/sdk/archives/<版本>/）
 
 ## 解压与使用
 
