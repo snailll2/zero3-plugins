@@ -1,0 +1,30 @@
+[
+  {
+    "id": "network-dual-axis",
+    "type": "feature",
+    "enabled": true,
+    "col": 0,
+    "row": 0,
+    "w": 3,
+    "h": 2,
+    "name": "Network traffic",
+    "target": "zero3-ui:monitoring-dashboard-ui",
+    "entity_id": "pc.network",
+    "options": {
+      "plugin_config": {
+        "schema_version": 2,
+        "values": {
+          "title": "Network traffic",
+          "field": "download_mbps",
+          "chart": 0,
+          "refresh_ms": 5000,
+          "history_points": 60,
+          "color": "#23C4D8",
+          "overlay_1": "upload_mbps",
+          "overlay_2": "temperature_c",
+          "dual_axis": true
+        }
+      }
+    }
+  }
+]

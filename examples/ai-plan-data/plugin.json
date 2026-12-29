@@ -1,0 +1,56 @@
+{
+  "$schema": "../../../sdk/schemas/plugin.schema.json",
+  "schema": 2,
+  "id": "ai-plan-data",
+  "version": "0.18.2",  "platforms": [
+    "zero3"
+  ],
+
+  "name": "AI Plan 监控",
+  "service": {
+    "entry": "src/worker.c",
+    "sources": [
+      "src/plan.c"
+    ]
+  },
+  "settings": {
+    "source": "worker"
+  },
+  "i18n": {
+    "default_locale": "zh-CN",
+    "catalog_version": 1,
+    "catalogs": {
+      "zh-CN": "locales/zh-CN.json",
+      "zh-TW": "locales/zh-TW.json",
+      "en-US": "locales/en-US.json",
+      "es-ES": "locales/es-ES.json"
+    }
+  },
+  "web": {
+    "menu": {
+      "title": "AI Plan 数据源"
+    },
+    "entry": "web/page.html",
+    "script": "web/page.js",
+    "styles": [
+      "web/page.css"
+    ],
+    "page": "ai-plan",
+    "routes": [
+      "status",
+      "refresh",
+      "credential",
+      "credential-status",
+      "collector-check",
+      "collector-refresh",
+      "collector-status",
+      "collector-reload",
+      "collector-job",
+      "collector-history",
+      "credential-delete"
+    ]
+  },
+  "build": {
+    "cmake": "cmake/dependencies.cmake"
+  }
+}

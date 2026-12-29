@@ -1,0 +1,38 @@
+[
+  {
+    "id": "temperature-power",
+    "type": "feature",
+    "enabled": true,
+    "col": 0,
+    "row": 0,
+    "w": 3,
+    "h": 2,
+    "name": "Temperature and Power",
+    "target": "zero3-ui:monitoring-dashboard-ui",
+    "entity_id": "z3-bind:pc.cpu|pc.gpu|plug.power",
+    "options": {
+      "plugin_config": {
+        "schema_version": 2,
+        "values": {
+          "title": "Temperature and Power",
+          "field": "temperature_c",
+          "chart": 0,
+          "refresh_ms": 5000,
+          "history_points": 60,
+          "color": "#23C4D8",
+          "overlay_1": "temperature_c",
+          "overlay_2": "power_w",
+          "dual_axis": true,
+          "overlay_slots": 7,
+          "time_window": 900,
+          "left_min": "0",
+          "left_max": "100",
+          "right_min": "0",
+          "right_max": "200",
+          "threshold_warning": "70",
+          "threshold_critical": "85"
+        }
+      }
+    }
+  }
+]

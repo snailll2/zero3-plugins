@@ -1,0 +1,45 @@
+# Standalone (`z3 build`) dependencies for the AI Plan card module.
+# The workspace root next to the module directories carries the shared
+# history codec header (include/); LVGL headers come from --lvgl-include and
+# the LVGL symbols stay imports resolved by the UI host.
+get_filename_component(_ws "${Z3_PLUGIN_SOURCE_DIR}/.." ABSOLUTE)
+if(NOT EXISTS "${_ws}/include/history_codec.h" AND DEFINED SDK_ROOT AND EXISTS "${SDK_ROOT}/../plugins/ai-plan-monitor/include/history_codec.h")
+  get_filename_component(_ws "${SDK_ROOT}/../plugins/ai-plan-monitor" ABSOLUTE)
+endif()
+if(NOT EXISTS "${_ws}/include/history_codec.h")
+  message(FATAL_ERROR "ai-plan-ui: workspace include/history_codec.h not found at ${_ws}")
+endif()
+target_include_directories(${Z3_PLUGIN_TARGET} PRIVATE "${_ws}/include")
+# ui.c embeds the same yyjson parser the data module uses; link the SDK copy
+# (installed SDK exports Zero3::yyjson, the source SDK target is z3_sdk_yyjson).
+if(TARGET z3_sdk_yyjson)
+  set_target_properties(z3_sdk_yyjson PROPERTIES POSITION_INDEPENDENT_CODE ON)
+  target_link_libraries(${Z3_PLUGIN_TARGET} PRIVATE z3_sdk_yyjson)
+else()
+  target_link_libraries(${Z3_PLUGIN_TARGET} PRIVATE Zero3::yyjson)
+endif()
+
+# Target Full LVGL SDK export (LVGL headers/library) for the card renderer.
+if(NOT Z3_FULL_LVGL_SDK_DIR AND DEFINED ENV{Z3_FULL_LVGL_SDK_DIR})
+  set(Z3_FULL_LVGL_SDK_DIR "$ENV{Z3_FULL_LVGL_SDK_DIR}")
+endif()
+if(NOT Z3_FULL_LVGL_SDK_DIR AND Z3_TARGET_DEPS)
+  set(Z3_FULL_LVGL_SDK_DIR "${Z3_TARGET_DEPS}/full-lvgl")
+endif()
+if(NOT Z3_FULL_LVGL_SDK_DIR)
+  get_filename_component(_z3_platform_root "${CMAKE_CURRENT_LIST_DIR}/../../../.." ABSOLUTE)
+  if(NOT EXISTS "${_z3_platform_root}/sdk/targets/linux-aarch64" AND DEFINED SDK_ROOT AND EXISTS "${SDK_ROOT}/../sdk/targets/linux-aarch64")
+    get_filename_component(_z3_platform_root "${SDK_ROOT}/.." ABSOLUTE)
+  endif()
+  if(CMAKE_CROSSCOMPILING)
+    set(Z3_FULL_LVGL_SDK_DIR "${_z3_platform_root}/sdk/targets/zero3-linux-arm/full-lvgl")
+  else()
+    set(Z3_FULL_LVGL_SDK_DIR "${_z3_platform_root}/sdk/targets/linux-aarch64/full-lvgl")
+  endif()
+endif()
+if(Z3_FULL_LVGL_SDK_DIR)
+  find_package(Zero3FullLVGL CONFIG REQUIRED PATHS "${Z3_FULL_LVGL_SDK_DIR}" NO_DEFAULT_PATH)
+  target_link_libraries(${Z3_PLUGIN_TARGET} PRIVATE Zero3::FullLVGL m)
+elseif(NOT LVGL_INCLUDE)
+  message(FATAL_ERROR "ai-plan-ui: set Z3_FULL_LVGL_SDK_DIR to the exact Full LVGL SDK export from the target product build")
+endif()

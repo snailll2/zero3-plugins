@@ -1,0 +1,50 @@
+{
+  "component": {
+    "id": "monitor-4",
+    "type": "feature",
+    "enabled": true,
+    "col": 0,
+    "row": 1,
+    "w": 1,
+    "h": 1,
+    "name": "Download",
+    "target": "zero3-ui:monitoring-dashboard-ui",
+    "entity_id": "pc.network",
+    "options": {
+      "plugin_config": {
+        "schema_version": 2,
+        "values": {
+          "title": "Download",
+          "field": "download_mbps",
+          "chart": 1,
+          "refresh_ms": 5000,
+          "history_points": 60
+        }
+      }
+    }
+  },
+  "another_instance": {
+    "id": "monitor-5",
+    "type": "feature",
+    "enabled": true,
+    "col": 1,
+    "row": 1,
+    "w": 1,
+    "h": 1,
+    "name": "Upload",
+    "target": "zero3-ui:monitoring-dashboard-ui",
+    "entity_id": "pc.network",
+    "options": {
+      "plugin_config": {
+        "schema_version": 2,
+        "values": {
+          "title": "Upload",
+          "field": "upload_mbps",
+          "chart": 3,
+          "refresh_ms": 5000,
+          "history_points": 60
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../sdk/schemas/plugin.schema.json",
+  "schema": 2,
+  "id": "entity-ui-ring",
+  "version": "1.0.2",
+  "platforms": [
+    "zero3",
+    "zero3s",
+    "moore4c"
+  ],
+  "name": "实体卡片 · 环形",
+  "i18n": {
+    "default_locale": "zh-CN",
+    "catalog_version": 1,
+    "catalogs": {
+      "zh-CN": "locales/zh-CN.json",
+      "en-US": "locales/en-US.json"
+    }
+  },
+  "ui": {
+    "entry": "src/ring_entry.c",
+    "sources": [
+      "src/ring_card.c"
+    ],
+    "extension": "widget-factory",
+    "catalog": "ring-factories.json"
+  },
+  "build": {
+    "cmake": "cmake/dependencies.cmake"
+  }
+}

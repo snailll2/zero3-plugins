@@ -1,0 +1,10 @@
+{
+  "schema_version": 2,
+  "values": {
+    "title": "CPU Usage",
+    "field": "usage_percent",
+    "chart": 0,
+    "refresh_ms": 5000,
+    "history_points": 60
+  }
+}

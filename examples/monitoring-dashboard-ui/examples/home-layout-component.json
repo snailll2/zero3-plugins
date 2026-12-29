@@ -1,0 +1,24 @@
+{
+  "id": "monitor-1",
+  "type": "feature",
+  "enabled": true,
+  "col": 0,
+  "row": 0,
+  "w": 1,
+  "h": 1,
+  "name": "CPU Usage",
+  "target": "zero3-ui:monitoring-dashboard-ui",
+  "entity_id": "pc.cpu",
+  "options": {
+    "plugin_config": {
+      "schema_version": 2,
+      "values": {
+        "title": "CPU Usage",
+        "field": "usage_percent",
+        "chart": 0,
+        "refresh_ms": 5000,
+        "history_points": 60
+      }
+    }
+  }
+}
