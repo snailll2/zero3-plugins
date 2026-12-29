@@ -1,6 +1,6 @@
 {
   "repo": "Zero3 Plugins",
-  "generated": "2026-12-29T08:50:17Z",
+  "generated": "2026-12-29T10:48:10Z",
   "packages": [
     {
       "id": "aciga",
@@ -168,15 +168,22 @@
       "id": "demo-entities",
       "name": "demo-entities",
       "version": "0.1.3",
-      "file": "packages/moore4c/demo-entities-0.1.3.z3pkg",
-      "size": 240075,
-      "sha256": "859f78961632db7320840d336500eb112a432d11abea7b0bd73c2910ff55d4b8",
+      "file": "packages/android720/demo-entities-0.1.3.z3pkg",
+      "size": 291796,
+      "sha256": "3226db56365618180662f5b677c960031772fe3b21cae65ebb473e2a5d1fcb0f",
       "platforms": [
+        "android720",
         "moore4c",
         "zero3",
         "zero3s"
       ],
       "files": {
+        "android720": {
+          "file": "packages/android720/demo-entities-0.1.3.z3pkg",
+          "size": 291796,
+          "sha256": "3226db56365618180662f5b677c960031772fe3b21cae65ebb473e2a5d1fcb0f",
+          "version": "0.1.3"
+        },
         "moore4c": {
           "file": "packages/moore4c/demo-entities-0.1.3.z3pkg",
           "size": 240075,
@@ -276,17 +283,24 @@
       "id": "file-manager",
       "name": "文件管理",
       "version": "1.2.2",
-      "file": "packages/moore4c/file-manager-1.2.2.z3pkg",
-      "size": 325452,
-      "sha256": "80ee11c313ec73a9a001a067f969826c9a52a08a775fc04c5bae3871a94c07a2",
+      "file": "packages/android720/file-manager-1.2.2.z3pkg",
+      "size": 382724,
+      "sha256": "5457ee2df4922caf942f411e5ef6d8ff10a8155e5fde09577cc099f699d5ee0f",
       "description": "文件管理：浏览面板文件系统，支持上传、下载、重命名与目录管理，背景图片等走同一通道",
       "icon": "icons/file-manager.svg",
       "platforms": [
+        "android720",
         "moore4c",
         "zero3",
         "zero3s"
       ],
       "files": {
+        "android720": {
+          "file": "packages/android720/file-manager-1.2.2.z3pkg",
+          "size": 382724,
+          "sha256": "5457ee2df4922caf942f411e5ef6d8ff10a8155e5fde09577cc099f699d5ee0f",
+          "version": "1.2.2"
+        },
         "moore4c": {
           "file": "packages/moore4c/file-manager-1.2.2.z3pkg",
           "size": 325452,
@@ -528,17 +542,24 @@
       "id": "shell-command",
       "name": "本地 Shell 命令",
       "version": "1.2.3",
-      "file": "packages/moore4c/shell-command-1.2.3.z3pkg",
-      "size": 239741,
-      "sha256": "43b6c360c68605b03f30f59f8ef582269d9ea03d84a8ae8e7a89be5258ad5465",
+      "file": "packages/android720/shell-command-1.2.3.z3pkg",
+      "size": 287065,
+      "sha256": "59530c54527f6b0690784626405d3f555904a1175e39ea739548d139fc8e4c25",
       "description": "本地 Shell 命令：登记面板本地可执行命令（commands.json 白名单），供工作台调用并回传输出",
       "icon": "icons/shell-command.svg",
       "platforms": [
+        "android720",
         "moore4c",
         "zero3",
         "zero3s"
       ],
       "files": {
+        "android720": {
+          "file": "packages/android720/shell-command-1.2.3.z3pkg",
+          "size": 287065,
+          "sha256": "59530c54527f6b0690784626405d3f555904a1175e39ea739548d139fc8e4c25",
+          "version": "1.2.3"
+        },
         "moore4c": {
           "file": "packages/moore4c/shell-command-1.2.3.z3pkg",
           "size": 239741,
@@ -563,17 +584,24 @@
       "id": "udp-command",
       "name": "UDP 命令",
       "version": "1.4",
-      "file": "packages/moore4c/udp-command-1.4.z3pkg",
-      "size": 240599,
-      "sha256": "6934c9f2d83c90d0c5f6a924cb2fd9cb2b7de7cfbb20bd5de479b338a8e61247",
+      "file": "packages/android720/udp-command-1.4.z3pkg",
+      "size": 291895,
+      "sha256": "a9438ea8eaf0ad1d70bda2d01576569de4d35de69ddb06084ca6a47c46803a0c",
       "description": "UDP 命令：通过 UDP 报文控制/上报设备，把指定端口的命令映射为实体动作",
       "icon": "icons/udp-command.svg",
       "platforms": [
+        "android720",
         "moore4c",
         "zero3",
         "zero3s"
       ],
       "files": {
+        "android720": {
+          "file": "packages/android720/udp-command-1.4.z3pkg",
+          "size": 291895,
+          "sha256": "a9438ea8eaf0ad1d70bda2d01576569de4d35de69ddb06084ca6a47c46803a0c",
+          "version": "1.4"
+        },
         "moore4c": {
           "file": "packages/moore4c/udp-command-1.4.z3pkg",
           "size": 240599,
