@@ -22,35 +22,35 @@
       "target": "base",
       "name": "Zero3-Plugin-SDK-1.14.11.zip",
       "size": 1208097,
-      "sha256": "ab32b462fe8ac12be9771f6623622f7603e4ebd7b1b6c6cc7f44e8fed3d89ffa",
+      "sha256": "774c3e506663e96d720565095adc59b300757a6a1e737bfdfc63754e89658ab8",
       "url": "https://github.com/snailll2/zero3-plugins/releases/download/sdk-v1.14.11/Zero3-Plugin-SDK-1.14.11.zip"
     },
     {
       "target": "linux-aarch64",
       "name": "Zero3-Plugin-SDK-1.14.11-linux-aarch64.zip",
       "size": 6723519,
-      "sha256": "c28abca507eb57bcea0d0c8ef0e78404849536f3989bcd692958ec9cb40a222f",
+      "sha256": "f34a4ca0e0c6faeb8a7624ccde582cb5cc163fb494e2694230327f02727d04ee",
       "url": "https://github.com/snailll2/zero3-plugins/releases/download/sdk-v1.14.11/Zero3-Plugin-SDK-1.14.11-linux-aarch64.zip"
     },
     {
       "target": "zero3-linux-arm",
       "name": "Zero3-Plugin-SDK-1.14.11-zero3-linux-arm.zip",
       "size": 10704072,
-      "sha256": "ad4bd3a5e5f8b34169b3d492f5916f7d5e9ac3ccb618317616ccb8ada4d499c2",
+      "sha256": "4407ca26e7c88450c12df9a149abe9b9e468da6439546c11c9253c1005019446",
       "url": "https://github.com/snailll2/zero3-plugins/releases/download/sdk-v1.14.11/Zero3-Plugin-SDK-1.14.11-zero3-linux-arm.zip"
     },
     {
       "target": "z6-linux-arm",
       "name": "Zero3-Plugin-SDK-1.14.11-z6-linux-arm.zip",
       "size": 3083016,
-      "sha256": "1e033b28ca876f691977d85825e1181c3fff872e6a524fe7f95393d96722c2aa",
+      "sha256": "d6249ef17ce290d22a7ed4ede7412a8967f980a67f5cbb0a8d33a1541353f546",
       "url": "https://github.com/snailll2/zero3-plugins/releases/download/sdk-v1.14.11/Zero3-Plugin-SDK-1.14.11-z6-linux-arm.zip"
     },
     {
       "target": "moore4c-linux-arm",
       "name": "Zero3-Plugin-SDK-1.14.11-moore4c-linux-arm.zip",
       "size": 2255530,
-      "sha256": "a789074cf91a9a1744a042a263cb22ede1c779f7990df58b6c645f25946d742e",
+      "sha256": "94ef66410759a482a18e221e4001301d9976fb224ae2c4fb68ec3893f9feadfc",
       "url": "https://github.com/snailll2/zero3-plugins/releases/download/sdk-v1.14.11/Zero3-Plugin-SDK-1.14.11-moore4c-linux-arm.zip"
     }
   ]
