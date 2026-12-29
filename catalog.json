@@ -1,6 +1,6 @@
 {
   "repo": "Zero3 Plugins",
-  "generated": "2026-12-28T16:02:13Z",
+  "generated": "2026-12-29T08:28:28Z",
   "packages": [
     {
       "id": "aciga",
@@ -840,7 +840,7 @@
       "version": "0.1.6",
       "file": "packages/zero3/xiaozhi-0.1.6.z3pkg",
       "size": 1657711,
-      "sha256": "aca341199f35f8523020d62a2a4afb782fb6ad78d7f867e3ce327a6786795fd6",
+      "sha256": "390716aa4aabd5216955ec1c23a4d42d8f99d3c7979681d1f77b09ed4bd2da20",
       "description": "小智语音：面板麦克风/扬声器语音对话，MCP 工具控制实体池设备",
       "icon": "icons/xiaozhi.svg",
       "platforms": [
@@ -858,7 +858,7 @@
         "zero3": {
           "file": "packages/zero3/xiaozhi-0.1.6.z3pkg",
           "size": 1657711,
-          "sha256": "aca341199f35f8523020d62a2a4afb782fb6ad78d7f867e3ce327a6786795fd6",
+          "sha256": "390716aa4aabd5216955ec1c23a4d42d8f99d3c7979681d1f77b09ed4bd2da20",
           "version": "0.1.6"
         },
         "zero3s": {
