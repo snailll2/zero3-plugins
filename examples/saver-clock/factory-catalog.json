@@ -1,1 +1,0 @@
-{"version":1,"factories":[{"kind":"saver","component":"clock","title":"Saver clock / 屏保时钟","capabilities":["theme-aware"]}]}

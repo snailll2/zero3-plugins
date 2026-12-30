@@ -1,9 +1,0 @@
-{
-  "id": "entity-ui",
-  "description": "实体组件 UI：面板原生实体卡片组件库，提供富卡片渲染器与设计器可用的多种实体组件样式",
-  "package_abi": 3,
-  "manifest_schema": 1,
-  "runtime": "native-ui",
-  "protocol": "z3-ui-native-v1",
-  "ui_extension": "widget-factory"
-}

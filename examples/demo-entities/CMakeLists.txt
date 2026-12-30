@@ -1,8 +1,0 @@
-cmake_minimum_required(VERSION 3.16)
-list(APPEND CMAKE_MODULE_PATH "${CMAKE_CURRENT_LIST_DIR}/../../sdk/cmake")
-include(Z3PluginSDK)
-z3_add_process_plugin(z3_demo_entities src/main.c)
-target_compile_options(z3_demo_entities PRIVATE -Wall -Wextra -Werror -Wpedantic)
-target_link_libraries(z3_demo_entities PRIVATE m)
-include("${CMAKE_CURRENT_LIST_DIR}/../local-commands/package.cmake")
-z3_device_package(demo-entities z3_demo_entities 0.1.3)

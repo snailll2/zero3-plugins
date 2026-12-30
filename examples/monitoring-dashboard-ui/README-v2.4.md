@@ -1,7 +1,0 @@
-# Monitoring Metric UI 2.4.0
-
-One instance, one chart; up to three series, one required sensor Resource and two optional sensor Resources. Existing schema v2 single-Resource cards remain valid. Signed preview v6 declares `min_resources:1`, and the host descriptor declares three sensor slots. Use dense bindings such as `z3-bind:pc.cpu|pc.gpu|plug.power`. Each series selects a field and a slot; the primary series always uses slot 0. `overlay_slots` encodes the first overlay slot + 3 times the second overlay slot, with each slot in 0..2. Default 0 preserves both overlays on the primary resource. Example 7 selects slots 1 and 2. This keeps the instance schema within its existing 12-field limit. The Web editor exposes individual source selectors, not the encoded integer.
-
-The same field name may appear on distinct resources. History/cache identity includes Resource and field. Duplicate pairs are rejected. At most two recognized units; `dual_axis` enables separate automatic ranges. Gauges and rings remain primary-only. Missing optional bindings do not shift other slots and do not synthesize values. Three history buffers of up to 120 samples each remain bounded.
-
-See examples/home-layout-cross-resource.json. Deploy updated native host and Web designer as well as the signed module. The test publisher is not a production upgrade key. Host framebuffer and Chromium fixture tests do not replace ARM, real database, signed installation or physical-screen acceptance.

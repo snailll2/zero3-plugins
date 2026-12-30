@@ -1,1 +1,0 @@
-{"id": "saver-clock", "version": "1.0.2", "package_abi": 3, "manifest_schema": 1, "runtime": "native-ui", "protocol": "z3-ui-native-v1", "ui_extension": "saver-factory", "platforms": ["zero3"]}
