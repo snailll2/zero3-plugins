@@ -1,0 +1,152 @@
+[
+  {
+    "id": "monitor-1",
+    "type": "feature",
+    "enabled": true,
+    "col": 0,
+    "row": 0,
+    "w": 1,
+    "h": 1,
+    "name": "CPU Usage",
+    "target": "zero3-ui:monitoring-dashboard-ui",
+    "entity_id": "pc.cpu",
+    "options": {
+      "plugin_config": {
+        "schema_version": 2,
+        "values": {
+          "title": "CPU Usage",
+          "field": "usage_percent",
+          "chart": 0,
+          "refresh_ms": 5000,
+          "history_points": 60,
+          "color": "#4D9EFF"
+        }
+      }
+    }
+  },
+  {
+    "id": "monitor-2",
+    "type": "feature",
+    "enabled": true,
+    "col": 1,
+    "row": 0,
+    "w": 1,
+    "h": 1,
+    "name": "GPU Temperature",
+    "target": "zero3-ui:monitoring-dashboard-ui",
+    "entity_id": "pc.gpu",
+    "options": {
+      "plugin_config": {
+        "schema_version": 2,
+        "values": {
+          "title": "GPU Temperature",
+          "field": "temperature_c",
+          "chart": 4,
+          "refresh_ms": 5000,
+          "history_points": 60,
+          "color": "#E9A84A"
+        }
+      }
+    }
+  },
+  {
+    "id": "monitor-3",
+    "type": "feature",
+    "enabled": true,
+    "col": 2,
+    "row": 0,
+    "w": 1,
+    "h": 1,
+    "name": "Memory Usage",
+    "target": "zero3-ui:monitoring-dashboard-ui",
+    "entity_id": "pc.memory",
+    "options": {
+      "plugin_config": {
+        "schema_version": 2,
+        "values": {
+          "title": "Memory Usage",
+          "field": "used_percent",
+          "chart": 2,
+          "refresh_ms": 5000,
+          "history_points": 60,
+          "color": "#39C98A"
+        }
+      }
+    }
+  },
+  {
+    "id": "monitor-4",
+    "type": "feature",
+    "enabled": true,
+    "col": 0,
+    "row": 1,
+    "w": 1,
+    "h": 1,
+    "name": "Download",
+    "target": "zero3-ui:monitoring-dashboard-ui",
+    "entity_id": "pc.network",
+    "options": {
+      "plugin_config": {
+        "schema_version": 2,
+        "values": {
+          "title": "Download",
+          "field": "download_mbps",
+          "chart": 1,
+          "refresh_ms": 5000,
+          "history_points": 60,
+          "color": "#23C4D8"
+        }
+      }
+    }
+  },
+  {
+    "id": "monitor-5",
+    "type": "feature",
+    "enabled": true,
+    "col": 1,
+    "row": 1,
+    "w": 1,
+    "h": 1,
+    "name": "Upload",
+    "target": "zero3-ui:monitoring-dashboard-ui",
+    "entity_id": "pc.network",
+    "options": {
+      "plugin_config": {
+        "schema_version": 2,
+        "values": {
+          "title": "Upload",
+          "field": "upload_mbps",
+          "chart": 3,
+          "refresh_ms": 5000,
+          "history_points": 60,
+          "color": "#B59BFF"
+        }
+      }
+    }
+  },
+  {
+    "id": "monitor-6",
+    "type": "feature",
+    "enabled": true,
+    "col": 2,
+    "row": 1,
+    "w": 1,
+    "h": 1,
+    "name": "Disk Usage",
+    "target": "zero3-ui:monitoring-dashboard-ui",
+    "entity_id": "pc.disk",
+    "options": {
+      "plugin_config": {
+        "schema_version": 2,
+        "values": {
+          "title": "Disk Usage",
+          "field": "used_percent",
+          "chart": 5,
+          "refresh_ms": 5000,
+          "history_points": 60,
+          "color": "#F0A64A"
+        }
+      }
+    }
+  }
+]

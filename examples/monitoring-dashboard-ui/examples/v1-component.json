@@ -1,0 +1,30 @@
+{
+  "id": "pc-monitoring",
+  "type": "feature",
+  "enabled": true,
+  "col": 0,
+  "row": 0,
+  "w": 2,
+  "h": 2,
+  "name": "PC Monitoring",
+  "target": "zero3-ui:monitoring-dashboard-ui",
+  "entity_id": "z3-bind:pc.cpu|pc.gpu|pc.memory|pc.network",
+  "options": {
+    "plugin_config": {
+      "schema_version": 1,
+      "values": {
+        "title": "Gaming PC",
+        "refresh_ms": 5000,
+        "history_points": 60,
+        "metric0_field": "usage_percent,core0_percent,core1_percent",
+        "metric1_field": "temperature_c",
+        "metric2_field": "used_percent",
+        "metric3_field": "download_mbps",
+        "metric0_chart": 0,
+        "metric1_chart": 4,
+        "metric2_chart": 5,
+        "metric3_chart": 1
+      }
+    }
+  }
+}

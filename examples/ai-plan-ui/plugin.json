@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../sdk/schemas/plugin.schema.json",
+  "schema": 2,
+  "id": "ai-plan-ui",
+  "version": "0.18.4",  "platforms": [
+    "zero3"
+  ],
+
+  "name": "AI Plan 卡片",
+  "i18n": {
+    "default_locale": "zh-CN",
+    "catalog_version": 1,
+    "catalogs": {
+      "zh-CN": "locales/zh-CN.json",
+      "zh-TW": "locales/zh-TW.json",
+      "en-US": "locales/en-US.json",
+      "es-ES": "locales/es-ES.json"
+    }
+  },
+  "ui": {
+    "entry": "src/ui.c",
+    "catalog": "factory-catalog.json"
+  },
+  "requires": {
+    "ai-plan-data": ">=0.18.0,<0.19.0"
+  },
+  "build": {
+    "cmake": "cmake/dependencies.cmake"
+  }
+}

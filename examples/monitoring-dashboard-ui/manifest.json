@@ -1,0 +1,21 @@
+{
+  "id": "monitoring-dashboard-ui",
+  "description": "监控仪表盘：面板原生监控卡片，实时展示 CPU/内存/存储/负载等指标与历史曲线",
+  "version": "2.7.4",
+  "package_abi": 3,
+  "runtime": "native-ui",
+  "protocol": "z3-ui-native-v1",
+  "platforms": [
+    "zero3"
+  ],
+  "i18n": {
+    "default_locale": "zh-CN",
+    "catalog_version": 1,
+    "catalogs": {
+      "zh-CN": "locales/zh-CN.json",
+      "zh-TW": "locales/zh-TW.json",
+      "en-US": "locales/en-US.json",
+      "es-ES": "locales/es-ES.json"
+    }
+  }
+}

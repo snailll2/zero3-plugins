@@ -1,0 +1,21 @@
+cmake_minimum_required(VERSION 3.16)
+project(saver_clock_example LANGUAGES C)
+# Z3_FULL_SDK_DIR 指向导出的 Full LVGL SDK（zero3 平台：sdk/targets/zero3-linux-arm/full-lvgl）
+set(Z3_FULL_SDK_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../../../.." CACHE PATH "Exported Full LVGL SDK")
+set(Z3_SDK_INCLUDE_DIR "" CACHE PATH "Base Zero3 SDK public include directory")
+# 交叉工具链把 find_package 限制在 find root 内；Full LVGL SDK 是宿主无关的
+# 预编译包，明确放开包查找（native-example-full 的宿主侧构建无此约束）。
+set(CMAKE_FIND_ROOT_PATH_MODE_PACKAGE NEVER)
+if(EXISTS "${Z3_FULL_SDK_DIR}/lib/cmake/Zero3FullLVGL/Zero3FullLVGLConfig.cmake")
+ find_package(Zero3FullLVGL CONFIG REQUIRED PATHS "${Z3_FULL_SDK_DIR}/lib/cmake/Zero3FullLVGL" NO_DEFAULT_PATH)
+else()
+ include("${Z3_FULL_SDK_DIR}/cmake/Zero3FullLVGL.cmake")
+endif()
+add_library(saver-clock MODULE saver_clock.c)
+set_target_properties(saver-clock PROPERTIES PREFIX "" C_VISIBILITY_PRESET hidden C_STANDARD 11 SKIP_BUILD_RPATH TRUE)
+target_compile_definitions(saver-clock PRIVATE Z3_SAVER_HOST_ABI="zero3-saver-host-v2")
+target_link_libraries(saver-clock PRIVATE Zero3::FullLVGL)
+if(Z3_SDK_INCLUDE_DIR AND IS_DIRECTORY "${Z3_SDK_INCLUDE_DIR}/z3")
+ target_include_directories(saver-clock PRIVATE "${Z3_SDK_INCLUDE_DIR}")
+endif()
+target_link_options(saver-clock PRIVATE "-Wl,--no-undefined")

@@ -1,0 +1,1 @@
+{"id":"demo-entities","description":"演示实体：发布多种域的测试实体并在 tick 上生成变化数据，供首次安装默认布局与开发验证使用","version":"0.1.0","package_abi":2,"runtime":"process","protocol":"z3-config-v1","sdk_version":2}
