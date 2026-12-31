@@ -50,7 +50,16 @@ def parse_package(path, packages_dir):
         raise ValueError(f'{path.name}: empty plugin id or version')
     data = raw[HEADER_LEN:HEADER_LEN + datalen]
     platforms = None
-    idx = data.find(PLATFORM_MARKER)
+    # Binary assets may themselves contain marker strings.
+    end = len(data)
+    if proto in (10, 11):
+        if not data.startswith(b'Z3BND001') or HEADER_LEN+datalen+siglen != len(raw):
+            raise ValueError(f'{path.name}: invalid bundle')
+        if data.endswith(b'Z3I18N01'):
+            end -= 12 + struct.unpack_from('<I', data, end - 12)[0]
+        idx = end - 8 if end >= 12 and data[end-8:end] == PLATFORM_MARKER else -1
+    else:
+        idx = data.find(PLATFORM_MARKER)
     if idx >= 4:
         length = struct.unpack_from('<I', data, idx - 4)[0]
         start = idx - 4 - length
@@ -127,10 +136,11 @@ def main():
         parent = rel.parent.name
         if parent and parent != 'packages':
             item['platforms'] = [parent]
-        scanned.setdefault(item['id'], []).append(item)
+        scanned.setdefault((item['protocol'] in (10, 11), item['id']), []).append(item)
 
     packages = {}
-    for pid, items in sorted(scanned.items()):
+    bundles = {}
+    for (bundle, pid), items in sorted(scanned.items()):
         # 同一平台被多份包覆盖：保留版本最高的一份并报告丢弃。
         chosen = {}
         for item in sorted(items, key=lambda x: version_key(x['version'])):
@@ -167,7 +177,7 @@ def main():
                            'sha256': item['sha256'], 'version': item['version']}
                 for platform, item in sorted(chosen.items()) if platform != '*'
             }
-        packages[pid] = entry
+        (bundles if bundle else packages)[pid] = entry
 
     repo = args.repo or (existing.get('repo') if isinstance(existing, dict) else None) or 'Zero3 Plugins'
     generated = args.generated or datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
@@ -176,6 +186,8 @@ def main():
         'generated': generated,
         'packages': [packages[k] for k in sorted(packages)],
     }
+    if bundles:
+        catalog["bundle_packages"] = list(bundles.values())
     args.output.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(f'wrote {args.output}: {len(catalog["packages"])} packages')
 

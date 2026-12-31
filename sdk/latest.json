@@ -1,5 +1,5 @@
 {
-  "version": "1.15.0",
+  "version": "2.0.0",
   "abi": {
     "PLUGIN": 3,
     "LEGACY_PACKAGE": 2,
@@ -19,39 +19,46 @@
   "files": [
     {
       "target": "base",
-      "name": "Zero3-Plugin-SDK-1.14.11.zip",
-      "size": 1208097,
-      "sha256": "774c3e506663e96d720565095adc59b300757a6a1e737bfdfc63754e89658ab8",
-      "url": "https://raw.githubusercontent.com/snailll2/zero3-plugins/main/sdk/archives/1.15.0/Zero3-Plugin-SDK-1.15.0.zip"
+      "name": "Zero3-Plugin-SDK-2.0.0.zip",
+      "size": 1221189,
+      "sha256": "8723772d6e08636f36540b358a68a60f25266a618e23beb9a60b3e7f983360fd",
+      "url": "https://raw.githubusercontent.com/snailll2/zero3-plugins/main/sdk/archives/2.0.0/Zero3-Plugin-SDK-2.0.0.zip"
     },
     {
       "target": "linux-aarch64",
-      "name": "Zero3-Plugin-SDK-1.14.11-linux-aarch64.zip",
+      "name": "Zero3-Plugin-SDK-2.0.0-linux-aarch64.zip",
       "size": 6723519,
-      "sha256": "f34a4ca0e0c6faeb8a7624ccde582cb5cc163fb494e2694230327f02727d04ee",
-      "url": "https://raw.githubusercontent.com/snailll2/zero3-plugins/main/sdk/archives/1.15.0/Zero3-Plugin-SDK-1.15.0-linux-aarch64.zip"
+      "sha256": "286122c799487f0c3fa96f0105e8de6fe88c8eab2ece59ca66110cafdb69e3cb",
+      "url": "https://raw.githubusercontent.com/snailll2/zero3-plugins/main/sdk/archives/2.0.0/Zero3-Plugin-SDK-2.0.0-linux-aarch64.zip"
     },
     {
       "target": "zero3-linux-arm",
-      "name": "Zero3-Plugin-SDK-1.14.11-zero3-linux-arm.zip",
+      "name": "Zero3-Plugin-SDK-2.0.0-zero3-linux-arm.zip",
       "size": 10704072,
-      "sha256": "4407ca26e7c88450c12df9a149abe9b9e468da6439546c11c9253c1005019446",
-      "url": "https://raw.githubusercontent.com/snailll2/zero3-plugins/main/sdk/archives/1.15.0/Zero3-Plugin-SDK-1.15.0-zero3-linux-arm.zip"
+      "sha256": "38fabac2ae2dfc365fc3009cd5a2b3aa05e4041b924990262c2c3a48e5f989ff",
+      "url": "https://raw.githubusercontent.com/snailll2/zero3-plugins/main/sdk/archives/2.0.0/Zero3-Plugin-SDK-2.0.0-zero3-linux-arm.zip"
     },
     {
       "target": "z6-linux-arm",
-      "name": "Zero3-Plugin-SDK-1.14.11-z6-linux-arm.zip",
+      "name": "Zero3-Plugin-SDK-2.0.0-z6-linux-arm.zip",
       "size": 3083016,
-      "sha256": "d6249ef17ce290d22a7ed4ede7412a8967f980a67f5cbb0a8d33a1541353f546",
-      "url": "https://raw.githubusercontent.com/snailll2/zero3-plugins/main/sdk/archives/1.15.0/Zero3-Plugin-SDK-1.15.0-z6-linux-arm.zip"
+      "sha256": "7308ee2f8de86b9baf8f3cf853c2f9de98b40a877cd505079cc25b903f92dd69",
+      "url": "https://raw.githubusercontent.com/snailll2/zero3-plugins/main/sdk/archives/2.0.0/Zero3-Plugin-SDK-2.0.0-z6-linux-arm.zip"
     },
     {
       "target": "moore4c-linux-arm",
-      "name": "Zero3-Plugin-SDK-1.14.11-moore4c-linux-arm.zip",
+      "name": "Zero3-Plugin-SDK-2.0.0-moore4c-linux-arm.zip",
       "size": 2255530,
-      "sha256": "94ef66410759a482a18e221e4001301d9976fb224ae2c4fb68ec3893f9feadfc",
-      "url": "https://raw.githubusercontent.com/snailll2/zero3-plugins/main/sdk/archives/1.15.0/Zero3-Plugin-SDK-1.15.0-moore4c-linux-arm.zip"
+      "sha256": "91366bd62bd487433aae5aad08d66c5bec2aa619c920a0a4774d1cd0062cdc7b",
+      "url": "https://raw.githubusercontent.com/snailll2/zero3-plugins/main/sdk/archives/2.0.0/Zero3-Plugin-SDK-2.0.0-moore4c-linux-arm.zip"
+    },
+    {
+      "target": "android720",
+      "name": "Zero3-Plugin-SDK-2.0.0-android720.zip",
+      "size": 19678926,
+      "sha256": "e542dca9c8c4e61c16ffe8903497aa82f5c8493ec5d1f1b253e2e8040d6f4c66",
+      "url": "https://raw.githubusercontent.com/snailll2/zero3-plugins/main/sdk/archives/2.0.0/Zero3-Plugin-SDK-2.0.0-android720.zip"
     }
   ],
-  "archives": "sdk/archives/1.15.0"
+  "archives": "sdk/archives/2.0.0"
 }

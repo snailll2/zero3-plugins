@@ -1,5 +1,6 @@
 # Zero3 插件开发 SDK
 
+SDK 2.0 支持纯前端、纯后端及混合多文件包。详见 SDK 内的 `docs/PluginBundle.md`，设备需支持 `bundle_v1`。
 本目录提供 Zero3 插件开发 SDK 的索引入口。SDK 归档直接提交在本仓库 `sdk/archives/<版本>/`，
 最新版本与校验信息记录在 [`latest.json`](latest.json)。
 
