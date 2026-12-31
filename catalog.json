@@ -1,6 +1,6 @@
 {
   "repo": "Zero3 Plugins",
-  "generated": "2026-12-29T13:07:35Z",
+  "generated": "2026-12-31T02:48:30Z",
   "packages": [
     {
       "id": "aciga",
@@ -214,10 +214,10 @@
     {
       "id": "entity-ui",
       "name": "实体组件 UI",
-      "version": "1.1.20",
-      "file": "packages/android720/entity-ui-1.1.20-android720.z3pkg",
-      "size": 514867,
-      "sha256": "b36333c02399eade46d6875c19ccfc6eee7af4cd69c5f32770533bea2b894256",
+      "version": "1.1.33",
+      "file": "packages/android720/entity-ui-1.1.33-android720.z3pkg",
+      "size": 540957,
+      "sha256": "82b8e122a75cb987b6fbc91c2d394074a5aa5ef0a5046a143607e6b403c0c7b9",
       "description": "实体组件 UI：面板原生实体卡片组件库，提供富卡片渲染器与设计器可用的多种实体组件样式",
       "icon": "icons/entity-ui.svg",
       "platforms": [
@@ -230,16 +230,16 @@
       ],
       "files": {
         "android720": {
-          "file": "packages/android720/entity-ui-1.1.20-android720.z3pkg",
-          "size": 514867,
-          "sha256": "b36333c02399eade46d6875c19ccfc6eee7af4cd69c5f32770533bea2b894256",
-          "version": "1.1.20"
+          "file": "packages/android720/entity-ui-1.1.33-android720.z3pkg",
+          "size": 540957,
+          "sha256": "82b8e122a75cb987b6fbc91c2d394074a5aa5ef0a5046a143607e6b403c0c7b9",
+          "version": "1.1.33"
         },
         "android720-armv7": {
-          "file": "packages/android720-armv7/entity-ui-1.1.20-android720-armv7.z3pkg",
-          "size": 476978,
-          "sha256": "23d343b97465560578142a6bcd5f6bd56ea59eb876dcc2497cbb9a80108a1035",
-          "version": "1.1.20"
+          "file": "packages/android720-armv7/entity-ui-1.1.33-android720-armv7.z3pkg",
+          "size": 499677,
+          "sha256": "a4c371d4241be4967b6121f7b260288ceed760f5c1aec3b0cc018c06b4b58fa2",
+          "version": "1.1.33"
         },
         "moore4c": {
           "file": "packages/moore4c/entity-ui-1.1.20.z3pkg",
@@ -303,10 +303,10 @@
     {
       "id": "file-manager",
       "name": "文件管理",
-      "version": "1.2.2",
-      "file": "packages/android720/file-manager-1.2.2.z3pkg",
-      "size": 382724,
-      "sha256": "5457ee2df4922caf942f411e5ef6d8ff10a8155e5fde09577cc099f699d5ee0f",
+      "version": "1.2.3",
+      "file": "packages/zero3/file-manager-1.2.3.z3pkg",
+      "size": 696327,
+      "sha256": "bb000a08141fcbd42f8df5496b8925255e6a5cfab38e5dcbceffae237819e37c",
       "description": "文件管理：浏览面板文件系统，支持上传、下载、重命名与目录管理，背景图片等走同一通道",
       "icon": "icons/file-manager.svg",
       "platforms": [
@@ -336,10 +336,10 @@
           "version": "1.2.2"
         },
         "zero3": {
-          "file": "packages/zero3/file-manager-1.2.2.z3pkg",
-          "size": 696296,
-          "sha256": "99f2a971bdc20d6686fc3ec7a77843a853be7b1290b420cedaac81307feff5d8",
-          "version": "1.2.2"
+          "file": "packages/zero3/file-manager-1.2.3.z3pkg",
+          "size": 696327,
+          "sha256": "bb000a08141fcbd42f8df5496b8925255e6a5cfab38e5dcbceffae237819e37c",
+          "version": "1.2.3"
         },
         "zero3s": {
           "file": "packages/zero3s/file-manager-1.2.2.z3pkg",
@@ -352,10 +352,10 @@
     {
       "id": "homeassistant",
       "name": "Home Assistant",
-      "version": "3.3.0",
-      "file": "packages/android720/homeassistant-3.3.0.z3pkg",
-      "size": 4142957,
-      "sha256": "8efdaafd58b9c552231d8d0e002111b4b8eeaf0a9e301001c56357628a66cb10",
+      "version": "3.3.3",
+      "file": "packages/zero3/homeassistant-3.3.3.z3pkg",
+      "size": 1306104,
+      "sha256": "e4c25fe8309682f85733371a96042afef6e21b0444b6821640cc9cf650b246f0",
       "description": "Home Assistant：连接 HA 实例，把 HA 实体同步进实体池并支持控制与事件订阅（支持 http/https）",
       "icon": "icons/homeassistant.svg",
       "platforms": [
@@ -385,10 +385,10 @@
           "version": "3.3.0"
         },
         "zero3": {
-          "file": "packages/zero3/homeassistant-3.3.0.z3pkg",
-          "size": 1304932,
-          "sha256": "13821083e16780e787d476ec9cb26a8007cf9264b6b3911fa495439a75738b34",
-          "version": "3.3.0"
+          "file": "packages/zero3/homeassistant-3.3.3.z3pkg",
+          "size": 1306104,
+          "sha256": "e4c25fe8309682f85733371a96042afef6e21b0444b6821640cc9cf650b246f0",
+          "version": "3.3.3"
         },
         "zero3s": {
           "file": "packages/zero3s/homeassistant-3.3.0.z3pkg",
@@ -429,10 +429,10 @@
     {
       "id": "mijia",
       "name": "米家",
-      "version": "3.3.6",
-      "file": "packages/android720/mijia-3.3.6.z3pkg",
-      "size": 9325259,
-      "sha256": "99fd150879d3b761a955a406c56906677705b27a212eb17b3b27a70dbb5ad97b",
+      "version": "3.3.7",
+      "file": "packages/zero3/mijia-3.3.7.z3pkg",
+      "size": 1221031,
+      "sha256": "0177550f167be354350ba80e5c3dcd5810e948ecbc541021c345588cf0a0c14c",
       "description": "米家：接入小米米家设备，同步实体并支持控制，本地中枢直连与云端通道可并存",
       "icon": "icons/mijia.svg",
       "platforms": [
@@ -462,10 +462,10 @@
           "version": "3.3.6"
         },
         "zero3": {
-          "file": "packages/zero3/mijia-3.3.6.z3pkg",
-          "size": 1222058,
-          "sha256": "8f218ada867de77a33533e5a47a80639277f3f935f4db6949bc6edef2b8906c6",
-          "version": "3.3.6"
+          "file": "packages/zero3/mijia-3.3.7.z3pkg",
+          "size": 1221031,
+          "sha256": "0177550f167be354350ba80e5c3dcd5810e948ecbc541021c345588cf0a0c14c",
+          "version": "3.3.7"
         },
         "zero3s": {
           "file": "packages/zero3s/mijia-3.3.6.z3pkg",
