@@ -1,6 +1,6 @@
 {
   "repo": "Zero3 Plugins",
-  "generated": "2027-01-01T04:21:12Z",
+  "generated": "2027-01-01T06:40:35Z",
   "packages": [
     {
       "id": "aciga",
@@ -611,10 +611,10 @@
     {
       "id": "shell-command",
       "name": "本地 Shell 命令",
-      "version": "1.2.3",
-      "file": "packages/android720/shell-command-1.2.3.z3pkg",
-      "size": 287065,
-      "sha256": "59530c54527f6b0690784626405d3f555904a1175e39ea739548d139fc8e4c25",
+      "version": "1.2.4",
+      "file": "packages/zero3/shell-command-1.2.4.z3pkg",
+      "size": 608440,
+      "sha256": "d07ca3d69a51f83c3560ed72e63e173b7e60fd360d4a444709159c9a7f0a284b",
       "description": "本地 Shell 命令：登记面板本地可执行命令（commands.json 白名单），供工作台调用并回传输出",
       "icon": "icons/shell-command.svg",
       "platforms": [
@@ -644,10 +644,10 @@
           "version": "1.2.3"
         },
         "zero3": {
-          "file": "packages/zero3/shell-command-1.2.3.z3pkg",
+          "file": "packages/zero3/shell-command-1.2.4.z3pkg",
           "size": 608440,
-          "sha256": "539671a244f329cc9740e6e3af3ce0fe7d023541564bbafa67c196523a4cc9c6",
-          "version": "1.2.3"
+          "sha256": "d07ca3d69a51f83c3560ed72e63e173b7e60fd360d4a444709159c9a7f0a284b",
+          "version": "1.2.4"
         },
         "zero3s": {
           "file": "packages/zero3s/shell-command-1.2.3.z3pkg",
@@ -660,10 +660,10 @@
     {
       "id": "udp-command",
       "name": "UDP 命令",
-      "version": "1.4",
-      "file": "packages/android720/udp-command-1.4.z3pkg",
-      "size": 291895,
-      "sha256": "a9438ea8eaf0ad1d70bda2d01576569de4d35de69ddb06084ca6a47c46803a0c",
+      "version": "1.4.1",
+      "file": "packages/zero3/udp-command-1.4.1.z3pkg",
+      "size": 661682,
+      "sha256": "eb33f671a82df037e1ad8e9f5e12a3e305a712d76630c0977ff75a09645bd62c",
       "description": "UDP 命令：通过 UDP 报文控制/上报设备，把指定端口的命令映射为实体动作",
       "icon": "icons/udp-command.svg",
       "platforms": [
@@ -693,10 +693,10 @@
           "version": "1.4"
         },
         "zero3": {
-          "file": "packages/zero3/udp-command-1.4.z3pkg",
+          "file": "packages/zero3/udp-command-1.4.1.z3pkg",
           "size": 661682,
-          "sha256": "235be19f43ea651a648364913cbd98cc2b208c1837e51aaa21dd1e9404fa4155",
-          "version": "1.4"
+          "sha256": "eb33f671a82df037e1ad8e9f5e12a3e305a712d76630c0977ff75a09645bd62c",
+          "version": "1.4.1"
         },
         "zero3s": {
           "file": "packages/zero3s/udp-command-1.4.z3pkg",
