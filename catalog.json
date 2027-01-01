@@ -1,6 +1,6 @@
 {
   "repo": "Zero3 Plugins",
-  "generated": "2027-01-01T06:40:35Z",
+  "generated": "2027-01-01T06:48:52Z",
   "packages": [
     {
       "id": "aciga",
@@ -612,9 +612,9 @@
       "id": "shell-command",
       "name": "本地 Shell 命令",
       "version": "1.2.4",
-      "file": "packages/zero3/shell-command-1.2.4.z3pkg",
-      "size": 608440,
-      "sha256": "d07ca3d69a51f83c3560ed72e63e173b7e60fd360d4a444709159c9a7f0a284b",
+      "file": "packages/moore4c/shell-command-1.2.4.z3pkg",
+      "size": 240208,
+      "sha256": "1e7cc0e1992e868056f882d0e85d93d7e261399799e987262fb68b8827a84b88",
       "description": "本地 Shell 命令：登记面板本地可执行命令（commands.json 白名单），供工作台调用并回传输出",
       "icon": "icons/shell-command.svg",
       "platforms": [
@@ -638,22 +638,22 @@
           "version": "1.2.3"
         },
         "moore4c": {
-          "file": "packages/moore4c/shell-command-1.2.3.z3pkg",
+          "file": "packages/moore4c/shell-command-1.2.4.z3pkg",
           "size": 240208,
-          "sha256": "448709d6af091ccca0d7ffd4ea983359cec42b462d7d0a9fc7fd979ad9d55cb6",
-          "version": "1.2.3"
+          "sha256": "1e7cc0e1992e868056f882d0e85d93d7e261399799e987262fb68b8827a84b88",
+          "version": "1.2.4"
         },
         "zero3": {
           "file": "packages/zero3/shell-command-1.2.4.z3pkg",
           "size": 608440,
-          "sha256": "d07ca3d69a51f83c3560ed72e63e173b7e60fd360d4a444709159c9a7f0a284b",
+          "sha256": "d023883cef0ad8a85f78a8af92a4ca781051d88fc41059f9a7ad7b5fed9364e6",
           "version": "1.2.4"
         },
         "zero3s": {
-          "file": "packages/zero3s/shell-command-1.2.3.z3pkg",
+          "file": "packages/zero3s/shell-command-1.2.4.z3pkg",
           "size": 608440,
-          "sha256": "539671a244f329cc9740e6e3af3ce0fe7d023541564bbafa67c196523a4cc9c6",
-          "version": "1.2.3"
+          "sha256": "d023883cef0ad8a85f78a8af92a4ca781051d88fc41059f9a7ad7b5fed9364e6",
+          "version": "1.2.4"
         }
       }
     },
@@ -661,9 +661,9 @@
       "id": "udp-command",
       "name": "UDP 命令",
       "version": "1.4.1",
-      "file": "packages/zero3/udp-command-1.4.1.z3pkg",
-      "size": 661682,
-      "sha256": "eb33f671a82df037e1ad8e9f5e12a3e305a712d76630c0977ff75a09645bd62c",
+      "file": "packages/moore4c/udp-command-1.4.1.z3pkg",
+      "size": 241066,
+      "sha256": "77c2307aedd1a3da12787e8734b54cdd6326981355b45b644bdd04172e678ae0",
       "description": "UDP 命令：通过 UDP 报文控制/上报设备，把指定端口的命令映射为实体动作",
       "icon": "icons/udp-command.svg",
       "platforms": [
@@ -687,22 +687,22 @@
           "version": "1.4"
         },
         "moore4c": {
-          "file": "packages/moore4c/udp-command-1.4.z3pkg",
+          "file": "packages/moore4c/udp-command-1.4.1.z3pkg",
           "size": 241066,
-          "sha256": "65624a66743513aa6a1099b8fb7646c92f59f507d15225dab4d8adb46d86ad14",
-          "version": "1.4"
+          "sha256": "77c2307aedd1a3da12787e8734b54cdd6326981355b45b644bdd04172e678ae0",
+          "version": "1.4.1"
         },
         "zero3": {
           "file": "packages/zero3/udp-command-1.4.1.z3pkg",
           "size": 661682,
-          "sha256": "eb33f671a82df037e1ad8e9f5e12a3e305a712d76630c0977ff75a09645bd62c",
+          "sha256": "c715d3d2e9a89e8f9731134553e2348378055be69910c240018d2bab8f269829",
           "version": "1.4.1"
         },
         "zero3s": {
-          "file": "packages/zero3s/udp-command-1.4.z3pkg",
+          "file": "packages/zero3s/udp-command-1.4.1.z3pkg",
           "size": 661682,
-          "sha256": "235be19f43ea651a648364913cbd98cc2b208c1837e51aaa21dd1e9404fa4155",
-          "version": "1.4"
+          "sha256": "c715d3d2e9a89e8f9731134553e2348378055be69910c240018d2bab8f269829",
+          "version": "1.4.1"
         }
       }
     },
