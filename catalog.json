@@ -1,6 +1,6 @@
 {
   "repo": "Zero3 Plugins",
-  "generated": "2027-01-01T04:19:48Z",
+  "generated": "2027-01-01T04:21:12Z",
   "packages": [
     {
       "id": "aciga",
@@ -304,9 +304,9 @@
       "id": "file-manager",
       "name": "文件管理",
       "version": "1.2.6",
-      "file": "packages/zero3/file-manager-1.2.6.z3pkg",
-      "size": 698373,
-      "sha256": "b6682c62cb850748a4726dfb6473d8d26528213c1943bba8256dfb8bf5ec7282",
+      "file": "packages/moore4c/file-manager-1.2.6.z3pkg",
+      "size": 332321,
+      "sha256": "eec9a505e65fdbb40d34c1aedb7236b14fb9ea4967ca1078d1b0f145304754a6",
       "description": "文件管理：浏览面板文件系统，支持上传、下载、重命名与目录管理，背景图片等走同一通道",
       "icon": "icons/file-manager.svg",
       "platforms": [
@@ -330,22 +330,22 @@
           "version": "1.2.2"
         },
         "moore4c": {
-          "file": "packages/moore4c/file-manager-1.2.2.z3pkg",
-          "size": 325452,
-          "sha256": "80ee11c313ec73a9a001a067f969826c9a52a08a775fc04c5bae3871a94c07a2",
-          "version": "1.2.2"
+          "file": "packages/moore4c/file-manager-1.2.6.z3pkg",
+          "size": 332321,
+          "sha256": "eec9a505e65fdbb40d34c1aedb7236b14fb9ea4967ca1078d1b0f145304754a6",
+          "version": "1.2.6"
         },
         "zero3": {
           "file": "packages/zero3/file-manager-1.2.6.z3pkg",
           "size": 698373,
-          "sha256": "b6682c62cb850748a4726dfb6473d8d26528213c1943bba8256dfb8bf5ec7282",
+          "sha256": "d969c854ddcd016528684df7454dc6c9f6ad115fb70d35d8b5aace1a169b648e",
           "version": "1.2.6"
         },
         "zero3s": {
-          "file": "packages/zero3s/file-manager-1.2.2.z3pkg",
-          "size": 696296,
-          "sha256": "99f2a971bdc20d6686fc3ec7a77843a853be7b1290b420cedaac81307feff5d8",
-          "version": "1.2.2"
+          "file": "packages/zero3s/file-manager-1.2.6.z3pkg",
+          "size": 698373,
+          "sha256": "d969c854ddcd016528684df7454dc6c9f6ad115fb70d35d8b5aace1a169b648e",
+          "version": "1.2.6"
         }
       }
     },
