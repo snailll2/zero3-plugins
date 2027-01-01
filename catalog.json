@@ -1,14 +1,14 @@
 {
   "repo": "Zero3 Plugins",
-  "generated": "2027-01-01T06:48:52Z",
+  "generated": "2027-01-01T16:19:06Z",
   "packages": [
     {
       "id": "aciga",
       "name": "原厂设备桥接",
-      "version": "0.2.9",
-      "file": "packages/zero3/aciga-0.2.9.z3pkg",
+      "version": "0.2.10",
+      "file": "packages/zero3/aciga-0.2.10.z3pkg",
       "size": 728005,
-      "sha256": "a24cf8016fcfcd641bb33dd74a58f3a06ebd9ba9d9be3ffb8e03102d3b1f624c",
+      "sha256": "1039d34be49614be93f908431573fdd0195aab8ab1e4abeaf7710e0f6ad3a0f1",
       "description": "原厂设备桥接：把 ACIGA 面板已绑定的 Zigbee/BLE 子设备接入实体池并支持控制（复用原厂 aciga_broker 总线）",
       "icon": "icons/aciga.svg",
       "platforms": [
@@ -17,78 +17,78 @@
       ],
       "files": {
         "zero3": {
-          "file": "packages/zero3/aciga-0.2.9.z3pkg",
+          "file": "packages/zero3/aciga-0.2.10.z3pkg",
           "size": 728005,
-          "sha256": "a24cf8016fcfcd641bb33dd74a58f3a06ebd9ba9d9be3ffb8e03102d3b1f624c",
-          "version": "0.2.9"
+          "sha256": "1039d34be49614be93f908431573fdd0195aab8ab1e4abeaf7710e0f6ad3a0f1",
+          "version": "0.2.10"
         },
         "zero3s": {
-          "file": "packages/zero3s/aciga-0.2.9.z3pkg",
+          "file": "packages/zero3s/aciga-0.2.10.z3pkg",
           "size": 728005,
-          "sha256": "a24cf8016fcfcd641bb33dd74a58f3a06ebd9ba9d9be3ffb8e03102d3b1f624c",
-          "version": "0.2.9"
+          "sha256": "1039d34be49614be93f908431573fdd0195aab8ab1e4abeaf7710e0f6ad3a0f1",
+          "version": "0.2.10"
         }
       }
     },
     {
       "id": "aciga_calllift",
       "name": "aciga_calllift",
-      "version": "0.1.0",
-      "file": "packages/zero3/aciga_calllift-0.1.0.z3pkg",
+      "version": "0.1.1",
+      "file": "packages/zero3/aciga_calllift-0.1.1.z3pkg",
       "size": 608877,
-      "sha256": "21fd9731efe5dab2511041cc9e1bebe60200ea8e6cef9f71ef9d334b2fa974b4",
+      "sha256": "06c9cca96fbb6a58fded33db2f58a293f72b23ed4084fcf2ee551074aa3d112b",
       "platforms": [
         "zero3",
         "zero3s"
       ],
       "files": {
         "zero3": {
-          "file": "packages/zero3/aciga_calllift-0.1.0.z3pkg",
+          "file": "packages/zero3/aciga_calllift-0.1.1.z3pkg",
           "size": 608877,
-          "sha256": "21fd9731efe5dab2511041cc9e1bebe60200ea8e6cef9f71ef9d334b2fa974b4",
-          "version": "0.1.0"
+          "sha256": "06c9cca96fbb6a58fded33db2f58a293f72b23ed4084fcf2ee551074aa3d112b",
+          "version": "0.1.1"
         },
         "zero3s": {
-          "file": "packages/zero3s/aciga_calllift-0.1.0.z3pkg",
+          "file": "packages/zero3s/aciga_calllift-0.1.1.z3pkg",
           "size": 608877,
-          "sha256": "21fd9731efe5dab2511041cc9e1bebe60200ea8e6cef9f71ef9d334b2fa974b4",
-          "version": "0.1.0"
+          "sha256": "06c9cca96fbb6a58fded33db2f58a293f72b23ed4084fcf2ee551074aa3d112b",
+          "version": "0.1.1"
         }
       }
     },
     {
       "id": "aciga_sip",
       "name": "aciga_sip",
-      "version": "0.1.1",
-      "file": "packages/zero3/aciga_sip-0.1.1.z3pkg",
+      "version": "0.1.2",
+      "file": "packages/zero3/aciga_sip-0.1.2.z3pkg",
       "size": 617061,
-      "sha256": "c545f38389a597aa65577699fd2a6f4166ba57a70ae6d3120229cb309b281293",
+      "sha256": "d498d14d94b607962000cb40295460e947bcb8247d66d0d92bbb32dfc713b4f2",
       "platforms": [
         "zero3",
         "zero3s"
       ],
       "files": {
         "zero3": {
-          "file": "packages/zero3/aciga_sip-0.1.1.z3pkg",
+          "file": "packages/zero3/aciga_sip-0.1.2.z3pkg",
           "size": 617061,
-          "sha256": "c545f38389a597aa65577699fd2a6f4166ba57a70ae6d3120229cb309b281293",
-          "version": "0.1.1"
+          "sha256": "d498d14d94b607962000cb40295460e947bcb8247d66d0d92bbb32dfc713b4f2",
+          "version": "0.1.2"
         },
         "zero3s": {
-          "file": "packages/zero3s/aciga_sip-0.1.1.z3pkg",
+          "file": "packages/zero3s/aciga_sip-0.1.2.z3pkg",
           "size": 617061,
-          "sha256": "c545f38389a597aa65577699fd2a6f4166ba57a70ae6d3120229cb309b281293",
-          "version": "0.1.1"
+          "sha256": "d498d14d94b607962000cb40295460e947bcb8247d66d0d92bbb32dfc713b4f2",
+          "version": "0.1.2"
         }
       }
     },
     {
       "id": "ai-plan-data",
       "name": "AI Plan 监控",
-      "version": "0.18.2",
-      "file": "packages/zero3/ai-plan-data-0.18.2.z3pkg",
+      "version": "0.18.3",
+      "file": "packages/zero3/ai-plan-data-0.18.3.z3pkg",
       "size": 882710,
-      "sha256": "5922c958b087a52cc6a85093e3e224248af8d46d3863156462ee30eb479a08aa",
+      "sha256": "bd67ae93fe69a76bf641400fd882d2717ae07bc506fde1c54e3b2d8280c21f11",
       "description": "AI 计划 · 数据：采集并归一化家庭与实体数据，为 AI 计划卡片提供历史、统计与依赖服务",
       "icon": "icons/ai-plan-data.svg",
       "platforms": [
@@ -98,10 +98,10 @@
     {
       "id": "ai-plan-ui",
       "name": "AI Plan 卡片",
-      "version": "0.18.4",
-      "file": "packages/zero3/ai-plan-ui-0.18.4.z3pkg",
+      "version": "0.18.5",
+      "file": "packages/zero3/ai-plan-ui-0.18.5.z3pkg",
       "size": 312198,
-      "sha256": "ebf5f6190de05e948d743f26ca2e4a1050bfdbb7f4dc2f2c1339648827a500db",
+      "sha256": "e7074640cdcb2fd75733bada11f9753a0434c2f2d40d2c8a147024ddf61fc906",
       "description": "AI 计划 · 卡片：面板原生 AI 计划卡片组件，展示日程、家庭概览与 AI 建议（依赖 ai-plan-data）",
       "icon": "icons/ai-plan-ui.svg",
       "platforms": [
@@ -111,10 +111,10 @@
     {
       "id": "ble",
       "name": "蓝牙代理（BLE → MQTT）",
-      "version": "3.2.3",
-      "file": "packages/zero3/ble-3.2.3.z3pkg",
+      "version": "3.2.4",
+      "file": "packages/zero3/ble-3.2.4.z3pkg",
       "size": 1232832,
-      "sha256": "fce26262f284f412eafb7bfec7f7d9762c683968212322f1ef21681e819e12e8",
+      "sha256": "32554401a21c9ffec9c1d1ff9ea3413dfc5830011e9b3837f675c0888a347de6",
       "description": "蓝牙代理：扫描/连接 BLE 设备，经 MQTT 桥接接入实体池并支持控制（与 Zigbee 网关共用 radio 网关服务）",
       "icon": "icons/ble.svg",
       "platforms": [
@@ -123,26 +123,26 @@
       ],
       "files": {
         "zero3": {
-          "file": "packages/zero3/ble-3.2.3.z3pkg",
+          "file": "packages/zero3/ble-3.2.4.z3pkg",
           "size": 1232832,
-          "sha256": "fce26262f284f412eafb7bfec7f7d9762c683968212322f1ef21681e819e12e8",
-          "version": "3.2.3"
+          "sha256": "32554401a21c9ffec9c1d1ff9ea3413dfc5830011e9b3837f675c0888a347de6",
+          "version": "3.2.4"
         },
         "zero3s": {
-          "file": "packages/zero3s/ble-3.2.3.z3pkg",
+          "file": "packages/zero3s/ble-3.2.4.z3pkg",
           "size": 1232832,
-          "sha256": "fce26262f284f412eafb7bfec7f7d9762c683968212322f1ef21681e819e12e8",
-          "version": "3.2.3"
+          "sha256": "32554401a21c9ffec9c1d1ff9ea3413dfc5830011e9b3837f675c0888a347de6",
+          "version": "3.2.4"
         }
       }
     },
     {
       "id": "camera",
       "name": "摄像头",
-      "version": "3.0.7",
-      "file": "packages/zero3/camera-3.0.7.z3pkg",
+      "version": "3.0.8",
+      "file": "packages/zero3/camera-3.0.8.z3pkg",
       "size": 739875,
-      "sha256": "19a2eb983ba75b68edfb21e7d1711f2fdb4d49fcd8183319311e46be5c600475",
+      "sha256": "684930479b359006773585a2df59c86ea939358b9f5085ccbc436256184d8ba7",
       "description": "摄像头：接入摄像头通道并提供实时画面预览与管理组件页，画面可作为实体接入",
       "icon": "icons/camera.svg",
       "platforms": [
@@ -151,26 +151,26 @@
       ],
       "files": {
         "zero3": {
-          "file": "packages/zero3/camera-3.0.7.z3pkg",
+          "file": "packages/zero3/camera-3.0.8.z3pkg",
           "size": 739875,
-          "sha256": "19a2eb983ba75b68edfb21e7d1711f2fdb4d49fcd8183319311e46be5c600475",
-          "version": "3.0.7"
+          "sha256": "684930479b359006773585a2df59c86ea939358b9f5085ccbc436256184d8ba7",
+          "version": "3.0.8"
         },
         "zero3s": {
-          "file": "packages/zero3s/camera-3.0.7.z3pkg",
+          "file": "packages/zero3s/camera-3.0.8.z3pkg",
           "size": 739875,
-          "sha256": "19a2eb983ba75b68edfb21e7d1711f2fdb4d49fcd8183319311e46be5c600475",
-          "version": "3.0.7"
+          "sha256": "684930479b359006773585a2df59c86ea939358b9f5085ccbc436256184d8ba7",
+          "version": "3.0.8"
         }
       }
     },
     {
       "id": "demo-entities",
       "name": "demo-entities",
-      "version": "0.1.3",
-      "file": "packages/android720/demo-entities-0.1.3.z3pkg",
-      "size": 291796,
-      "sha256": "3226db56365618180662f5b677c960031772fe3b21cae65ebb473e2a5d1fcb0f",
+      "version": "0.1.4",
+      "file": "packages/android720/demo-entities-0.1.4.z3pkg",
+      "size": 291631,
+      "sha256": "a6cdfe4bcc10853260a129baddc82eef7f21d0a60ffe6f69685c7f4b6853385f",
       "platforms": [
         "android720",
         "android720-armv7",
@@ -180,44 +180,44 @@
       ],
       "files": {
         "android720": {
-          "file": "packages/android720/demo-entities-0.1.3.z3pkg",
-          "size": 291796,
-          "sha256": "3226db56365618180662f5b677c960031772fe3b21cae65ebb473e2a5d1fcb0f",
-          "version": "0.1.3"
+          "file": "packages/android720/demo-entities-0.1.4.z3pkg",
+          "size": 291631,
+          "sha256": "a6cdfe4bcc10853260a129baddc82eef7f21d0a60ffe6f69685c7f4b6853385f",
+          "version": "0.1.4"
         },
         "android720-armv7": {
-          "file": "packages/android720-armv7/demo-entities-0.1.3.z3pkg",
-          "size": 278427,
-          "sha256": "62656cc3ebaae6898a49925d7e2fb7383e24b8c85dcac17201bbee91852c6820",
-          "version": "0.1.3"
+          "file": "packages/android720-armv7/demo-entities-0.1.4.z3pkg",
+          "size": 278243,
+          "sha256": "85aacdc1d3095b7b6510fecabfb53879040479c25f09b546330c5755e64eeeff",
+          "version": "0.1.4"
         },
         "moore4c": {
-          "file": "packages/moore4c/demo-entities-0.1.3.z3pkg",
+          "file": "packages/moore4c/demo-entities-0.1.4.z3pkg",
           "size": 240551,
-          "sha256": "e7be43deca05fa3c12c27362cde8da9ea1ffb83ea60771204334062678a62f96",
-          "version": "0.1.3"
+          "sha256": "00da74894818e4c880613364922b298a6f1829ae3b05e82c0febca05232efbd6",
+          "version": "0.1.4"
         },
         "zero3": {
-          "file": "packages/zero3/demo-entities-0.1.3.z3pkg",
+          "file": "packages/zero3/demo-entities-0.1.4.z3pkg",
           "size": 628899,
-          "sha256": "835bfa2b8c85b885024ec401f350c3618cf878fb3991e2af8986790534ca9902",
-          "version": "0.1.3"
+          "sha256": "a44727e83f3f6cc2f4eec960604c091435075be66d51cf149acb2c6aa8c142e1",
+          "version": "0.1.4"
         },
         "zero3s": {
-          "file": "packages/zero3s/demo-entities-0.1.3.z3pkg",
+          "file": "packages/zero3s/demo-entities-0.1.4.z3pkg",
           "size": 628899,
-          "sha256": "835bfa2b8c85b885024ec401f350c3618cf878fb3991e2af8986790534ca9902",
-          "version": "0.1.3"
+          "sha256": "a44727e83f3f6cc2f4eec960604c091435075be66d51cf149acb2c6aa8c142e1",
+          "version": "0.1.4"
         }
       }
     },
     {
       "id": "entity-ui",
       "name": "实体组件 UI",
-      "version": "1.1.38",
-      "file": "packages/moore4c/entity-ui-1.1.38.z3pkg",
-      "size": 455709,
-      "sha256": "0553143237d881e21161343ce93033f728149de043c7a29e16eccaa97b9300b8",
+      "version": "1.1.39",
+      "file": "packages/android720/entity-ui-1.1.39.z3pkg",
+      "size": 541301,
+      "sha256": "5b3eb75d7e74d940e514b3bb121c126897cbc7f7b5db495e032a3501a341a626",
       "description": "实体组件 UI：面板原生实体卡片组件库，提供富卡片渲染器与设计器可用的多种实体组件样式",
       "icon": "icons/entity-ui.svg",
       "platforms": [
@@ -230,40 +230,40 @@
       ],
       "files": {
         "android720": {
-          "file": "packages/android720/entity-ui-1.1.33-android720.z3pkg",
-          "size": 540957,
-          "sha256": "82b8e122a75cb987b6fbc91c2d394074a5aa5ef0a5046a143607e6b403c0c7b9",
-          "version": "1.1.33"
+          "file": "packages/android720/entity-ui-1.1.39.z3pkg",
+          "size": 541301,
+          "sha256": "5b3eb75d7e74d940e514b3bb121c126897cbc7f7b5db495e032a3501a341a626",
+          "version": "1.1.39"
         },
         "android720-armv7": {
-          "file": "packages/android720-armv7/entity-ui-1.1.33-android720-armv7.z3pkg",
-          "size": 499677,
-          "sha256": "a4c371d4241be4967b6121f7b260288ceed760f5c1aec3b0cc018c06b4b58fa2",
-          "version": "1.1.33"
+          "file": "packages/android720-armv7/entity-ui-1.1.39.z3pkg",
+          "size": 500017,
+          "sha256": "284f903906e609e45d264ad06728839618ed5c5ae5cfcbd25f29ed417c94384e",
+          "version": "1.1.39"
         },
         "moore4c": {
-          "file": "packages/moore4c/entity-ui-1.1.38.z3pkg",
+          "file": "packages/moore4c/entity-ui-1.1.39.z3pkg",
           "size": 455709,
-          "sha256": "0553143237d881e21161343ce93033f728149de043c7a29e16eccaa97b9300b8",
-          "version": "1.1.38"
+          "sha256": "e0923d95facb4b77fd07843fd91a7610c9d92b98b997db4ecd0591f8a1154a27",
+          "version": "1.1.39"
         },
         "z6": {
-          "file": "packages/z6/entity-ui-1.1.38.z3pkg",
+          "file": "packages/z6/entity-ui-1.1.39.z3pkg",
           "size": 565481,
-          "sha256": "9dd79dfbe5aed6cc1ee35c456b9631adc7365c413e4e33d9434177b46a36945f",
-          "version": "1.1.38"
+          "sha256": "428da83debb30fdd92d332b3db1b8a6bd601522728805213c8226ad501addb63",
+          "version": "1.1.39"
         },
         "zero3": {
-          "file": "packages/zero3/entity-ui-1.1.38.z3pkg",
+          "file": "packages/zero3/entity-ui-1.1.39.z3pkg",
           "size": 517661,
-          "sha256": "21e094c67ce9d8a8d856f321c44541984789502b087fa200cf305f37332dfcc4",
-          "version": "1.1.38"
+          "sha256": "b19553116749541cfc7281ac6c344d6d75ac06d154acda24672710589313a8e6",
+          "version": "1.1.39"
         },
         "zero3s": {
-          "file": "packages/zero3s/entity-ui-1.1.38.z3pkg",
+          "file": "packages/zero3s/entity-ui-1.1.39.z3pkg",
           "size": 517661,
-          "sha256": "21e094c67ce9d8a8d856f321c44541984789502b087fa200cf305f37332dfcc4",
-          "version": "1.1.38"
+          "sha256": "b19553116749541cfc7281ac6c344d6d75ac06d154acda24672710589313a8e6",
+          "version": "1.1.39"
         }
       }
     },
@@ -303,10 +303,10 @@
     {
       "id": "file-manager",
       "name": "文件管理",
-      "version": "1.2.6",
-      "file": "packages/moore4c/file-manager-1.2.6.z3pkg",
-      "size": 332321,
-      "sha256": "eec9a505e65fdbb40d34c1aedb7236b14fb9ea4967ca1078d1b0f145304754a6",
+      "version": "1.2.7",
+      "file": "packages/android720/file-manager-1.2.7.z3pkg",
+      "size": 386785,
+      "sha256": "9395d5962080db8df116e49de1245759689dd6190b1f29c5eea42515fcf119d2",
       "description": "文件管理：浏览面板文件系统，支持上传、下载、重命名与目录管理，背景图片等走同一通道",
       "icon": "icons/file-manager.svg",
       "platforms": [
@@ -318,44 +318,44 @@
       ],
       "files": {
         "android720": {
-          "file": "packages/android720/file-manager-1.2.2.z3pkg",
-          "size": 382724,
-          "sha256": "5457ee2df4922caf942f411e5ef6d8ff10a8155e5fde09577cc099f699d5ee0f",
-          "version": "1.2.2"
+          "file": "packages/android720/file-manager-1.2.7.z3pkg",
+          "size": 386785,
+          "sha256": "9395d5962080db8df116e49de1245759689dd6190b1f29c5eea42515fcf119d2",
+          "version": "1.2.7"
         },
         "android720-armv7": {
-          "file": "packages/android720-armv7/file-manager-1.2.2.z3pkg",
-          "size": 367379,
-          "sha256": "1effcf0d1ca2c49e76cb580499ebaddf51898dca6eeefeaf828b1585dfdf5d21",
-          "version": "1.2.2"
+          "file": "packages/android720-armv7/file-manager-1.2.7.z3pkg",
+          "size": 370785,
+          "sha256": "4a05b8cc7b0727eaf871c76c5a2fd764eb546e3bc9d336a6d2a56a6af1b95bf2",
+          "version": "1.2.7"
         },
         "moore4c": {
-          "file": "packages/moore4c/file-manager-1.2.6.z3pkg",
+          "file": "packages/moore4c/file-manager-1.2.7.z3pkg",
           "size": 332321,
-          "sha256": "eec9a505e65fdbb40d34c1aedb7236b14fb9ea4967ca1078d1b0f145304754a6",
-          "version": "1.2.6"
+          "sha256": "0d4d9321d6ce1a67c197e9377d28f9eef001bc393c5c41017ad3f2d5e4ef5084",
+          "version": "1.2.7"
         },
         "zero3": {
-          "file": "packages/zero3/file-manager-1.2.6.z3pkg",
+          "file": "packages/zero3/file-manager-1.2.7.z3pkg",
           "size": 698373,
-          "sha256": "d969c854ddcd016528684df7454dc6c9f6ad115fb70d35d8b5aace1a169b648e",
-          "version": "1.2.6"
+          "sha256": "278c774147b0f631b54c72fe5f480d5c747227993b05ccfb95d3daf1caad575d",
+          "version": "1.2.7"
         },
         "zero3s": {
-          "file": "packages/zero3s/file-manager-1.2.6.z3pkg",
+          "file": "packages/zero3s/file-manager-1.2.7.z3pkg",
           "size": 698373,
-          "sha256": "d969c854ddcd016528684df7454dc6c9f6ad115fb70d35d8b5aace1a169b648e",
-          "version": "1.2.6"
+          "sha256": "278c774147b0f631b54c72fe5f480d5c747227993b05ccfb95d3daf1caad575d",
+          "version": "1.2.7"
         }
       }
     },
     {
       "id": "homeassistant",
       "name": "Home Assistant",
-      "version": "3.3.9",
-      "file": "packages/z6/homeassistant-3.3.9.z3pkg",
-      "size": 1117438,
-      "sha256": "b746ffa55fc7bff45cfbe3e69cac0e77b94b74b858508c6e6c353a963906fa70",
+      "version": "3.3.10",
+      "file": "packages/android720/homeassistant-3.3.10.z3pkg",
+      "size": 4153034,
+      "sha256": "0db0136c0cc6849bdc4066c628783499cfbe74b1487aab29274e0b73d5839330",
       "description": "Home Assistant：连接 HA 实例，把 HA 实体同步进实体池并支持控制与事件订阅（支持 http/https）",
       "icon": "icons/homeassistant.svg",
       "platforms": [
@@ -367,44 +367,44 @@
       ],
       "files": {
         "android720": {
-          "file": "packages/android720/homeassistant-3.3.0.z3pkg",
-          "size": 4142957,
-          "sha256": "8efdaafd58b9c552231d8d0e002111b4b8eeaf0a9e301001c56357628a66cb10",
-          "version": "3.3.0"
+          "file": "packages/android720/homeassistant-3.3.10.z3pkg",
+          "size": 4153034,
+          "sha256": "0db0136c0cc6849bdc4066c628783499cfbe74b1487aab29274e0b73d5839330",
+          "version": "3.3.10"
         },
         "android720-armv7": {
-          "file": "packages/android720-armv7/homeassistant-3.3.0.z3pkg",
-          "size": 3064216,
-          "sha256": "a284dba28492b3859f989937f26b676050cd3a2a08f7fce1885ed38eb5b5e65d",
-          "version": "3.3.0"
+          "file": "packages/android720-armv7/homeassistant-3.3.10.z3pkg",
+          "size": 3072326,
+          "sha256": "570254b1fb731ced9766dff031fe874d7ba51138e0e802aef60f6537bf38fd31",
+          "version": "3.3.10"
         },
         "z6": {
-          "file": "packages/z6/homeassistant-3.3.9.z3pkg",
+          "file": "packages/z6/homeassistant-3.3.10.z3pkg",
           "size": 1117438,
-          "sha256": "b746ffa55fc7bff45cfbe3e69cac0e77b94b74b858508c6e6c353a963906fa70",
-          "version": "3.3.9"
+          "sha256": "7f69147b13baafe9db7f832bc572c67bbce40ce0f56deafd109469feeb52dca1",
+          "version": "3.3.10"
         },
         "zero3": {
-          "file": "packages/zero3/homeassistant-3.3.9.z3pkg",
+          "file": "packages/zero3/homeassistant-3.3.10.z3pkg",
           "size": 1313710,
-          "sha256": "0fe7c46b643c2da8d84f5cfda1890da0d93947d0015ca6c2ccd8ec921a200e95",
-          "version": "3.3.9"
+          "sha256": "3df97f1b81d7b5544bd845d154fde68b28562218567f80def251401c96558992",
+          "version": "3.3.10"
         },
         "zero3s": {
-          "file": "packages/zero3s/homeassistant-3.3.9.z3pkg",
+          "file": "packages/zero3s/homeassistant-3.3.10.z3pkg",
           "size": 1313710,
-          "sha256": "0fe7c46b643c2da8d84f5cfda1890da0d93947d0015ca6c2ccd8ec921a200e95",
-          "version": "3.3.9"
+          "sha256": "3df97f1b81d7b5544bd845d154fde68b28562218567f80def251401c96558992",
+          "version": "3.3.10"
         }
       }
     },
     {
       "id": "intercom",
       "name": "语音对讲",
-      "version": "1.5.1",
-      "file": "packages/zero3/intercom-1.5.1.z3pkg",
+      "version": "1.5.2",
+      "file": "packages/zero3/intercom-1.5.2.z3pkg",
       "size": 684942,
-      "sha256": "3de83f3a5a1ec57984795b989962bee7e06b7547cb13d34f6e477d6d8b73c0a0",
+      "sha256": "c11f547fe36f7ef80a4ca15d75beb65d176a9a7039791fc0992f29bf8a1cfbdd",
       "description": "语音对讲：室内机与门口机呼叫、通话与开门控制，联系人与模式在工作台配置",
       "icon": "icons/intercom.svg",
       "platforms": [
@@ -413,26 +413,26 @@
       ],
       "files": {
         "zero3": {
-          "file": "packages/zero3/intercom-1.5.1.z3pkg",
+          "file": "packages/zero3/intercom-1.5.2.z3pkg",
           "size": 684942,
-          "sha256": "3de83f3a5a1ec57984795b989962bee7e06b7547cb13d34f6e477d6d8b73c0a0",
-          "version": "1.5.1"
+          "sha256": "c11f547fe36f7ef80a4ca15d75beb65d176a9a7039791fc0992f29bf8a1cfbdd",
+          "version": "1.5.2"
         },
         "zero3s": {
-          "file": "packages/zero3s/intercom-1.5.1.z3pkg",
+          "file": "packages/zero3s/intercom-1.5.2.z3pkg",
           "size": 684942,
-          "sha256": "3de83f3a5a1ec57984795b989962bee7e06b7547cb13d34f6e477d6d8b73c0a0",
-          "version": "1.5.1"
+          "sha256": "c11f547fe36f7ef80a4ca15d75beb65d176a9a7039791fc0992f29bf8a1cfbdd",
+          "version": "1.5.2"
         }
       }
     },
     {
       "id": "mijia",
       "name": "米家",
-      "version": "3.3.16",
-      "file": "packages/zero3s/mijia-3.3.16.z3pkg",
-      "size": 1474050,
-      "sha256": "f989506e75a4c317906642cefd5c7ca2cf791860bd121ace886e7869d8e37f8c",
+      "version": "3.3.17",
+      "file": "packages/android720/mijia-3.3.17.z3pkg",
+      "size": 9558846,
+      "sha256": "198e3f3de3b9df4c3787fc4164aad02b301808e9c5679d826a0eeb1e34e8426b",
       "description": "米家：接入小米米家设备，同步实体并支持控制，本地中枢直连与云端通道可并存",
       "icon": "icons/mijia.svg",
       "platforms": [
@@ -444,44 +444,44 @@
       ],
       "files": {
         "android720": {
-          "file": "packages/android720/mijia-3.3.6.z3pkg",
-          "size": 9325259,
-          "sha256": "99fd150879d3b761a955a406c56906677705b27a212eb17b3b27a70dbb5ad97b",
-          "version": "3.3.6"
+          "file": "packages/android720/mijia-3.3.17.z3pkg",
+          "size": 9558846,
+          "sha256": "198e3f3de3b9df4c3787fc4164aad02b301808e9c5679d826a0eeb1e34e8426b",
+          "version": "3.3.17"
         },
         "android720-armv7": {
-          "file": "packages/android720-armv7/mijia-3.3.6.z3pkg",
-          "size": 7161974,
-          "sha256": "926955e9c79cc97d02b40246dead4fe962e980e782e121cea76908517e85d1e5",
-          "version": "3.3.6"
+          "file": "packages/android720-armv7/mijia-3.3.17.z3pkg",
+          "size": 7392394,
+          "sha256": "79e6a07e468295b9f67e249d1b699d51922be07d324e19368b8d924c2327322b",
+          "version": "3.3.17"
         },
         "z6": {
-          "file": "packages/z6/mijia-3.3.6.z3pkg",
-          "size": 2021014,
-          "sha256": "cbda6ed5cb7ec1700ede3ab886b72510334a90c8a7d3a5d09dee96504be2de89",
-          "version": "3.3.6"
+          "file": "packages/z6/mijia-3.3.17.z3pkg",
+          "size": 2178690,
+          "sha256": "3200786d57d9d2e99cda90b4d6cc3ed536f7e8747c61a3e3c46d4e5c05b0a8e1",
+          "version": "3.3.17"
         },
         "zero3": {
-          "file": "packages/zero3/mijia-3.3.16.z3pkg",
+          "file": "packages/zero3/mijia-3.3.17.z3pkg",
           "size": 1474050,
-          "sha256": "f989506e75a4c317906642cefd5c7ca2cf791860bd121ace886e7869d8e37f8c",
-          "version": "3.3.16"
+          "sha256": "8f7f2b089d1d43576003b1314c5c47b12f56a2b8ba85d4b5581d8e21b4b8c2f8",
+          "version": "3.3.17"
         },
         "zero3s": {
-          "file": "packages/zero3s/mijia-3.3.16.z3pkg",
+          "file": "packages/zero3s/mijia-3.3.17.z3pkg",
           "size": 1474050,
-          "sha256": "f989506e75a4c317906642cefd5c7ca2cf791860bd121ace886e7869d8e37f8c",
-          "version": "3.3.16"
+          "sha256": "8f7f2b089d1d43576003b1314c5c47b12f56a2b8ba85d4b5581d8e21b4b8c2f8",
+          "version": "3.3.17"
         }
       }
     },
     {
       "id": "monitoring-dashboard-ui",
       "name": "监控仪表盘",
-      "version": "2.7.9",
-      "file": "packages/z6/monitoring-dashboard-ui-2.7.9.z3pkg",
+      "version": "2.7.10",
+      "file": "packages/z6/monitoring-dashboard-ui-2.7.10.z3pkg",
       "size": 131399,
-      "sha256": "e16388e6ede81b2f7fbe5394ce7d808e0d3dd8dddb64effd4a3cd67fe5d6a562",
+      "sha256": "3cbcfc3dcaa8837ba1f19b5f170566e8b1ca9420bee1aa679b89e767c65d33a3",
       "description": "监控仪表盘：面板原生监控卡片，实时展示 CPU/内存/存储/负载等指标与历史曲线",
       "icon": "icons/monitoring-dashboard-ui.svg",
       "platforms": [
@@ -491,32 +491,32 @@
       ],
       "files": {
         "z6": {
-          "file": "packages/z6/monitoring-dashboard-ui-2.7.9.z3pkg",
+          "file": "packages/z6/monitoring-dashboard-ui-2.7.10.z3pkg",
           "size": 131399,
-          "sha256": "e16388e6ede81b2f7fbe5394ce7d808e0d3dd8dddb64effd4a3cd67fe5d6a562",
-          "version": "2.7.9"
+          "sha256": "3cbcfc3dcaa8837ba1f19b5f170566e8b1ca9420bee1aa679b89e767c65d33a3",
+          "version": "2.7.10"
         },
         "zero3": {
-          "file": "packages/zero3/monitoring-dashboard-ui-2.7.9.z3pkg",
+          "file": "packages/zero3/monitoring-dashboard-ui-2.7.10.z3pkg",
           "size": 123763,
-          "sha256": "a050d0f4c1e6df0de43ba194432041b6be141b2573bf121ba03ed1e6316a8b26",
-          "version": "2.7.9"
+          "sha256": "edae885c5696a97c1f829220838b5bb976e0cc82f3deb6baabb7ef357fc7e9fb",
+          "version": "2.7.10"
         },
         "zero3s": {
-          "file": "packages/zero3s/monitoring-dashboard-ui-2.7.9.z3pkg",
+          "file": "packages/zero3s/monitoring-dashboard-ui-2.7.10.z3pkg",
           "size": 123763,
-          "sha256": "a050d0f4c1e6df0de43ba194432041b6be141b2573bf121ba03ed1e6316a8b26",
-          "version": "2.7.9"
+          "sha256": "edae885c5696a97c1f829220838b5bb976e0cc82f3deb6baabb7ef357fc7e9fb",
+          "version": "2.7.10"
         }
       }
     },
     {
       "id": "mqtt-entities",
       "name": "MQTT 实体",
-      "version": "3.0.2-r11",
-      "file": "packages/android720/mqtt-entities-3.0.2-r11.z3pkg",
-      "size": 3990108,
-      "sha256": "dc093947cbd1a048322c21d39f15903ad9ca3538370819abc16add284ae26a07",
+      "version": "3.0.2-r12",
+      "file": "packages/android720/mqtt-entities-3.0.2-r12.z3pkg",
+      "size": 3990127,
+      "sha256": "48328b35a7e0edfda7c35aacd97d64c753e20cf2e3869eba589777b447e3a763",
       "description": "MQTT 实体：把 MQTT 主题映射为实体池设备与实体，支持按 profile 配置接入与控制",
       "icon": "icons/mqtt-entities.svg",
       "platforms": [
@@ -527,38 +527,38 @@
       ],
       "files": {
         "android720": {
-          "file": "packages/android720/mqtt-entities-3.0.2-r11.z3pkg",
-          "size": 3990108,
-          "sha256": "dc093947cbd1a048322c21d39f15903ad9ca3538370819abc16add284ae26a07",
-          "version": "3.0.2-r11"
+          "file": "packages/android720/mqtt-entities-3.0.2-r12.z3pkg",
+          "size": 3990127,
+          "sha256": "48328b35a7e0edfda7c35aacd97d64c753e20cf2e3869eba589777b447e3a763",
+          "version": "3.0.2-r12"
         },
         "android720-armv7": {
-          "file": "packages/android720-armv7/mqtt-entities-3.0.2-r11.z3pkg",
+          "file": "packages/android720-armv7/mqtt-entities-3.0.2-r12.z3pkg",
           "size": 2952523,
-          "sha256": "f427a281a3fe5139aa5a2a94393e8ac4570abdd0c2b2a3f5b8c855009419186d",
-          "version": "3.0.2-r11"
+          "sha256": "d760c72ef30aaf8b5ae620321c43db767516715159bd37eb0e25d9142dc6ae56",
+          "version": "3.0.2-r12"
         },
         "zero3": {
-          "file": "packages/zero3/mqtt-entities-3.0.2-r11.z3pkg",
+          "file": "packages/zero3/mqtt-entities-3.0.2-r12.z3pkg",
           "size": 1161635,
-          "sha256": "4fb3bd7c4b0138d5f2288760d69d6e4fa92612f4bac00875d5703155f518601e",
-          "version": "3.0.2-r11"
+          "sha256": "d63dc8aebcbc956eeeda8cc8a27be637442fde53628cd0ef151761d5294189fb",
+          "version": "3.0.2-r12"
         },
         "zero3s": {
-          "file": "packages/zero3s/mqtt-entities-3.0.2-r11.z3pkg",
+          "file": "packages/zero3s/mqtt-entities-3.0.2-r12.z3pkg",
           "size": 1161635,
-          "sha256": "4fb3bd7c4b0138d5f2288760d69d6e4fa92612f4bac00875d5703155f518601e",
-          "version": "3.0.2-r11"
+          "sha256": "d63dc8aebcbc956eeeda8cc8a27be637442fde53628cd0ef151761d5294189fb",
+          "version": "3.0.2-r12"
         }
       }
     },
     {
       "id": "physical-keys",
       "name": "实体按键",
-      "version": "1.3",
-      "file": "packages/zero3/physical-keys-1.3.z3pkg",
+      "version": "1.3.1",
+      "file": "packages/zero3/physical-keys-1.3.1.z3pkg",
       "size": 608358,
-      "sha256": "dc58b8cc1ca5a4dc4692d875fc72832b789eae00fcdd710743fe1e2ae349a523",
+      "sha256": "5116aca658d63c320cc98ae5da7287aae60f48f03607d61e56f9ecdc8fb242e0",
       "description": "实体按键：为面板物理按键分配动作，可映射到实体控制或场景触发",
       "icon": "icons/physical-keys.svg",
       "platforms": [
@@ -567,26 +567,26 @@
       ],
       "files": {
         "zero3": {
-          "file": "packages/zero3/physical-keys-1.3.z3pkg",
+          "file": "packages/zero3/physical-keys-1.3.1.z3pkg",
           "size": 608358,
-          "sha256": "dc58b8cc1ca5a4dc4692d875fc72832b789eae00fcdd710743fe1e2ae349a523",
-          "version": "1.3"
+          "sha256": "5116aca658d63c320cc98ae5da7287aae60f48f03607d61e56f9ecdc8fb242e0",
+          "version": "1.3.1"
         },
         "zero3s": {
-          "file": "packages/zero3s/physical-keys-1.3.z3pkg",
+          "file": "packages/zero3s/physical-keys-1.3.1.z3pkg",
           "size": 608358,
-          "sha256": "dc58b8cc1ca5a4dc4692d875fc72832b789eae00fcdd710743fe1e2ae349a523",
-          "version": "1.3"
+          "sha256": "5116aca658d63c320cc98ae5da7287aae60f48f03607d61e56f9ecdc8fb242e0",
+          "version": "1.3.1"
         }
       }
     },
     {
       "id": "scene-3d-ui",
       "name": "3D 场景",
-      "version": "0.8.3",
-      "file": "packages/zero3/scene-3d-ui-0.8.3.z3pkg",
+      "version": "0.8.4",
+      "file": "packages/zero3/scene-3d-ui-0.8.4.z3pkg",
       "size": 92166,
-      "sha256": "a81538f5ab4b00eb0d38ede33a63f6d7f4b0abe15d356764e594e764abac98f6",
+      "sha256": "66ab093e2bb9703167e605d7e472558fc0be599222e2330dab9aa8dfebd6981e",
       "description": "3D 场景：面板原生 3D 渲染卡片，用于展示可交互的立体场景组件",
       "icon": "icons/scene-3d-ui.svg",
       "platforms": [
@@ -595,26 +595,26 @@
       ],
       "files": {
         "zero3": {
-          "file": "packages/zero3/scene-3d-ui-0.8.3.z3pkg",
+          "file": "packages/zero3/scene-3d-ui-0.8.4.z3pkg",
           "size": 92166,
-          "sha256": "a81538f5ab4b00eb0d38ede33a63f6d7f4b0abe15d356764e594e764abac98f6",
-          "version": "0.8.3"
+          "sha256": "66ab093e2bb9703167e605d7e472558fc0be599222e2330dab9aa8dfebd6981e",
+          "version": "0.8.4"
         },
         "zero3s": {
-          "file": "packages/zero3s/scene-3d-ui-0.8.3.z3pkg",
+          "file": "packages/zero3s/scene-3d-ui-0.8.4.z3pkg",
           "size": 92166,
-          "sha256": "a81538f5ab4b00eb0d38ede33a63f6d7f4b0abe15d356764e594e764abac98f6",
-          "version": "0.8.3"
+          "sha256": "66ab093e2bb9703167e605d7e472558fc0be599222e2330dab9aa8dfebd6981e",
+          "version": "0.8.4"
         }
       }
     },
     {
       "id": "shell-command",
       "name": "本地 Shell 命令",
-      "version": "1.2.4",
-      "file": "packages/moore4c/shell-command-1.2.4.z3pkg",
-      "size": 240208,
-      "sha256": "1e7cc0e1992e868056f882d0e85d93d7e261399799e987262fb68b8827a84b88",
+      "version": "1.2.5",
+      "file": "packages/android720/shell-command-1.2.5.z3pkg",
+      "size": 286900,
+      "sha256": "839ba8a26c6fbff68e3dacc1d91505dd699ad02209e2b8c6774a694fd487bc19",
       "description": "本地 Shell 命令：登记面板本地可执行命令（commands.json 白名单），供工作台调用并回传输出",
       "icon": "icons/shell-command.svg",
       "platforms": [
@@ -626,44 +626,44 @@
       ],
       "files": {
         "android720": {
-          "file": "packages/android720/shell-command-1.2.3.z3pkg",
-          "size": 287065,
-          "sha256": "59530c54527f6b0690784626405d3f555904a1175e39ea739548d139fc8e4c25",
-          "version": "1.2.3"
+          "file": "packages/android720/shell-command-1.2.5.z3pkg",
+          "size": 286900,
+          "sha256": "839ba8a26c6fbff68e3dacc1d91505dd699ad02209e2b8c6774a694fd487bc19",
+          "version": "1.2.5"
         },
         "android720-armv7": {
-          "file": "packages/android720-armv7/shell-command-1.2.3.z3pkg",
-          "size": 275076,
-          "sha256": "6cdc1cd34875504c924aa025bd0242261a6eaba2329516aac0634b59acb0db4a",
-          "version": "1.2.3"
+          "file": "packages/android720-armv7/shell-command-1.2.5.z3pkg",
+          "size": 274892,
+          "sha256": "853563a1e23261edb3a35e995b0a20c1144ebb2f27efb639f66d8cb0084d4074",
+          "version": "1.2.5"
         },
         "moore4c": {
-          "file": "packages/moore4c/shell-command-1.2.4.z3pkg",
+          "file": "packages/moore4c/shell-command-1.2.5.z3pkg",
           "size": 240208,
-          "sha256": "1e7cc0e1992e868056f882d0e85d93d7e261399799e987262fb68b8827a84b88",
-          "version": "1.2.4"
+          "sha256": "68b00718ac9e7d4bcd77119a66fbcf58ba16266615772da72755d26e2fda5d27",
+          "version": "1.2.5"
         },
         "zero3": {
-          "file": "packages/zero3/shell-command-1.2.4.z3pkg",
+          "file": "packages/zero3/shell-command-1.2.5.z3pkg",
           "size": 608440,
-          "sha256": "d023883cef0ad8a85f78a8af92a4ca781051d88fc41059f9a7ad7b5fed9364e6",
-          "version": "1.2.4"
+          "sha256": "1a314e34c08b7b152dcb86ca6b26aa6e0529b046bc83736f7a8309ce6684c69e",
+          "version": "1.2.5"
         },
         "zero3s": {
-          "file": "packages/zero3s/shell-command-1.2.4.z3pkg",
+          "file": "packages/zero3s/shell-command-1.2.5.z3pkg",
           "size": 608440,
-          "sha256": "d023883cef0ad8a85f78a8af92a4ca781051d88fc41059f9a7ad7b5fed9364e6",
-          "version": "1.2.4"
+          "sha256": "1a314e34c08b7b152dcb86ca6b26aa6e0529b046bc83736f7a8309ce6684c69e",
+          "version": "1.2.5"
         }
       }
     },
     {
       "id": "udp-command",
       "name": "UDP 命令",
-      "version": "1.4.1",
-      "file": "packages/moore4c/udp-command-1.4.1.z3pkg",
-      "size": 241066,
-      "sha256": "77c2307aedd1a3da12787e8734b54cdd6326981355b45b644bdd04172e678ae0",
+      "version": "1.4.2",
+      "file": "packages/android720/udp-command-1.4.2.z3pkg",
+      "size": 291714,
+      "sha256": "2e494ee26dbadf5c92a43dda708637884eea94543c196d1c4991c763e8066b16",
       "description": "UDP 命令：通过 UDP 报文控制/上报设备，把指定端口的命令映射为实体动作",
       "icon": "icons/udp-command.svg",
       "platforms": [
@@ -675,44 +675,44 @@
       ],
       "files": {
         "android720": {
-          "file": "packages/android720/udp-command-1.4.z3pkg",
-          "size": 291895,
-          "sha256": "a9438ea8eaf0ad1d70bda2d01576569de4d35de69ddb06084ca6a47c46803a0c",
-          "version": "1.4"
+          "file": "packages/android720/udp-command-1.4.2.z3pkg",
+          "size": 291714,
+          "sha256": "2e494ee26dbadf5c92a43dda708637884eea94543c196d1c4991c763e8066b16",
+          "version": "1.4.2"
         },
         "android720-armv7": {
-          "file": "packages/android720-armv7/udp-command-1.4.z3pkg",
-          "size": 279274,
-          "sha256": "13176c2496e6c5abf756d92c3995a54ac8269b772ec2a30bad073a37e8c22adf",
-          "version": "1.4"
+          "file": "packages/android720-armv7/udp-command-1.4.2.z3pkg",
+          "size": 279090,
+          "sha256": "9128ab73848e921f43fdeaacee45075972a15c1033f2e1b78c5a825e4d470e06",
+          "version": "1.4.2"
         },
         "moore4c": {
-          "file": "packages/moore4c/udp-command-1.4.1.z3pkg",
+          "file": "packages/moore4c/udp-command-1.4.2.z3pkg",
           "size": 241066,
-          "sha256": "77c2307aedd1a3da12787e8734b54cdd6326981355b45b644bdd04172e678ae0",
-          "version": "1.4.1"
+          "sha256": "cd6883bbb8a88bc217086c708fe1606ed7005678da85a8ddaba7032171e89604",
+          "version": "1.4.2"
         },
         "zero3": {
-          "file": "packages/zero3/udp-command-1.4.1.z3pkg",
+          "file": "packages/zero3/udp-command-1.4.2.z3pkg",
           "size": 661682,
-          "sha256": "c715d3d2e9a89e8f9731134553e2348378055be69910c240018d2bab8f269829",
-          "version": "1.4.1"
+          "sha256": "871e6f42d63d9289213a3a0bdcdb562538782a54792677e4f555d0c15afc149e",
+          "version": "1.4.2"
         },
         "zero3s": {
-          "file": "packages/zero3s/udp-command-1.4.1.z3pkg",
+          "file": "packages/zero3s/udp-command-1.4.2.z3pkg",
           "size": 661682,
-          "sha256": "c715d3d2e9a89e8f9731134553e2348378055be69910c240018d2bab8f269829",
-          "version": "1.4.1"
+          "sha256": "871e6f42d63d9289213a3a0bdcdb562538782a54792677e4f555d0c15afc149e",
+          "version": "1.4.2"
         }
       }
     },
     {
       "id": "weather",
       "name": "天气",
-      "version": "3.1.1-g39",
-      "file": "packages/android720/weather-3.1.1-g39.z3pkg",
-      "size": 8409529,
-      "sha256": "7338a3a96382a41cdab907c6609434856223ea6cf18f802a523d250b1bf7f867",
+      "version": "3.1.1-g40",
+      "file": "packages/android720/weather-3.1.1-g40.z3pkg",
+      "size": 8409548,
+      "sha256": "af7634ace90062a95d305bd4b9a1e9a0e09193b2152d3746b9374ef16f101ebf",
       "description": "天气：拉取在线天气并注册温度/湿度/预报等实体，供面板卡片使用",
       "icon": "icons/weather.svg",
       "platforms": [
@@ -724,44 +724,44 @@
       ],
       "files": {
         "android720": {
-          "file": "packages/android720/weather-3.1.1-g39.z3pkg",
-          "size": 8409529,
-          "sha256": "7338a3a96382a41cdab907c6609434856223ea6cf18f802a523d250b1bf7f867",
-          "version": "3.1.1-g39"
+          "file": "packages/android720/weather-3.1.1-g40.z3pkg",
+          "size": 8409548,
+          "sha256": "af7634ace90062a95d305bd4b9a1e9a0e09193b2152d3746b9374ef16f101ebf",
+          "version": "3.1.1-g40"
         },
         "android720-armv7": {
-          "file": "packages/android720-armv7/weather-3.1.1-g39.z3pkg",
+          "file": "packages/android720-armv7/weather-3.1.1-g40.z3pkg",
           "size": 6385552,
-          "sha256": "a40b23335a90e0e2a32949ec168a8d8bf9b3c28a41be28c191b59025f69c82de",
-          "version": "3.1.1-g39"
+          "sha256": "06cf416458f861c1ef71cdc4c262d6b9eef0e868ddfbab7e119903ed48e9f004",
+          "version": "3.1.1-g40"
         },
         "z6": {
-          "file": "packages/z6/weather-3.1.1-g39.z3pkg",
+          "file": "packages/z6/weather-3.1.1-g40.z3pkg",
           "size": 1326848,
-          "sha256": "71710496c1ebe71fa62ed634a406976f402ecb63e1f7ed6a2e1d980cc0cdaa67",
-          "version": "3.1.1-g39"
+          "sha256": "5c377acc0eed5004df925963de67685eb5739d671779ab522d3bb303e04d3bd3",
+          "version": "3.1.1-g40"
         },
         "zero3": {
-          "file": "packages/zero3/weather-3.1.1-g39.z3pkg",
+          "file": "packages/zero3/weather-3.1.1-g40.z3pkg",
           "size": 3328820,
-          "sha256": "733056bbd971fc2e24133fed4b38b8df937d7fa2e84f93a221534fe4fafebb37",
-          "version": "3.1.1-g39"
+          "sha256": "4936a6840ec19f97bd041efcf9c8f568a1d64050ea366a5181b57f50190e1103",
+          "version": "3.1.1-g40"
         },
         "zero3s": {
-          "file": "packages/zero3s/weather-3.1.1-g39.z3pkg",
+          "file": "packages/zero3s/weather-3.1.1-g40.z3pkg",
           "size": 3328820,
-          "sha256": "733056bbd971fc2e24133fed4b38b8df937d7fa2e84f93a221534fe4fafebb37",
-          "version": "3.1.1-g39"
+          "sha256": "4936a6840ec19f97bd041efcf9c8f568a1d64050ea366a5181b57f50190e1103",
+          "version": "3.1.1-g40"
         }
       }
     },
     {
       "id": "web-terminal",
       "name": "Web 终端",
-      "version": "1.2.6",
-      "file": "packages/moore4c/web-terminal-1.2.6.z3pkg",
-      "size": 566200,
-      "sha256": "500f66a2ad6b78dc137b6a95619c9cb32f838acaadbd140f19e39ea0bcd575c7",
+      "version": "1.2.7",
+      "file": "packages/android720/web-terminal-1.2.7.z3pkg",
+      "size": 615996,
+      "sha256": "88641d1ea7491890278a61cbbffc681ca98f46388deac06e07a1d1132ca637a5",
       "description": "Web 终端：在浏览器里打开面板命令行终端（默认关闭，需 Z3_ENABLE_WEB_TERMINAL 启用）",
       "icon": "icons/web-terminal.svg",
       "platforms": [
@@ -773,44 +773,44 @@
       ],
       "files": {
         "android720": {
-          "file": "packages/android720/web-terminal-1.2.4.z3pkg",
-          "size": 317175,
-          "sha256": "18f061e55a7f9e58cea2297e4110a45ee46b14558ed5dd71e9454e263acaf066",
-          "version": "1.2.4"
+          "file": "packages/android720/web-terminal-1.2.7.z3pkg",
+          "size": 615996,
+          "sha256": "88641d1ea7491890278a61cbbffc681ca98f46388deac06e07a1d1132ca637a5",
+          "version": "1.2.7"
         },
         "android720-armv7": {
-          "file": "packages/android720-armv7/web-terminal-1.2.4.z3pkg",
-          "size": 303382,
-          "sha256": "e199c3bc5594ae21b1310cea0517a8bd6329f9015e923c24f7f4938596060c96",
-          "version": "1.2.4"
+          "file": "packages/android720-armv7/web-terminal-1.2.7.z3pkg",
+          "size": 602184,
+          "sha256": "6c3a01c78105641ee9dfc66e647477e252220b16cea1c0d9f61f0b91e21364d1",
+          "version": "1.2.7"
         },
         "moore4c": {
-          "file": "packages/moore4c/web-terminal-1.2.6.z3pkg",
+          "file": "packages/moore4c/web-terminal-1.2.7.z3pkg",
           "size": 566200,
-          "sha256": "500f66a2ad6b78dc137b6a95619c9cb32f838acaadbd140f19e39ea0bcd575c7",
-          "version": "1.2.6"
+          "sha256": "d7fe521d6f34fe768ca2b71352aaa796a1159ffb4a82d468cdf480bf982480d8",
+          "version": "1.2.7"
         },
         "zero3": {
-          "file": "packages/zero3/web-terminal-1.2.6.z3pkg",
+          "file": "packages/zero3/web-terminal-1.2.7.z3pkg",
           "size": 937656,
-          "sha256": "1b932582bb48d663a81c5e80c9743c73d08cde0d5663da096530d0299827275c",
-          "version": "1.2.6"
+          "sha256": "e020e0ef88c03398373117e47a73a20b14ec4da0d6d3d51d49126b53b9905b05",
+          "version": "1.2.7"
         },
         "zero3s": {
-          "file": "packages/zero3s/web-terminal-1.2.6.z3pkg",
+          "file": "packages/zero3s/web-terminal-1.2.7.z3pkg",
           "size": 937656,
-          "sha256": "1b932582bb48d663a81c5e80c9743c73d08cde0d5663da096530d0299827275c",
-          "version": "1.2.6"
+          "sha256": "e020e0ef88c03398373117e47a73a20b14ec4da0d6d3d51d49126b53b9905b05",
+          "version": "1.2.7"
         }
       }
     },
     {
       "id": "xiaozhi",
       "name": "小智语音",
-      "version": "0.1.6",
-      "file": "packages/android720/xiaozhi-0.1.6.z3pkg",
-      "size": 5793072,
-      "sha256": "a1b34fa1c1683046ee6cc8d7e04774d5a8e24f913082203ef2d5e964fd0d5921",
+      "version": "0.1.7",
+      "file": "packages/android720/xiaozhi-0.1.7.z3pkg",
+      "size": 5793091,
+      "sha256": "44e1b0c2d2f7858df578018a34398192e9fa15e67c93f5ced4cfb85715807d23",
       "description": "小智语音：面板麦克风/扬声器语音对话，MCP 工具控制实体池设备",
       "icon": "icons/xiaozhi.svg",
       "platforms": [
@@ -821,38 +821,38 @@
       ],
       "files": {
         "android720": {
-          "file": "packages/android720/xiaozhi-0.1.6.z3pkg",
-          "size": 5793072,
-          "sha256": "a1b34fa1c1683046ee6cc8d7e04774d5a8e24f913082203ef2d5e964fd0d5921",
-          "version": "0.1.6"
+          "file": "packages/android720/xiaozhi-0.1.7.z3pkg",
+          "size": 5793091,
+          "sha256": "44e1b0c2d2f7858df578018a34398192e9fa15e67c93f5ced4cfb85715807d23",
+          "version": "0.1.7"
         },
         "android720-armv7": {
-          "file": "packages/android720-armv7/xiaozhi-0.1.6.z3pkg",
+          "file": "packages/android720-armv7/xiaozhi-0.1.7.z3pkg",
           "size": 4176375,
-          "sha256": "80f869d2e5c00b6328749e0cc9d339c88295d347b82f79ae175a69b2b75b1c63",
-          "version": "0.1.6"
+          "sha256": "9e56ee3d47106ae54b94f8ea0ebe4703bc6a5a3da1e74c5d18f52ae4dea18d80",
+          "version": "0.1.7"
         },
         "zero3": {
-          "file": "packages/zero3/xiaozhi-0.1.6.z3pkg",
+          "file": "packages/zero3/xiaozhi-0.1.7.z3pkg",
           "size": 1657751,
-          "sha256": "6ed66f0910dabf371182b03c47a310c935e8206291d2a7353bfe910aa3510ceb",
-          "version": "0.1.6"
+          "sha256": "4916d166ce1d0bb78e6ccf0bbef4a59f642c6cc9d30df26745f2417dc550bc14",
+          "version": "0.1.7"
         },
         "zero3s": {
-          "file": "packages/zero3s/xiaozhi-0.1.6.z3pkg",
+          "file": "packages/zero3s/xiaozhi-0.1.7.z3pkg",
           "size": 1657751,
-          "sha256": "6ed66f0910dabf371182b03c47a310c935e8206291d2a7353bfe910aa3510ceb",
-          "version": "0.1.6"
+          "sha256": "4916d166ce1d0bb78e6ccf0bbef4a59f642c6cc9d30df26745f2417dc550bc14",
+          "version": "0.1.7"
         }
       }
     },
     {
       "id": "zigbee",
       "name": "Zigbee 网关",
-      "version": "3.2.2",
-      "file": "packages/android720/zigbee-3.2.2.z3pkg",
-      "size": 4131670,
-      "sha256": "8b2f41e126ca30a161e21ebd3907de926376cd67e317f53384b2930874bfb473",
+      "version": "3.2.3",
+      "file": "packages/android720/zigbee-3.2.3.z3pkg",
+      "size": 4131689,
+      "sha256": "4dde0e2d592f6834c48586d2f1d56f0ed885234db44aaced91a0fd13a17cfb0e",
       "description": "Zigbee 网关：扫描/配对 Zigbee 设备，经 MQTT 桥接接入实体池并支持控制（与蓝牙代理共用 radio 网关）",
       "icon": "icons/zigbee.svg",
       "platforms": [
@@ -863,28 +863,28 @@
       ],
       "files": {
         "android720": {
-          "file": "packages/android720/zigbee-3.2.2.z3pkg",
-          "size": 4131670,
-          "sha256": "8b2f41e126ca30a161e21ebd3907de926376cd67e317f53384b2930874bfb473",
-          "version": "3.2.2"
+          "file": "packages/android720/zigbee-3.2.3.z3pkg",
+          "size": 4131689,
+          "sha256": "4dde0e2d592f6834c48586d2f1d56f0ed885234db44aaced91a0fd13a17cfb0e",
+          "version": "3.2.3"
         },
         "android720-armv7": {
-          "file": "packages/android720-armv7/zigbee-3.2.2.z3pkg",
+          "file": "packages/android720-armv7/zigbee-3.2.3.z3pkg",
           "size": 3077781,
-          "sha256": "7c6d678861aa22188a78b9fec40f44b9042879a43761d19a0eaded9b0ebfc9b6",
-          "version": "3.2.2"
+          "sha256": "90c216fe652004935154376335dc1ea8ef998b047d45fe4057e9d9bc5803a588",
+          "version": "3.2.3"
         },
         "zero3": {
-          "file": "packages/zero3/zigbee-3.2.2.z3pkg",
+          "file": "packages/zero3/zigbee-3.2.3.z3pkg",
           "size": 1272053,
-          "sha256": "e083ba7ea08ece262739a8de5eb4684e705c37dacaa67440c06c783f3e338ba8",
-          "version": "3.2.2"
+          "sha256": "43e0e938e668aed4703b65fabca555d6169e84d6849bfd976f857468bcb6b015",
+          "version": "3.2.3"
         },
         "zero3s": {
-          "file": "packages/zero3s/zigbee-3.2.2.z3pkg",
+          "file": "packages/zero3s/zigbee-3.2.3.z3pkg",
           "size": 1272053,
-          "sha256": "e083ba7ea08ece262739a8de5eb4684e705c37dacaa67440c06c783f3e338ba8",
-          "version": "3.2.2"
+          "sha256": "43e0e938e668aed4703b65fabca555d6169e84d6849bfd976f857468bcb6b015",
+          "version": "3.2.3"
         }
       }
     }
