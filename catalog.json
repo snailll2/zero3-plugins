@@ -1,6 +1,6 @@
 {
   "repo": "Zero3 Plugins",
-  "generated": "2026-12-31T02:48:30Z",
+  "generated": "2027-01-01T04:07:02Z",
   "packages": [
     {
       "id": "aciga",
@@ -214,10 +214,10 @@
     {
       "id": "entity-ui",
       "name": "实体组件 UI",
-      "version": "1.1.33",
-      "file": "packages/android720/entity-ui-1.1.33-android720.z3pkg",
-      "size": 540957,
-      "sha256": "82b8e122a75cb987b6fbc91c2d394074a5aa5ef0a5046a143607e6b403c0c7b9",
+      "version": "1.1.38",
+      "file": "packages/zero3/entity-ui-1.1.38.z3pkg",
+      "size": 517661,
+      "sha256": "d5833e0d3bb4320fd57ba25719bb171f31fcb703c005c285af9674655edb8d8b",
       "description": "实体组件 UI：面板原生实体卡片组件库，提供富卡片渲染器与设计器可用的多种实体组件样式",
       "icon": "icons/entity-ui.svg",
       "platforms": [
@@ -254,10 +254,10 @@
           "version": "1.1.20"
         },
         "zero3": {
-          "file": "packages/zero3/entity-ui-1.1.20.z3pkg",
-          "size": 495694,
-          "sha256": "f7a5e3b0b1c9ca2c625d3f3a7a89ceff5d631777a4b76d65258f081fbc1bf672",
-          "version": "1.1.20"
+          "file": "packages/zero3/entity-ui-1.1.38.z3pkg",
+          "size": 517661,
+          "sha256": "d5833e0d3bb4320fd57ba25719bb171f31fcb703c005c285af9674655edb8d8b",
+          "version": "1.1.38"
         },
         "zero3s": {
           "file": "packages/zero3s/entity-ui-1.1.20.z3pkg",
@@ -303,10 +303,10 @@
     {
       "id": "file-manager",
       "name": "文件管理",
-      "version": "1.2.3",
-      "file": "packages/zero3/file-manager-1.2.3.z3pkg",
-      "size": 696327,
-      "sha256": "bb000a08141fcbd42f8df5496b8925255e6a5cfab38e5dcbceffae237819e37c",
+      "version": "1.2.6",
+      "file": "packages/zero3/file-manager-1.2.6.z3pkg",
+      "size": 698373,
+      "sha256": "b6682c62cb850748a4726dfb6473d8d26528213c1943bba8256dfb8bf5ec7282",
       "description": "文件管理：浏览面板文件系统，支持上传、下载、重命名与目录管理，背景图片等走同一通道",
       "icon": "icons/file-manager.svg",
       "platforms": [
@@ -336,10 +336,10 @@
           "version": "1.2.2"
         },
         "zero3": {
-          "file": "packages/zero3/file-manager-1.2.3.z3pkg",
-          "size": 696327,
-          "sha256": "bb000a08141fcbd42f8df5496b8925255e6a5cfab38e5dcbceffae237819e37c",
-          "version": "1.2.3"
+          "file": "packages/zero3/file-manager-1.2.6.z3pkg",
+          "size": 698373,
+          "sha256": "b6682c62cb850748a4726dfb6473d8d26528213c1943bba8256dfb8bf5ec7282",
+          "version": "1.2.6"
         },
         "zero3s": {
           "file": "packages/zero3s/file-manager-1.2.2.z3pkg",
@@ -352,10 +352,10 @@
     {
       "id": "homeassistant",
       "name": "Home Assistant",
-      "version": "3.3.3",
-      "file": "packages/zero3/homeassistant-3.3.3.z3pkg",
-      "size": 1306104,
-      "sha256": "e4c25fe8309682f85733371a96042afef6e21b0444b6821640cc9cf650b246f0",
+      "version": "3.3.9",
+      "file": "packages/zero3/homeassistant-3.3.9.z3pkg",
+      "size": 1313710,
+      "sha256": "35ab2364366ee67ec285c759b928126902c52885ab9fb5e5dd77dbffa6739c0b",
       "description": "Home Assistant：连接 HA 实例，把 HA 实体同步进实体池并支持控制与事件订阅（支持 http/https）",
       "icon": "icons/homeassistant.svg",
       "platforms": [
@@ -385,10 +385,10 @@
           "version": "3.3.0"
         },
         "zero3": {
-          "file": "packages/zero3/homeassistant-3.3.3.z3pkg",
-          "size": 1306104,
-          "sha256": "e4c25fe8309682f85733371a96042afef6e21b0444b6821640cc9cf650b246f0",
-          "version": "3.3.3"
+          "file": "packages/zero3/homeassistant-3.3.9.z3pkg",
+          "size": 1313710,
+          "sha256": "35ab2364366ee67ec285c759b928126902c52885ab9fb5e5dd77dbffa6739c0b",
+          "version": "3.3.9"
         },
         "zero3s": {
           "file": "packages/zero3s/homeassistant-3.3.0.z3pkg",
@@ -429,10 +429,10 @@
     {
       "id": "mijia",
       "name": "米家",
-      "version": "3.3.7",
-      "file": "packages/zero3/mijia-3.3.7.z3pkg",
-      "size": 1221031,
-      "sha256": "0177550f167be354350ba80e5c3dcd5810e948ecbc541021c345588cf0a0c14c",
+      "version": "3.3.16",
+      "file": "packages/zero3/mijia-3.3.16.z3pkg",
+      "size": 1474050,
+      "sha256": "1e52afe02b0f1062f2ec7e01d5c033a2f4df90031ad8ffa609257f8a900835b7",
       "description": "米家：接入小米米家设备，同步实体并支持控制，本地中枢直连与云端通道可并存",
       "icon": "icons/mijia.svg",
       "platforms": [
@@ -462,10 +462,10 @@
           "version": "3.3.6"
         },
         "zero3": {
-          "file": "packages/zero3/mijia-3.3.7.z3pkg",
-          "size": 1221031,
-          "sha256": "0177550f167be354350ba80e5c3dcd5810e948ecbc541021c345588cf0a0c14c",
-          "version": "3.3.7"
+          "file": "packages/zero3/mijia-3.3.16.z3pkg",
+          "size": 1474050,
+          "sha256": "1e52afe02b0f1062f2ec7e01d5c033a2f4df90031ad8ffa609257f8a900835b7",
+          "version": "3.3.16"
         },
         "zero3s": {
           "file": "packages/zero3s/mijia-3.3.6.z3pkg",
@@ -478,10 +478,10 @@
     {
       "id": "monitoring-dashboard-ui",
       "name": "监控仪表盘",
-      "version": "2.7.5",
-      "file": "packages/z6/monitoring-dashboard-ui-2.7.5.z3pkg",
-      "size": 131399,
-      "sha256": "b72aea031444f889ef5be15b069953372899f0163d5bf91da2cc1bc75aeaee9f",
+      "version": "2.7.9",
+      "file": "packages/zero3/monitoring-dashboard-ui-2.7.9.z3pkg",
+      "size": 123763,
+      "sha256": "a050d0f4c1e6df0de43ba194432041b6be141b2573bf121ba03ed1e6316a8b26",
       "description": "监控仪表盘：面板原生监控卡片，实时展示 CPU/内存/存储/负载等指标与历史曲线",
       "icon": "icons/monitoring-dashboard-ui.svg",
       "platforms": [
@@ -497,10 +497,10 @@
           "version": "2.7.5"
         },
         "zero3": {
-          "file": "packages/zero3/monitoring-dashboard-ui-2.7.5.z3pkg",
-          "size": 123751,
-          "sha256": "3a49d4f7aa20e97a51b1ab649cba65f11ddd1498761ff9bd5cb4338f5a540286",
-          "version": "2.7.5"
+          "file": "packages/zero3/monitoring-dashboard-ui-2.7.9.z3pkg",
+          "size": 123763,
+          "sha256": "a050d0f4c1e6df0de43ba194432041b6be141b2573bf121ba03ed1e6316a8b26",
+          "version": "2.7.9"
         },
         "zero3s": {
           "file": "packages/zero3s/monitoring-dashboard-ui-2.7.5.z3pkg",
@@ -758,10 +758,10 @@
     {
       "id": "web-terminal",
       "name": "Web 终端",
-      "version": "1.2.4",
-      "file": "packages/android720/web-terminal-1.2.4.z3pkg",
-      "size": 317175,
-      "sha256": "18f061e55a7f9e58cea2297e4110a45ee46b14558ed5dd71e9454e263acaf066",
+      "version": "1.2.6",
+      "file": "packages/zero3/web-terminal-1.2.6.z3pkg",
+      "size": 937656,
+      "sha256": "3393caedde5de3854079ea7cc811497ebe05c1d04a1b067aac825630f6e6034c",
       "description": "Web 终端：在浏览器里打开面板命令行终端（默认关闭，需 Z3_ENABLE_WEB_TERMINAL 启用）",
       "icon": "icons/web-terminal.svg",
       "platforms": [
@@ -791,10 +791,10 @@
           "version": "1.2.4"
         },
         "zero3": {
-          "file": "packages/zero3/web-terminal-1.2.4.z3pkg",
-          "size": 638630,
-          "sha256": "c45b32993faff8b72a95f5f576835d254bee66a0b4618913dffa6bc7534ee897",
-          "version": "1.2.4"
+          "file": "packages/zero3/web-terminal-1.2.6.z3pkg",
+          "size": 937656,
+          "sha256": "3393caedde5de3854079ea7cc811497ebe05c1d04a1b067aac825630f6e6034c",
+          "version": "1.2.6"
         },
         "zero3s": {
           "file": "packages/zero3s/web-terminal-1.2.4.z3pkg",
