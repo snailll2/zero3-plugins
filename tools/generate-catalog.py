@@ -94,6 +94,8 @@ def main():
     parser.add_argument('--icons-dir', type=pathlib.Path,
                         help='directory of per-plugin <id>.svg files (default: icons/ next to catalog.json)')
     parser.add_argument('--generated', default=None, help='override timestamp (default: now UTC)')
+    parser.add_argument('--no-prune', action='store_true',
+                        help='keep superseded version files instead of deleting them')
     args = parser.parse_args()
 
     existing = {}
@@ -127,6 +129,7 @@ def main():
     if not args.packages.is_dir():
         raise SystemExit(f'missing packages directory: {args.packages}')
     scanned = {}
+    kept_files = set()
     for path in sorted(args.packages.rglob('*.z3pkg')):
         item = parse_package(path, args.packages)
         # 平台子目录就是平台真值：包内 Z3PLT001 可能声明过宽（构建时写的是
@@ -153,6 +156,7 @@ def main():
                     print(f"  drop {previous['file']} (older than {item['file']} for platform {platform})")
                 chosen[platform] = item
         kept = {id(item): item for item in chosen.values()}
+        kept_files.update(item['file'] for item in chosen.values())
         primary = max(kept.values(), key=lambda x: version_key(x['version']))
         entry = {
             'id': pid,
@@ -190,6 +194,18 @@ def main():
         catalog["bundle_packages"] = list(bundles.values())
     args.output.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(f'wrote {args.output}: {len(catalog["packages"])} packages')
+
+    # 更新包发布后旧版本文件不再有任何引用（catalog 只指向最高版本）：
+    # 删除被取代的版本文件，避免仓库随每次发布无限膨胀。--no-prune 关闭。
+    if not args.no_prune:
+        stale = [path for path in sorted(args.packages.rglob('*.z3pkg'))
+                 if path.relative_to(args.packages.parent).as_posix() not in kept_files]
+        if stale:
+            total = sum(path.stat().st_size for path in stale)
+            for path in stale:
+                path.unlink()
+                print(f'  pruned {path.relative_to(args.packages.parent).as_posix()} (superseded)')
+            print(f'  pruned {len(stale)} superseded package files, {total / 1048576:.1f} MiB freed')
 
 
 if __name__ == '__main__':
