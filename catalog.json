@@ -1,6 +1,6 @@
 {
   "repo": "Zero3 Plugins",
-  "generated": "2027-01-02T04:23:52Z",
+  "generated": "2027-01-02T04:58:49Z",
   "packages": [
     {
       "id": "aciga",
@@ -478,10 +478,10 @@
     {
       "id": "monitoring-dashboard-ui",
       "name": "监控仪表盘",
-      "version": "2.7.10",
-      "file": "packages/z6/monitoring-dashboard-ui-2.7.10.z3pkg",
-      "size": 131399,
-      "sha256": "3cbcfc3dcaa8837ba1f19b5f170566e8b1ca9420bee1aa679b89e767c65d33a3",
+      "version": "2.7.11",
+      "file": "packages/zero3s/monitoring-dashboard-ui-2.7.11.z3pkg",
+      "size": 123763,
+      "sha256": "9a5a2008bb41853ed815dbc5567feacc2c8472496d5180829694da77949122eb",
       "description": "监控仪表盘：面板原生监控卡片，实时展示 CPU/内存/存储/负载等指标与历史曲线",
       "icon": "icons/monitoring-dashboard-ui.svg",
       "platforms": [
@@ -503,10 +503,10 @@
           "version": "2.7.10"
         },
         "zero3s": {
-          "file": "packages/zero3s/monitoring-dashboard-ui-2.7.10.z3pkg",
+          "file": "packages/zero3s/monitoring-dashboard-ui-2.7.11.z3pkg",
           "size": 123763,
-          "sha256": "edae885c5696a97c1f829220838b5bb976e0cc82f3deb6baabb7ef357fc7e9fb",
-          "version": "2.7.10"
+          "sha256": "9a5a2008bb41853ed815dbc5567feacc2c8472496d5180829694da77949122eb",
+          "version": "2.7.11"
         }
       }
     },
