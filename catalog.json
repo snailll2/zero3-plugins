@@ -1,6 +1,6 @@
 {
   "repo": "Zero3 Plugins",
-  "generated": "2027-01-01T16:19:06Z",
+  "generated": "2027-01-02T04:23:52Z",
   "packages": [
     {
       "id": "aciga",
@@ -429,10 +429,10 @@
     {
       "id": "mijia",
       "name": "米家",
-      "version": "3.3.17",
-      "file": "packages/android720/mijia-3.3.17.z3pkg",
-      "size": 9558846,
-      "sha256": "198e3f3de3b9df4c3787fc4164aad02b301808e9c5679d826a0eeb1e34e8426b",
+      "version": "3.3.18",
+      "file": "packages/zero3s/mijia-3.3.18.z3pkg",
+      "size": 4051290,
+      "sha256": "b5717e5fe7d252616ed8546e0011eae6165ebf5c15b49d1a5d45cb3928649796",
       "description": "米家：接入小米米家设备，同步实体并支持控制，本地中枢直连与云端通道可并存",
       "icon": "icons/mijia.svg",
       "platforms": [
@@ -468,10 +468,10 @@
           "version": "3.3.17"
         },
         "zero3s": {
-          "file": "packages/zero3s/mijia-3.3.17.z3pkg",
-          "size": 1474050,
-          "sha256": "8f7f2b089d1d43576003b1314c5c47b12f56a2b8ba85d4b5581d8e21b4b8c2f8",
-          "version": "3.3.17"
+          "file": "packages/zero3s/mijia-3.3.18.z3pkg",
+          "size": 4051290,
+          "sha256": "b5717e5fe7d252616ed8546e0011eae6165ebf5c15b49d1a5d45cb3928649796",
+          "version": "3.3.18"
         }
       }
     },
