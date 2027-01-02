@@ -1,6 +1,6 @@
 {
-  "version": "2.0.1",
-  "archives": "sdk/archives/2.0.1",
+  "version": "2.0.2",
+  "archives": "sdk/archives/2.0.2",
   "abi": {
     "PLUGIN": 3,
     "LEGACY_PACKAGE": 2,
@@ -20,38 +20,52 @@
   "files": [
     {
       "target": "base",
-      "name": "Zero3-Plugin-SDK-2.0.1.zip",
-      "size": 1228351,
-      "sha256": "4a655f8c6a54a4fc3b18c6a11d1d8bc46a64382b5390df26036a60981dd719c0",
-      "url": "https://raw.githubusercontent.com/snailll2/zero3-plugins/main/sdk/archives/2.0.1/Zero3-Plugin-SDK-2.0.1.zip"
+      "name": "Zero3-Plugin-SDK-2.0.2.zip",
+      "size": 1228546,
+      "sha256": "80ecb5923b0b3e64d04752a6ecdfb3ab5b6898bda28d992de59aa13ff235d95f",
+      "url": "https://raw.githubusercontent.com/snailll2/zero3-plugins/main/sdk/archives/2.0.2/Zero3-Plugin-SDK-2.0.2.zip"
     },
     {
       "target": "linux-aarch64",
-      "name": "Zero3-Plugin-SDK-2.0.1-linux-aarch64.zip",
+      "name": "Zero3-Plugin-SDK-2.0.2-linux-aarch64.zip",
       "size": 6723519,
-      "sha256": "5c3f591f7552985bbfdbb881fca7458388d28b9e1afdf0707029eb915b96aefb",
-      "url": "https://raw.githubusercontent.com/snailll2/zero3-plugins/main/sdk/archives/2.0.1/Zero3-Plugin-SDK-2.0.1-linux-aarch64.zip"
+      "sha256": "286122c799487f0c3fa96f0105e8de6fe88c8eab2ece59ca66110cafdb69e3cb",
+      "url": "https://raw.githubusercontent.com/snailll2/zero3-plugins/main/sdk/archives/2.0.2/Zero3-Plugin-SDK-2.0.2-linux-aarch64.zip"
     },
     {
       "target": "zero3-linux-arm",
-      "name": "Zero3-Plugin-SDK-2.0.1-zero3-linux-arm.zip",
+      "name": "Zero3-Plugin-SDK-2.0.2-zero3-linux-arm.zip",
       "size": 10704072,
-      "sha256": "2565211c5e728268d0666b76e9c1f0647800fc274121ed5a6afe6a2a274a0815",
-      "url": "https://raw.githubusercontent.com/snailll2/zero3-plugins/main/sdk/archives/2.0.1/Zero3-Plugin-SDK-2.0.1-zero3-linux-arm.zip"
+      "sha256": "38fabac2ae2dfc365fc3009cd5a2b3aa05e4041b924990262c2c3a48e5f989ff",
+      "url": "https://raw.githubusercontent.com/snailll2/zero3-plugins/main/sdk/archives/2.0.2/Zero3-Plugin-SDK-2.0.2-zero3-linux-arm.zip"
+    },
+    {
+      "target": "zero3s-linux-arm",
+      "name": "Zero3-Plugin-SDK-2.0.2-zero3s-linux-arm.zip",
+      "size": 8937206,
+      "sha256": "d05a77a18db067bfbeffc39b1ccc5bb643acfc6bf5fe49a6fbc6895232e52f25",
+      "url": "https://raw.githubusercontent.com/snailll2/zero3-plugins/main/sdk/archives/2.0.2/Zero3-Plugin-SDK-2.0.2-zero3s-linux-arm.zip"
     },
     {
       "target": "z6-linux-arm",
-      "name": "Zero3-Plugin-SDK-2.0.1-z6-linux-arm.zip",
+      "name": "Zero3-Plugin-SDK-2.0.2-z6-linux-arm.zip",
       "size": 3083016,
-      "sha256": "9c99c372ede0ed2f6fe54bdde72c71b7cf9320a254243e127a7aeae661c1c9a7",
-      "url": "https://raw.githubusercontent.com/snailll2/zero3-plugins/main/sdk/archives/2.0.1/Zero3-Plugin-SDK-2.0.1-z6-linux-arm.zip"
+      "sha256": "7308ee2f8de86b9baf8f3cf853c2f9de98b40a877cd505079cc25b903f92dd69",
+      "url": "https://raw.githubusercontent.com/snailll2/zero3-plugins/main/sdk/archives/2.0.2/Zero3-Plugin-SDK-2.0.2-z6-linux-arm.zip"
     },
     {
       "target": "moore4c-linux-arm",
-      "name": "Zero3-Plugin-SDK-2.0.1-moore4c-linux-arm.zip",
+      "name": "Zero3-Plugin-SDK-2.0.2-moore4c-linux-arm.zip",
       "size": 2255530,
-      "sha256": "ae3808c2fa0e00f247c927a689d44a8e93bd8ea1d0383bbafc445f62853485f2",
-      "url": "https://raw.githubusercontent.com/snailll2/zero3-plugins/main/sdk/archives/2.0.1/Zero3-Plugin-SDK-2.0.1-moore4c-linux-arm.zip"
+      "sha256": "91366bd62bd487433aae5aad08d66c5bec2aa619c920a0a4774d1cd0062cdc7b",
+      "url": "https://raw.githubusercontent.com/snailll2/zero3-plugins/main/sdk/archives/2.0.2/Zero3-Plugin-SDK-2.0.2-moore4c-linux-arm.zip"
+    },
+    {
+      "target": "android720",
+      "name": "Zero3-Plugin-SDK-2.0.2-android720.zip",
+      "size": 19678926,
+      "sha256": "e542dca9c8c4e61c16ffe8903497aa82f5c8493ec5d1f1b253e2e8040d6f4c66",
+      "url": "https://raw.githubusercontent.com/snailll2/zero3-plugins/main/sdk/archives/2.0.2/Zero3-Plugin-SDK-2.0.2-android720.zip"
     }
   ]
 }
